@@ -1,6 +1,6 @@
 {
 "format": "unlock-outages/1",
-"observed_at": "2026-11-30T03:25:29+00:00",
+"observed_at": "2026-11-30T15:21:03+00:00",
 "source": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "dataset": {
 "key": "prim_lift_outages",
@@ -8,19 +8,19 @@
 "publisher": "Île-de-France Mobilités (PRIM)",
 "url": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "file": "prim/line_reports.json",
-"bytes": 27188399,
-"sha256": "a46a54d8be27b90656a46573ccf3a52c000fcad9d987bb5e83f031353db4b3db",
-"retrieved_at": "2026-11-30T03:25:29+00:00",
+"bytes": 27544703,
+"sha256": "9cacbbcb565bcbeb36e99f07a0c38358005b855d00a8feb960580a073eda6a72",
+"retrieved_at": "2026-11-30T15:21:03+00:00",
 "publisher_modified": null,
 "licence": "Licence Mobilités",
 "licence_url": "https://prim.iledefrance-mobilites.fr/fr/licences",
 "role": "Lift outages published to passengers and re-users for RATP and SNCF stations, with location text"
 },
 "feed_last_lift_update": "2026-10-09T09:53:34",
-"feed_non_lift_last_update": "2026-11-30T04:24:20",
+"feed_non_lift_last_update": "2026-11-30T16:16:51",
 "counts": {
 "lifts": 356,
-"messages": 1045,
+"messages": 1044,
 "affects_DIRECTION_MATCH": 35,
 "affects_LINE_AT_STATION": 76,
 "affects_RAIL_STATION": 476,
@@ -2420,7 +2420,7 @@
 "id": "GC:1234",
 "operator": "SNCF_GC",
 "station_zone_id": "65562",
-"stop_area_name": "Deuil - Montmagny (Deuil-la-Barre)",
+"stop_area_name": "Deuil - Montmagny (Montmagny)",
 "lines": [
 "IDFM:C01247",
 "IDFM:C01737",
@@ -2453,7 +2453,7 @@
 "id": "GC:1235",
 "operator": "SNCF_GC",
 "station_zone_id": "65562",
-"stop_area_name": "Deuil - Montmagny (Deuil-la-Barre)",
+"stop_area_name": "Deuil - Montmagny (Montmagny)",
 "lines": [
 "IDFM:C01247",
 "IDFM:C01737",
@@ -15609,9 +15609,9 @@
 "IDFM:C02269",
 "IDFM:C02716"
 ],
-"first_reported": "2025-11-30T09:10:16",
+"first_reported": "2026-01-02T14:10:53",
 "last_update": "2026-09-26T14:09:26",
-"messages": 50,
+"messages": 49,
 "disruption_ids": [
 "0763e449-4983-456e-9019-7d813e3d89b2",
 "0d0b9c47-6230-4fca-9a77-813a417d1fcd",
@@ -15625,7 +15625,6 @@
 "418881de-55d0-4d10-9971-94e3237cac77",
 "5032c4d7-5f38-4805-a0eb-5c5b5fa8fa13",
 "53ef4eca-1af0-11f1-a4ee-0a58a9feac02",
-"5753b7a0-df0d-11f0-b657-0a58a9feac02",
 "5b7a23de-70e2-416b-9365-046b0fdeaa38",
 "5e4ec1fb-e71a-4168-98d4-98f96e9f2893",
 "6280d4f1-95bd-4ce6-bdd9-4be8129676ef",
