@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3423,
+  "gtfs_stop_areas": 3424,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 62,
   "lifts_no_resolved_end": 1,
@@ -15,14 +15,14 @@
   "quays": 242,
   "stations_dept_quarantined_drg_mismatch": 1,
   "stations_dept_uic_postal": 2383,
-  "stations_dept_unknown": 31,
-  "stations_dept_zdc_postalregion": 385,
+  "stations_dept_unknown": 30,
+  "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 114,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 57,
-  "status_UNAVAILABLE": 2,
+  "status_AVAILABLE": 53,
+  "status_UNAVAILABLE": 6,
   "status_UNKNOWN": 3,
-  "zone_line_links": 332,
+  "zone_line_links": 338,
   "zones": 114
  },
  "space_roles": {
@@ -35,10 +35,10 @@
  },
  "serves_derivations": {
   "VOIE_TOKEN": 65,
-  "NAMED_SPACE_WITH_TRACK": 5,
   "NAMED_SPACE": 71,
-  "NAME_VOIE_TOKEN": 2,
-  "UNSPECIFIED_END": 4
+  "NAMED_SPACE_WITH_TRACK": 5,
+  "UNSPECIFIED_END": 4,
+  "NAME_VOIE_TOKEN": 2
  },
  "unmatched_tokens": [
   {
@@ -85,13 +85,12 @@
   "Quiberon",
   "Rœux",
   "Saint-Pierre-Quiberon",
-  "Saint-Péray",
   "Sérifontaine",
   "Torfou-Sèvremoine",
   "Villers-sur-Mer",
   "Viévola"
  ],
- "dept_unknown_station_count": 31,
+ "dept_unknown_station_count": 30,
  "dept_quarantined_stations": [
   "Pont-sur-Yonne"
  ],

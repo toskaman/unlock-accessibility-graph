@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3423,
+  "gtfs_stop_areas": 3424,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 92,
   "lifts_no_resolved_end": 0,
@@ -15,12 +15,12 @@
   "quays": 540,
   "stations_dept_quarantined_drg_mismatch": 1,
   "stations_dept_uic_postal": 2383,
-  "stations_dept_unknown": 31,
-  "stations_dept_zdc_postalregion": 385,
+  "stations_dept_unknown": 30,
+  "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 248,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 65,
-  "status_UNAVAILABLE": 8,
+  "status_AVAILABLE": 63,
+  "status_UNAVAILABLE": 10,
   "status_UNKNOWN": 19,
   "zone_line_links": 856,
   "zones": 248
@@ -79,13 +79,12 @@
   "Quiberon",
   "Rœux",
   "Saint-Pierre-Quiberon",
-  "Saint-Péray",
   "Sérifontaine",
   "Torfou-Sèvremoine",
   "Villers-sur-Mer",
   "Viévola"
  ],
- "dept_unknown_station_count": 31,
+ "dept_unknown_station_count": 30,
  "dept_quarantined_stations": [
   "Pont-sur-Yonne"
  ],
