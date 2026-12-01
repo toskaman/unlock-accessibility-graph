@@ -10,17 +10,17 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-11-13T14:00:43+00:00",
-   "retrieved_at": "2026-11-30T03:25:10+00:00",
+   "retrieved_at": "2026-12-01T06:50:10+00:00",
    "role": "Passengers per station per year (2025): a weight for how many people use a station, not a count of wheelchair users; UIC + postcode locate NeTEx stop places in a département since the 2026-11-24 NeTEx carries no INSEE code",
    "sha256": "c6d77aafacf75fffeb3adba132a488588ed27801f6a24c519c91e4c93814dada",
    "title": "Fréquentation en gares",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/frequentation-gares/exports/json"
   },
   {
-   "bytes": 5960783,
+   "bytes": 5967048,
    "file": "sncf_national/sncf-gtfs.zip",
    "gtfs_calendar_span": [
-    "20261129",
+    "20261130",
     "20270531"
    ],
    "key": "sncf_gtfs",
@@ -29,14 +29,14 @@
    "published": null,
    "publisher": "SNCF Voyageurs",
    "publisher_modified": "2025-11-05T13:33:21+00:00",
-   "retrieved_at": "2026-11-30T03:25:09+00:00",
+   "retrieved_at": "2026-12-01T06:50:05+00:00",
    "role": "National train timetables: stations, stop points and stopping patterns for regions outside Île-de-France (second-region network layer)",
-   "sha256": "6524dc80fd92ec665dea731441fff0d2c1b18f20e62182bead493e75892f6cfa",
+   "sha256": "021dd11357aaa049e460dc4a8e48433c1293131b8eeaf3e145e0c821b8931b72",
    "title": "Horaires SNCF (GTFS théorique TER, Intercités, TGV)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip"
   },
   {
-   "bytes": 351681,
+   "bytes": 351671,
    "file": "sncf/etat-fonctionnement-elevatique-gare.csv",
    "gtfs_calendar_span": null,
    "key": "sncf_lift_status",
@@ -44,10 +44,10 @@
    "licence_url": "https://data.sncf.com/pages/licence",
    "published": null,
    "publisher": "SNCF Gares & Connexions",
-   "publisher_modified": "2026-11-30T14:30:14+00:00",
-   "retrieved_at": "2026-11-30T15:20:47+00:00",
+   "publisher_modified": "2026-12-01T06:30:14+00:00",
+   "retrieved_at": "2026-12-01T06:50:17+00:00",
    "role": "Latest published lift status (OK / KO / INCONNU), refreshed hourly by the publisher",
-   "sha256": "b8f3fbfa98e66276a6798a35da63d3460ccaeea09fd632d7acbfce861c284ceb",
+   "sha256": "d469fc5304179ea39db4220ee03a5e01eb33d3d507c6d1e9e09babd5e5be704b",
    "title": "Etat de fonctionnement des équipements d'élévatique en gare",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/etat-fonctionnement-elevatique-gare/exports/csv?delimiter=%3B&use_labels=false"
   },
@@ -58,12 +58,12 @@
    "key": "sncf_netex_accessibility",
    "licence": "ODbL 1.0",
    "licence_url": "https://data.sncf.com/pages/licence",
-   "published": "2026-11-29T19:08:36Z",
+   "published": "2026-11-30T19:08:32Z",
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-03-27T14:56:48+00:00",
-   "retrieved_at": "2026-11-30T03:24:59+00:00",
+   "retrieved_at": "2026-12-01T06:49:52+00:00",
    "role": "Stations, platforms (quays), platform accessibility assessments, lift equipment and lift location text",
-   "sha256": "a93478e58c94395ad4c69664db0f8d8ed91f7c0894455e852064828d5bd43fde",
+   "sha256": "f2d47f9af992dbe0310398d4ee54f0bddf246365d3db4855ff98e046d9cee399",
    "title": "Accessibilité des gares (NeTEx)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/G&C/NeTEx_accessibilite/SNCF_GC_accessibilite_gares.xml"
   }
@@ -1698,6 +1698,14 @@
   },
   {
    "color": null,
+   "id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
+   "long_name": "Paris Austerlitz - Cerbère",
+   "mode": "RAIL",
+   "short_name": "556C",
+   "text_color": null
+  },
+  {
+   "color": null,
    "id": "FR:Line::b262568e-13b4-4352-bcf6-2b290ec3644f:",
    "long_name": "Clermont - Béziers",
    "mode": "RAIL",
@@ -1770,6 +1778,14 @@
   },
   {
    "color": null,
+   "id": "OCESN-87547000-87613091",
+   "long_name": " -",
+   "mode": "RAIL",
+   "short_name": "INCONNU",
+   "text_color": null
+  },
+  {
+   "color": null,
    "id": "OCESN-87547000-87671008",
    "long_name": " -",
    "mode": "RAIL",
@@ -1803,14 +1819,6 @@
   {
    "color": null,
    "id": "OCESN-87671008-87547000",
-   "long_name": " -",
-   "mode": "RAIL",
-   "short_name": "INCONNU",
-   "text_color": null
-  },
-  {
-   "color": null,
-   "id": "OCESN-87671008-87671339",
    "long_name": " -",
    "mode": "RAIL",
    "short_name": "INCONNU",
@@ -9462,20 +9470,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "35022e26-fa58-4e00-9882-814546786b40",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "26c3d8dd-edc2-4fa1-8114-af2c0c762105:space:passerelle"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "35022e26-fa58-4e00-9882-814546786b40",
-   "side_index": 1,
-   "side_text": "voie 2",
-   "space_id": "26c3d8dd-edc2-4fa1-8114-af2c0c762105:quay:2"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "4036d264-4b38-4cce-8a8e-ccb26db41ee1",
    "side_index": 0,
    "side_text": "passerelle",
@@ -9490,17 +9484,17 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "cec53fcc-2907-4d06-be3a-9c1dc97d7530",
+   "lift_id": "35022e26-fa58-4e00-9882-814546786b40",
    "side_index": 0,
    "side_text": "passerelle",
-   "space_id": "2e3dd819-924d-426f-82dc-d03d12c85041:space:passerelle"
+   "space_id": "26c3d8dd-edc2-4fa1-8114-af2c0c762105:space:passerelle"
   },
   {
    "derivation": "VOIE_TOKEN",
-   "lift_id": "cec53fcc-2907-4d06-be3a-9c1dc97d7530",
+   "lift_id": "35022e26-fa58-4e00-9882-814546786b40",
    "side_index": 1,
-   "side_text": "voie a (bv)",
-   "space_id": "2e3dd819-924d-426f-82dc-d03d12c85041:quay:a"
+   "side_text": "voie 2",
+   "space_id": "26c3d8dd-edc2-4fa1-8114-af2c0c762105:quay:2"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -9524,18 +9518,18 @@
    "space_id": "2e3dd819-924d-426f-82dc-d03d12c85041:quay:c"
   },
   {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "f078c6a2-ee81-4ff5-a13b-6b3b43258867",
+   "derivation": "NAMED_SPACE",
+   "lift_id": "cec53fcc-2907-4d06-be3a-9c1dc97d7530",
    "side_index": 0,
-   "side_text": "voie 1",
-   "space_id": "31076095-3cc0-4f0c-8026-6a974cae71d6:quay:1"
+   "side_text": "passerelle",
+   "space_id": "2e3dd819-924d-426f-82dc-d03d12c85041:space:passerelle"
   },
   {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "f078c6a2-ee81-4ff5-a13b-6b3b43258867",
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "cec53fcc-2907-4d06-be3a-9c1dc97d7530",
    "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "31076095-3cc0-4f0c-8026-6a974cae71d6:space:souterrain"
+   "side_text": "voie a (bv)",
+   "space_id": "2e3dd819-924d-426f-82dc-d03d12c85041:quay:a"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -9560,17 +9554,17 @@
   },
   {
    "derivation": "VOIE_TOKEN",
-   "lift_id": "6fa9d4dc-bcb4-4efe-adea-ebad3d41e139",
+   "lift_id": "f078c6a2-ee81-4ff5-a13b-6b3b43258867",
    "side_index": 0,
-   "side_text": "voie 1 (bv)",
-   "space_id": "36136dd9-70f7-4238-bc1a-34ca447ce226:quay:1"
+   "side_text": "voie 1",
+   "space_id": "31076095-3cc0-4f0c-8026-6a974cae71d6:quay:1"
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "6fa9d4dc-bcb4-4efe-adea-ebad3d41e139",
+   "lift_id": "f078c6a2-ee81-4ff5-a13b-6b3b43258867",
    "side_index": 1,
    "side_text": "souterrain",
-   "space_id": "36136dd9-70f7-4238-bc1a-34ca447ce226:space:souterrain"
+   "space_id": "31076095-3cc0-4f0c-8026-6a974cae71d6:space:souterrain"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -9592,6 +9586,34 @@
    "side_index": 1,
    "side_text": "souterrain",
    "space_id": "36136dd9-70f7-4238-bc1a-34ca447ce226:space:souterrain"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "6fa9d4dc-bcb4-4efe-adea-ebad3d41e139",
+   "side_index": 0,
+   "side_text": "voie 1 (bv)",
+   "space_id": "36136dd9-70f7-4238-bc1a-34ca447ce226:quay:1"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "6fa9d4dc-bcb4-4efe-adea-ebad3d41e139",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "36136dd9-70f7-4238-bc1a-34ca447ce226:space:souterrain"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "4032a549-81e2-46fd-a5c6-f819c578cc34",
+   "side_index": 0,
+   "side_text": "entree gare",
+   "space_id": "36807c6c-e6c6-4023-bb65-58127291c5c7:space:entree-gare"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "4032a549-81e2-46fd-a5c6-f819c578cc34",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "36807c6c-e6c6-4023-bb65-58127291c5c7:space:souterrain"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -9637,17 +9659,45 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "4032a549-81e2-46fd-a5c6-f819c578cc34",
+   "lift_id": "99b1728e-6ff3-4638-876d-27e5fd126045",
    "side_index": 0,
-   "side_text": "entree gare",
-   "space_id": "36807c6c-e6c6-4023-bb65-58127291c5c7:space:entree-gare"
+   "side_text": "hall & services",
+   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:space:hall-services"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "99b1728e-6ff3-4638-876d-27e5fd126045",
+   "side_index": 1,
+   "side_text": "voies d et e cote nimes",
+   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:quay:d"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "99b1728e-6ff3-4638-876d-27e5fd126045",
+   "side_index": 1,
+   "side_text": "voies d et e cote nimes",
+   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:quay:e"
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "4032a549-81e2-46fd-a5c6-f819c578cc34",
+   "lift_id": "919871b6-fc89-4e93-822c-5284be0c3fa9",
+   "side_index": 0,
+   "side_text": "hall & services",
+   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:space:hall-services"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "919871b6-fc89-4e93-822c-5284be0c3fa9",
    "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "36807c6c-e6c6-4023-bb65-58127291c5c7:space:souterrain"
+   "side_text": "voie a cote sete et rue a. david-neel",
+   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:quay:a"
+  },
+  {
+   "derivation": "NAMED_SPACE_WITH_TRACK",
+   "lift_id": "919871b6-fc89-4e93-822c-5284be0c3fa9",
+   "side_index": 1,
+   "side_text": "voie a cote sete et rue a. david-neel",
+   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:space:cote-sete-rue-a-david-neel"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -9763,62 +9813,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "99b1728e-6ff3-4638-876d-27e5fd126045",
-   "side_index": 0,
-   "side_text": "hall & services",
-   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:space:hall-services"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "99b1728e-6ff3-4638-876d-27e5fd126045",
-   "side_index": 1,
-   "side_text": "voies d et e cote nimes",
-   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:quay:d"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "99b1728e-6ff3-4638-876d-27e5fd126045",
-   "side_index": 1,
-   "side_text": "voies d et e cote nimes",
-   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:quay:e"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "919871b6-fc89-4e93-822c-5284be0c3fa9",
-   "side_index": 0,
-   "side_text": "hall & services",
-   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:space:hall-services"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "919871b6-fc89-4e93-822c-5284be0c3fa9",
-   "side_index": 1,
-   "side_text": "voie a cote sete et rue a. david-neel",
-   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:quay:a"
-  },
-  {
-   "derivation": "NAMED_SPACE_WITH_TRACK",
-   "lift_id": "919871b6-fc89-4e93-822c-5284be0c3fa9",
-   "side_index": 1,
-   "side_text": "voie a cote sete et rue a. david-neel",
-   "space_id": "3a8d2e95-4378-4d72-ba9b-0e082dfb8916:space:cote-sete-rue-a-david-neel"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "428f39a7-d0da-4f81-b81d-6b6b4345ecf8",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "3abe04af-a5e1-464a-a935-e3dc6190cc35:space:passerelle"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "428f39a7-d0da-4f81-b81d-6b6b4345ecf8",
-   "side_index": 1,
-   "side_text": "entree gare",
-   "space_id": "3abe04af-a5e1-464a-a935-e3dc6190cc35:space:entree-gare"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "878be8d1-f7b4-425b-94f4-11a817b67880",
    "side_index": 0,
    "side_text": "passerelle",
@@ -9840,17 +9834,17 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "18c6277c-1157-47be-8dea-b82109e651ca",
+   "lift_id": "428f39a7-d0da-4f81-b81d-6b6b4345ecf8",
    "side_index": 0,
    "side_text": "passerelle",
-   "space_id": "4b9d4f6e-fff0-4386-8e20-93feb94ace12:space:passerelle"
+   "space_id": "3abe04af-a5e1-464a-a935-e3dc6190cc35:space:passerelle"
   },
   {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "18c6277c-1157-47be-8dea-b82109e651ca",
+   "derivation": "NAMED_SPACE",
+   "lift_id": "428f39a7-d0da-4f81-b81d-6b6b4345ecf8",
    "side_index": 1,
-   "side_text": "voie 2",
-   "space_id": "4b9d4f6e-fff0-4386-8e20-93feb94ace12:quay:2"
+   "side_text": "entree gare",
+   "space_id": "3abe04af-a5e1-464a-a935-e3dc6190cc35:space:entree-gare"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -9865,6 +9859,20 @@
    "side_index": 1,
    "side_text": "voie 1 (bv)",
    "space_id": "4b9d4f6e-fff0-4386-8e20-93feb94ace12:quay:1"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "18c6277c-1157-47be-8dea-b82109e651ca",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "4b9d4f6e-fff0-4386-8e20-93feb94ace12:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "18c6277c-1157-47be-8dea-b82109e651ca",
+   "side_index": 1,
+   "side_text": "voie 2",
+   "space_id": "4b9d4f6e-fff0-4386-8e20-93feb94ace12:quay:2"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -9893,6 +9901,20 @@
    "side_index": 1,
    "side_text": "voie 2",
    "space_id": "507ff14b-a91c-4caf-a5d8-6dea5dabbed6:quay:2"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "eddfba32-0b4e-49f7-9dbc-6a6749cf02c8",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "5e2651c2-c066-4576-9eca-e5b7d13b7c23:space:passerelle"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "eddfba32-0b4e-49f7-9dbc-6a6749cf02c8",
+   "side_index": 1,
+   "side_text": "parvis sud",
+   "space_id": "5e2651c2-c066-4576-9eca-e5b7d13b7c23:space:parvis-sud"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -9938,34 +9960,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "eddfba32-0b4e-49f7-9dbc-6a6749cf02c8",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "5e2651c2-c066-4576-9eca-e5b7d13b7c23:space:passerelle"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "eddfba32-0b4e-49f7-9dbc-6a6749cf02c8",
-   "side_index": 1,
-   "side_text": "parvis sud",
-   "space_id": "5e2651c2-c066-4576-9eca-e5b7d13b7c23:space:parvis-sud"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "cce30cad-1909-4efa-97c4-7a87c8c308d5",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "69232ffb-7755-4cb8-99b4-78bfd13d8d9a:space:passerelle"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "cce30cad-1909-4efa-97c4-7a87c8c308d5",
-   "side_index": 1,
-   "side_text": "voie 2",
-   "space_id": "69232ffb-7755-4cb8-99b4-78bfd13d8d9a:quay:2"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "ad96e6ec-58ec-41d2-8c77-280cbb198dfe",
    "side_index": 0,
    "side_text": "passerelle",
@@ -9984,6 +9978,34 @@
    "side_index": 1,
    "side_text": "voie 1 cote ville",
    "space_id": "69232ffb-7755-4cb8-99b4-78bfd13d8d9a:space:cote-ville"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "cce30cad-1909-4efa-97c4-7a87c8c308d5",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "69232ffb-7755-4cb8-99b4-78bfd13d8d9a:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "cce30cad-1909-4efa-97c4-7a87c8c308d5",
+   "side_index": 1,
+   "side_text": "voie 2",
+   "space_id": "69232ffb-7755-4cb8-99b4-78bfd13d8d9a:quay:2"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "725680ee-479d-4fa6-869f-c55d0a6678a5",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "692b38d1-8d9c-42c9-b39b-6f8970a41409:space:passerelle"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "725680ee-479d-4fa6-869f-c55d0a6678a5",
+   "side_index": 1,
+   "side_text": "sortie cote thau",
+   "space_id": "692b38d1-8d9c-42c9-b39b-6f8970a41409:space:sortie-cote-thau"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -10042,34 +10064,6 @@
    "space_id": "692b38d1-8d9c-42c9-b39b-6f8970a41409:quay:c"
   },
   {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "725680ee-479d-4fa6-869f-c55d0a6678a5",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "692b38d1-8d9c-42c9-b39b-6f8970a41409:space:passerelle"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "725680ee-479d-4fa6-869f-c55d0a6678a5",
-   "side_index": 1,
-   "side_text": "sortie cote thau",
-   "space_id": "692b38d1-8d9c-42c9-b39b-6f8970a41409:space:sortie-cote-thau"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "be561fac-5bb4-4bca-9fac-35a64f388374",
-   "side_index": 0,
-   "side_text": "voies a et b",
-   "space_id": "6c2f21ad-e55b-4d8a-a24c-674496c8118b:quay:b"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "be561fac-5bb4-4bca-9fac-35a64f388374",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "6c2f21ad-e55b-4d8a-a24c-674496c8118b:space:souterrain"
-  },
-  {
    "derivation": "VOIE_TOKEN",
    "lift_id": "40132347-894e-4959-b25d-635d641c271c",
    "side_index": 0,
@@ -10091,32 +10085,18 @@
    "space_id": "6c2f21ad-e55b-4d8a-a24c-674496c8118b:space:souterrain"
   },
   {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "e573689b-6661-407a-9c15-c75656ffcab5",
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "be561fac-5bb4-4bca-9fac-35a64f388374",
    "side_index": 0,
-   "side_text": "voie 2",
-   "space_id": "71e30c0e-9c3a-449a-9743-44a85d48427e:space:voie-2"
+   "side_text": "voies a et b",
+   "space_id": "6c2f21ad-e55b-4d8a-a24c-674496c8118b:quay:b"
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "e573689b-6661-407a-9c15-c75656ffcab5",
+   "lift_id": "be561fac-5bb4-4bca-9fac-35a64f388374",
    "side_index": 1,
    "side_text": "souterrain",
-   "space_id": "71e30c0e-9c3a-449a-9743-44a85d48427e:space:souterrain"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "cc0ee785-c246-4706-82e8-d1b833c96fa6",
-   "side_index": 0,
-   "side_text": "hall saint-assiscle",
-   "space_id": "71e30c0e-9c3a-449a-9743-44a85d48427e:space:hall-saint-assiscle"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "cc0ee785-c246-4706-82e8-d1b833c96fa6",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "71e30c0e-9c3a-449a-9743-44a85d48427e:space:souterrain"
+   "space_id": "6c2f21ad-e55b-4d8a-a24c-674496c8118b:space:souterrain"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -10168,6 +10148,55 @@
    "space_id": "71e30c0e-9c3a-449a-9743-44a85d48427e:space:souterrain"
   },
   {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "e573689b-6661-407a-9c15-c75656ffcab5",
+   "side_index": 0,
+   "side_text": "voie 2",
+   "space_id": "71e30c0e-9c3a-449a-9743-44a85d48427e:space:voie-2"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "e573689b-6661-407a-9c15-c75656ffcab5",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "71e30c0e-9c3a-449a-9743-44a85d48427e:space:souterrain"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "cc0ee785-c246-4706-82e8-d1b833c96fa6",
+   "side_index": 0,
+   "side_text": "hall saint-assiscle",
+   "space_id": "71e30c0e-9c3a-449a-9743-44a85d48427e:space:hall-saint-assiscle"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "cc0ee785-c246-4706-82e8-d1b833c96fa6",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "71e30c0e-9c3a-449a-9743-44a85d48427e:space:souterrain"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "90e3a6fa-c303-4a07-8546-a64f6949f672",
+   "side_index": 0,
+   "side_text": "voies b et c",
+   "space_id": "74da957b-a00d-4130-ba47-3b2b485384ca:quay:b"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "90e3a6fa-c303-4a07-8546-a64f6949f672",
+   "side_index": 0,
+   "side_text": "voies b et c",
+   "space_id": "74da957b-a00d-4130-ba47-3b2b485384ca:quay:c"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "90e3a6fa-c303-4a07-8546-a64f6949f672",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "74da957b-a00d-4130-ba47-3b2b485384ca:space:souterrain"
+  },
+  {
    "derivation": "VOIE_TOKEN",
    "lift_id": "cf110e5f-4a5b-48b5-8029-17dc73c685c5",
    "side_index": 0,
@@ -10201,55 +10230,6 @@
    "side_index": 1,
    "side_text": "souterrain",
    "space_id": "74da957b-a00d-4130-ba47-3b2b485384ca:space:souterrain"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "90e3a6fa-c303-4a07-8546-a64f6949f672",
-   "side_index": 0,
-   "side_text": "voies b et c",
-   "space_id": "74da957b-a00d-4130-ba47-3b2b485384ca:quay:b"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "90e3a6fa-c303-4a07-8546-a64f6949f672",
-   "side_index": 0,
-   "side_text": "voies b et c",
-   "space_id": "74da957b-a00d-4130-ba47-3b2b485384ca:quay:c"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "90e3a6fa-c303-4a07-8546-a64f6949f672",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "74da957b-a00d-4130-ba47-3b2b485384ca:space:souterrain"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "ee74a718-0189-4a69-9f22-42e90f70bc35",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "764fac78-22f5-475d-9d05-1dafab33b447:space:passerelle"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "ee74a718-0189-4a69-9f22-42e90f70bc35",
-   "side_index": 1,
-   "side_text": "voie d",
-   "space_id": "764fac78-22f5-475d-9d05-1dafab33b447:quay:d"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "7148eba9-3b42-46de-a8f6-f7c2589e7ce9",
-   "side_index": 0,
-   "side_text": "voie a",
-   "space_id": "764fac78-22f5-475d-9d05-1dafab33b447:quay:a"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "7148eba9-3b42-46de-a8f6-f7c2589e7ce9",
-   "side_index": 1,
-   "side_text": "hall (barcelone)",
-   "space_id": "764fac78-22f5-475d-9d05-1dafab33b447:space:hall-barcelone"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -10299,6 +10279,34 @@
    "side_index": 2,
    "side_text": "hall (paris)",
    "space_id": "764fac78-22f5-475d-9d05-1dafab33b447:space:hall-paris"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "ee74a718-0189-4a69-9f22-42e90f70bc35",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "764fac78-22f5-475d-9d05-1dafab33b447:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "ee74a718-0189-4a69-9f22-42e90f70bc35",
+   "side_index": 1,
+   "side_text": "voie d",
+   "space_id": "764fac78-22f5-475d-9d05-1dafab33b447:quay:d"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "7148eba9-3b42-46de-a8f6-f7c2589e7ce9",
+   "side_index": 0,
+   "side_text": "voie a",
+   "space_id": "764fac78-22f5-475d-9d05-1dafab33b447:quay:a"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "7148eba9-3b42-46de-a8f6-f7c2589e7ce9",
+   "side_index": 1,
+   "side_text": "hall (barcelone)",
+   "space_id": "764fac78-22f5-475d-9d05-1dafab33b447:space:hall-barcelone"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -10383,118 +10391,6 @@
    "side_index": 1,
    "side_text": "souterrain",
    "space_id": "85c6be48-243b-4f58-b5da-cfcbd4c4cf2e:space:souterrain"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "90f6f6a5-43d0-43c3-816c-f7e0f8a1b6af",
-   "side_index": 0,
-   "side_text": "voie 1",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:1"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "90f6f6a5-43d0-43c3-816c-f7e0f8a1b6af",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "f286e36b-8c9c-4468-9ccf-2fbb64f844ce",
-   "side_index": 0,
-   "side_text": "voies 6 et 7 (cote sud)",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:6"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "f286e36b-8c9c-4468-9ccf-2fbb64f844ce",
-   "side_index": 0,
-   "side_text": "voies 6 et 7 (cote sud)",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:7"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "f286e36b-8c9c-4468-9ccf-2fbb64f844ce",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "34a79aa7-e1e6-4c48-a6c0-bc5cc3a72a11",
-   "side_index": 0,
-   "side_text": "voies 8 et 9 (cote sud)",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:8"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "34a79aa7-e1e6-4c48-a6c0-bc5cc3a72a11",
-   "side_index": 0,
-   "side_text": "voies 8 et 9 (cote sud)",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:9"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "34a79aa7-e1e6-4c48-a6c0-bc5cc3a72a11",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "135a49a4-c8e3-4f5d-a41e-2b9a9dd29249",
-   "side_index": 0,
-   "side_text": "hall 1 espace services",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:hall-1-espace-services"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "135a49a4-c8e3-4f5d-a41e-2b9a9dd29249",
-   "side_index": 1,
-   "side_text": "souterrain hall 1",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain-hall-1"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "4e54384c-2600-499d-8b26-c453dbccff64",
-   "side_index": 0,
-   "side_text": "voies 4 et 5 (cote sud)",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:4"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "4e54384c-2600-499d-8b26-c453dbccff64",
-   "side_index": 0,
-   "side_text": "voies 4 et 5 (cote sud)",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:5"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "4e54384c-2600-499d-8b26-c453dbccff64",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "12546245-83c5-4a17-b0c6-10b044014c4d",
-   "side_index": 0,
-   "side_text": "voies 6 et 7 (cote nord)",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:6"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "12546245-83c5-4a17-b0c6-10b044014c4d",
-   "side_index": 0,
-   "side_text": "voies 6 et 7 (cote nord)",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:7"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "12546245-83c5-4a17-b0c6-10b044014c4d",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -10686,6 +10582,132 @@
    "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
   },
   {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "90f6f6a5-43d0-43c3-816c-f7e0f8a1b6af",
+   "side_index": 0,
+   "side_text": "voie 1",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:1"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "90f6f6a5-43d0-43c3-816c-f7e0f8a1b6af",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "f286e36b-8c9c-4468-9ccf-2fbb64f844ce",
+   "side_index": 0,
+   "side_text": "voies 6 et 7 (cote sud)",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:6"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "f286e36b-8c9c-4468-9ccf-2fbb64f844ce",
+   "side_index": 0,
+   "side_text": "voies 6 et 7 (cote sud)",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:7"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "f286e36b-8c9c-4468-9ccf-2fbb64f844ce",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "34a79aa7-e1e6-4c48-a6c0-bc5cc3a72a11",
+   "side_index": 0,
+   "side_text": "voies 8 et 9 (cote sud)",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:8"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "34a79aa7-e1e6-4c48-a6c0-bc5cc3a72a11",
+   "side_index": 0,
+   "side_text": "voies 8 et 9 (cote sud)",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:9"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "34a79aa7-e1e6-4c48-a6c0-bc5cc3a72a11",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "135a49a4-c8e3-4f5d-a41e-2b9a9dd29249",
+   "side_index": 0,
+   "side_text": "hall 1 espace services",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:hall-1-espace-services"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "135a49a4-c8e3-4f5d-a41e-2b9a9dd29249",
+   "side_index": 1,
+   "side_text": "souterrain hall 1",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain-hall-1"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "4e54384c-2600-499d-8b26-c453dbccff64",
+   "side_index": 0,
+   "side_text": "voies 4 et 5 (cote sud)",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:4"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "4e54384c-2600-499d-8b26-c453dbccff64",
+   "side_index": 0,
+   "side_text": "voies 4 et 5 (cote sud)",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:5"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "4e54384c-2600-499d-8b26-c453dbccff64",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "12546245-83c5-4a17-b0c6-10b044014c4d",
+   "side_index": 0,
+   "side_text": "voies 6 et 7 (cote nord)",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:6"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "12546245-83c5-4a17-b0c6-10b044014c4d",
+   "side_index": 0,
+   "side_text": "voies 6 et 7 (cote nord)",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:quay:7"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "12546245-83c5-4a17-b0c6-10b044014c4d",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "876acd6d-c67b-47fd-95ee-f2b13b33508e:space:souterrain"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "0d609693-8728-4329-afd7-53274ca10b79",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "89dd3850-a715-48a0-af21-b71c8689acc8:space:passerelle"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "0d609693-8728-4329-afd7-53274ca10b79",
+   "side_index": 1,
+   "side_text": "ville",
+   "space_id": "89dd3850-a715-48a0-af21-b71c8689acc8:space:ville"
+  },
+  {
    "derivation": "NAMED_SPACE",
    "lift_id": "957cc2fb-70d3-44b0-85a9-0818a9e14768",
    "side_index": 0,
@@ -10735,34 +10757,6 @@
    "space_id": "89dd3850-a715-48a0-af21-b71c8689acc8:quay:a"
   },
   {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "0d609693-8728-4329-afd7-53274ca10b79",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "89dd3850-a715-48a0-af21-b71c8689acc8:space:passerelle"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "0d609693-8728-4329-afd7-53274ca10b79",
-   "side_index": 1,
-   "side_text": "ville",
-   "space_id": "89dd3850-a715-48a0-af21-b71c8689acc8:space:ville"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "dc6e003f-9506-4699-b05e-4f8bd95a6fa2",
-   "side_index": 0,
-   "side_text": "voie 1 (bv)",
-   "space_id": "9726a22a-1402-4d78-b972-5ebb8304f77a:quay:1"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "dc6e003f-9506-4699-b05e-4f8bd95a6fa2",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "9726a22a-1402-4d78-b972-5ebb8304f77a:space:souterrain"
-  },
-  {
    "derivation": "VOIE_TOKEN",
    "lift_id": "bd1e778c-da19-4add-a735-edd90f2e34c4",
    "side_index": 0,
@@ -10777,18 +10771,18 @@
    "space_id": "9726a22a-1402-4d78-b972-5ebb8304f77a:space:souterrain"
   },
   {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "775152c9-aedc-49a0-8c35-b48ddb3a6171",
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "dc6e003f-9506-4699-b05e-4f8bd95a6fa2",
    "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "9da4bd09-0909-4ba0-ac33-984cde420133:space:passerelle"
+   "side_text": "voie 1 (bv)",
+   "space_id": "9726a22a-1402-4d78-b972-5ebb8304f77a:quay:1"
   },
   {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "775152c9-aedc-49a0-8c35-b48ddb3a6171",
+   "derivation": "NAMED_SPACE",
+   "lift_id": "dc6e003f-9506-4699-b05e-4f8bd95a6fa2",
    "side_index": 1,
-   "side_text": "voie 1 (bv)",
-   "space_id": "9da4bd09-0909-4ba0-ac33-984cde420133:quay:1"
+   "side_text": "souterrain",
+   "space_id": "9726a22a-1402-4d78-b972-5ebb8304f77a:space:souterrain"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -10806,24 +10800,17 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "53a3ce01-2149-4f56-887a-2f0388c743f5",
+   "lift_id": "775152c9-aedc-49a0-8c35-b48ddb3a6171",
    "side_index": 0,
    "side_text": "passerelle",
-   "space_id": "b0e06330-c660-441b-88a7-ecbfffa4c1c3:space:passerelle"
+   "space_id": "9da4bd09-0909-4ba0-ac33-984cde420133:space:passerelle"
   },
   {
    "derivation": "VOIE_TOKEN",
-   "lift_id": "53a3ce01-2149-4f56-887a-2f0388c743f5",
+   "lift_id": "775152c9-aedc-49a0-8c35-b48ddb3a6171",
    "side_index": 1,
-   "side_text": "voies b et c",
-   "space_id": "b0e06330-c660-441b-88a7-ecbfffa4c1c3:quay:b"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "53a3ce01-2149-4f56-887a-2f0388c743f5",
-   "side_index": 1,
-   "side_text": "voies b et c",
-   "space_id": "b0e06330-c660-441b-88a7-ecbfffa4c1c3:quay:c"
+   "side_text": "voie 1 (bv)",
+   "space_id": "9da4bd09-0909-4ba0-ac33-984cde420133:quay:1"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -10876,17 +10863,24 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "0fac3977-f5a5-4ff4-b7d7-6b09137f17d3",
+   "lift_id": "53a3ce01-2149-4f56-887a-2f0388c743f5",
    "side_index": 0,
    "side_text": "passerelle",
-   "space_id": "c0c895be-6b1c-4c3b-ba24-1ba7af17c667:space:passerelle"
+   "space_id": "b0e06330-c660-441b-88a7-ecbfffa4c1c3:space:passerelle"
   },
   {
    "derivation": "VOIE_TOKEN",
-   "lift_id": "0fac3977-f5a5-4ff4-b7d7-6b09137f17d3",
+   "lift_id": "53a3ce01-2149-4f56-887a-2f0388c743f5",
    "side_index": 1,
-   "side_text": "voie 1",
-   "space_id": "c0c895be-6b1c-4c3b-ba24-1ba7af17c667:quay:1"
+   "side_text": "voies b et c",
+   "space_id": "b0e06330-c660-441b-88a7-ecbfffa4c1c3:quay:b"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "53a3ce01-2149-4f56-887a-2f0388c743f5",
+   "side_index": 1,
+   "side_text": "voies b et c",
+   "space_id": "b0e06330-c660-441b-88a7-ecbfffa4c1c3:quay:c"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -10924,25 +10918,18 @@
    "space_id": "c0c895be-6b1c-4c3b-ba24-1ba7af17c667:space:acces"
   },
   {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "a6ceb129-d612-4eb6-8296-2e33511384d1",
-   "side_index": 0,
-   "side_text": "voies a et b",
-   "space_id": "c209a3e2-d322-4281-8c2e-1ea5c6046c50:quay:a"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "a6ceb129-d612-4eb6-8296-2e33511384d1",
-   "side_index": 0,
-   "side_text": "voies a et b",
-   "space_id": "c209a3e2-d322-4281-8c2e-1ea5c6046c50:quay:b"
-  },
-  {
    "derivation": "NAMED_SPACE",
-   "lift_id": "a6ceb129-d612-4eb6-8296-2e33511384d1",
+   "lift_id": "0fac3977-f5a5-4ff4-b7d7-6b09137f17d3",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "c0c895be-6b1c-4c3b-ba24-1ba7af17c667:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "0fac3977-f5a5-4ff4-b7d7-6b09137f17d3",
    "side_index": 1,
-   "side_text": "hall",
-   "space_id": "c209a3e2-d322-4281-8c2e-1ea5c6046c50:space:hall"
+   "side_text": "voie 1",
+   "space_id": "c0c895be-6b1c-4c3b-ba24-1ba7af17c667:quay:1"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -10961,6 +10948,27 @@
   {
    "derivation": "NAMED_SPACE",
    "lift_id": "0e10024d-00a4-4955-8fa6-32b66da9cbef",
+   "side_index": 1,
+   "side_text": "hall",
+   "space_id": "c209a3e2-d322-4281-8c2e-1ea5c6046c50:space:hall"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "a6ceb129-d612-4eb6-8296-2e33511384d1",
+   "side_index": 0,
+   "side_text": "voies a et b",
+   "space_id": "c209a3e2-d322-4281-8c2e-1ea5c6046c50:quay:a"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "a6ceb129-d612-4eb6-8296-2e33511384d1",
+   "side_index": 0,
+   "side_text": "voies a et b",
+   "space_id": "c209a3e2-d322-4281-8c2e-1ea5c6046c50:quay:b"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "a6ceb129-d612-4eb6-8296-2e33511384d1",
    "side_index": 1,
    "side_text": "hall",
    "space_id": "c209a3e2-d322-4281-8c2e-1ea5c6046c50:space:hall"
@@ -17562,925 +17570,925 @@
    "wheelchair": "INACCESSIBLE"
   }
  ],
- "status_observed_at": "2026-11-30T14:30:14+00:00",
- "status_snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+ "status_observed_at": "2026-12-01T06:30:14+00:00",
+ "status_snapshot_id": "sncf_lift_status@d469fc530417",
  "status_snapshots": [
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:b094fd87-af44-4c18-a242-21c2d102abcb",
+   "id": "sncf_lift_status@d469fc530417:b094fd87-af44-4c18-a242-21c2d102abcb",
    "lift_id": "b094fd87-af44-4c18-a242-21c2d102abcb",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies B et C",
    "source_location": "Voies B et C / Souterrain",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:ec5f1353-8e27-4084-aa45-7a38c86658fc",
+   "id": "sncf_lift_status@d469fc530417:ec5f1353-8e27-4084-aa45-7a38c86658fc",
    "lift_id": "ec5f1353-8e27-4084-aa45-7a38c86658fc",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie A (BV)",
    "source_location": "Voie A / Souterrain",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:8defc35b-ed29-4d01-9f47-0c8235889917",
+   "id": "sncf_lift_status@d469fc530417:8defc35b-ed29-4d01-9f47-0c8235889917",
    "lift_id": "8defc35b-ed29-4d01-9f47-0c8235889917",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie 1 (BV)",
    "source_location": "Voie 1 / Souterrain",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:f5c1aa95-a156-4e75-acf5-cb257a6d5bf4",
+   "id": "sncf_lift_status@d469fc530417:f5c1aa95-a156-4e75-acf5-cb257a6d5bf4",
    "lift_id": "f5c1aa95-a156-4e75-acf5-cb257a6d5bf4",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur  - Souterrain / Voie 2",
    "source_location": "Voie 2 / Souterrain",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:35022e26-fa58-4e00-9882-814546786b40",
+   "id": "sncf_lift_status@d469fc530417:35022e26-fa58-4e00-9882-814546786b40",
    "lift_id": "35022e26-fa58-4e00-9882-814546786b40",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "KO",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 2 / Passerelle",
    "source_location": "Passerelle / Voie 2",
    "state": "UNAVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:4036d264-4b38-4cce-8a8e-ccb26db41ee1",
+   "id": "sncf_lift_status@d469fc530417:4036d264-4b38-4cce-8a8e-ccb26db41ee1",
    "lift_id": "4036d264-4b38-4cce-8a8e-ccb26db41ee1",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 1 (BV) / Passerelle",
    "source_location": "Passerelle / Voie 1 (BV)",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:7be9e200-2771-459e-a082-02d04576dcf8",
+   "id": "sncf_lift_status@d469fc530417:7be9e200-2771-459e-a082-02d04576dcf8",
    "lift_id": "7be9e200-2771-459e-a082-02d04576dcf8",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies B et C / Passerelle",
    "source_location": "Passerelle / Voies B et C",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:cec53fcc-2907-4d06-be3a-9c1dc97d7530",
+   "id": "sncf_lift_status@d469fc530417:cec53fcc-2907-4d06-be3a-9c1dc97d7530",
    "lift_id": "cec53fcc-2907-4d06-be3a-9c1dc97d7530",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie A (BV) / Passerelle",
    "source_location": "Passerelle / Voie A (BV)",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:2ba63c1a-534d-4989-a720-2b6fc3ba18bb",
+   "id": "sncf_lift_status@d469fc530417:2ba63c1a-534d-4989-a720-2b6fc3ba18bb",
    "lift_id": "2ba63c1a-534d-4989-a720-2b6fc3ba18bb",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 2 et 4",
    "source_location": "Voies 2 et 4 / Souterrain",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:f078c6a2-ee81-4ff5-a13b-6b3b43258867",
+   "id": "sncf_lift_status@d469fc530417:f078c6a2-ee81-4ff5-a13b-6b3b43258867",
    "lift_id": "f078c6a2-ee81-4ff5-a13b-6b3b43258867",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie 1 (BV)",
    "source_location": "Voie 1 / Souterrain",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:6fa9d4dc-bcb4-4efe-adea-ebad3d41e139",
+   "id": "sncf_lift_status@d469fc530417:6fa9d4dc-bcb4-4efe-adea-ebad3d41e139",
    "lift_id": "6fa9d4dc-bcb4-4efe-adea-ebad3d41e139",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie 1 (BV)",
    "source_location": "Voie 1 (BV) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:d2ffb0d6-8662-445d-8005-cc7e7b6f3770",
+   "id": "sncf_lift_status@d469fc530417:d2ffb0d6-8662-445d-8005-cc7e7b6f3770",
    "lift_id": "d2ffb0d6-8662-445d-8005-cc7e7b6f3770",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 2 et 4",
    "source_location": "Voies 2 et 4 / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:4032a549-81e2-46fd-a5c6-f819c578cc34",
+   "id": "sncf_lift_status@d469fc530417:4032a549-81e2-46fd-a5c6-f819c578cc34",
    "lift_id": "4032a549-81e2-46fd-a5c6-f819c578cc34",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Entrée Gare",
    "source_location": "Entrée Gare / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:41662904-3d5c-4fa0-8b93-9eb90bba68c1",
+   "id": "sncf_lift_status@d469fc530417:41662904-3d5c-4fa0-8b93-9eb90bba68c1",
    "lift_id": "41662904-3d5c-4fa0-8b93-9eb90bba68c1",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies A et 1",
    "source_location": "Voies A et 1 / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:fb735a8f-f515-4995-ab18-2f1fb5442202",
+   "id": "sncf_lift_status@d469fc530417:fb735a8f-f515-4995-ab18-2f1fb5442202",
    "lift_id": "fb735a8f-f515-4995-ab18-2f1fb5442202",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 2 et 2bis",
    "source_location": "Voies 2 et 2bis / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:1e6cf6c7-781f-4d1f-91b3-ea986d0fa4c4",
+   "id": "sncf_lift_status@d469fc530417:1e6cf6c7-781f-4d1f-91b3-ea986d0fa4c4",
    "lift_id": "1e6cf6c7-781f-4d1f-91b3-ea986d0fa4c4",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie F / Sortie Rue des deux Ponts / Hall & Services",
    "source_location": "Hall & Services / Sortie Rue des deux Ponts / Voie F",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:66732d9c-dfe8-465a-8df5-a6b82e61c3d9",
+   "id": "sncf_lift_status@d469fc530417:66732d9c-dfe8-465a-8df5-a6b82e61c3d9",
    "lift_id": "66732d9c-dfe8-465a-8df5-a6b82e61c3d9",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies B et C côté Nîmes / Hall & Services",
    "source_location": "Hall & Services / Voies B et C côté Nîmes",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:919871b6-fc89-4e93-822c-5284be0c3fa9",
+   "id": "sncf_lift_status@d469fc530417:919871b6-fc89-4e93-822c-5284be0c3fa9",
    "lift_id": "919871b6-fc89-4e93-822c-5284be0c3fa9",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "KO",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie A côté Sète et Rue Alexandre David-Néel / Hall & Services",
    "source_location": "Hall & Services / Voie A côté Sète et Rue A. David-Néel",
    "state": "UNAVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:98ab783f-cfb9-4815-8239-7716ab3fb51e",
+   "id": "sncf_lift_status@d469fc530417:98ab783f-cfb9-4815-8239-7716ab3fb51e",
    "lift_id": "98ab783f-cfb9-4815-8239-7716ab3fb51e",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies D et E côté Sète / Hall & Services",
    "source_location": "Hall & Services / Voies D et E côté Sète",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:99b1728e-6ff3-4638-876d-27e5fd126045",
+   "id": "sncf_lift_status@d469fc530417:99b1728e-6ff3-4638-876d-27e5fd126045",
    "lift_id": "99b1728e-6ff3-4638-876d-27e5fd126045",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies D et E côté Nîmes / Hall & Services",
    "source_location": "Hall & Services / Voies D et E côté Nîmes",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:de962ad8-016f-4390-bbd2-243ab72c91db",
+   "id": "sncf_lift_status@d469fc530417:de962ad8-016f-4390-bbd2-243ab72c91db",
    "lift_id": "de962ad8-016f-4390-bbd2-243ab72c91db",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie A côté Nîmes / Hall & Services",
    "source_location": "Hall & Services / Voie A côté Nîmes",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:eaa09bad-49d3-4df7-8a4a-6ea9aeedc3eb",
+   "id": "sncf_lift_status@d469fc530417:eaa09bad-49d3-4df7-8a4a-6ea9aeedc3eb",
    "lift_id": "eaa09bad-49d3-4df7-8a4a-6ea9aeedc3eb",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "KO",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies B et C côté Sète / Hall & Services",
    "source_location": "Hall & Services / Voies B et C côté Sète",
    "state": "UNAVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:f8ffd357-3551-4e8a-9185-6b6506ae626b",
+   "id": "sncf_lift_status@d469fc530417:f8ffd357-3551-4e8a-9185-6b6506ae626b",
    "lift_id": "f8ffd357-3551-4e8a-9185-6b6506ae626b",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Hall historique bas côté ville / Hall & Services",
    "source_location": "Hall & Services / Hall historique bas côté ville",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:428f39a7-d0da-4f81-b81d-6b6b4345ecf8",
+   "id": "sncf_lift_status@d469fc530417:428f39a7-d0da-4f81-b81d-6b6b4345ecf8",
    "lift_id": "428f39a7-d0da-4f81-b81d-6b6b4345ecf8",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Entrée Gare / Passerelle",
    "source_location": "Passerelle / Entrée Gare",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:878be8d1-f7b4-425b-94f4-11a817b67880",
+   "id": "sncf_lift_status@d469fc530417:878be8d1-f7b4-425b-94f4-11a817b67880",
    "lift_id": "878be8d1-f7b4-425b-94f4-11a817b67880",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies 1 et 2 / Passerelle",
    "source_location": "Passerelle / Voies 1 et 2",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:18c6277c-1157-47be-8dea-b82109e651ca",
+   "id": "sncf_lift_status@d469fc530417:18c6277c-1157-47be-8dea-b82109e651ca",
    "lift_id": "18c6277c-1157-47be-8dea-b82109e651ca",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 2 / Passerelle",
    "source_location": "Passerelle / Voie 2",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:71907adc-6621-4d87-a1e4-f19e0e6d5cd5",
+   "id": "sncf_lift_status@d469fc530417:71907adc-6621-4d87-a1e4-f19e0e6d5cd5",
    "lift_id": "71907adc-6621-4d87-a1e4-f19e0e6d5cd5",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "KO",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 1 (BV) / Passerelle",
    "source_location": "Passerelle / Voie 1 (BV)",
    "state": "UNAVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:1c0fc411-4bb5-4718-97c4-dfde49ea9c1d",
+   "id": "sncf_lift_status@d469fc530417:1c0fc411-4bb5-4718-97c4-dfde49ea9c1d",
    "lift_id": "1c0fc411-4bb5-4718-97c4-dfde49ea9c1d",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 2 / Passerelle",
    "source_location": "Passerelle / Voie 2",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:af34c16c-00e9-420e-a558-7e16e580c14e",
+   "id": "sncf_lift_status@d469fc530417:af34c16c-00e9-420e-a558-7e16e580c14e",
    "lift_id": "af34c16c-00e9-420e-a558-7e16e580c14e",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 1 (BV) / Passerelle",
    "source_location": "Passerelle / Voie 1 (BV)",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:6e895194-fb02-4cc1-8aeb-523a09b3d1f6",
+   "id": "sncf_lift_status@d469fc530417:6e895194-fb02-4cc1-8aeb-523a09b3d1f6",
    "lift_id": "6e895194-fb02-4cc1-8aeb-523a09b3d1f6",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies A et B / Passerelle",
    "source_location": "Passerelle / Voies A et B",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:945c877c-6e7a-4c56-aa38-37d06c7cb6f0",
+   "id": "sncf_lift_status@d469fc530417:945c877c-6e7a-4c56-aa38-37d06c7cb6f0",
    "lift_id": "945c877c-6e7a-4c56-aa38-37d06c7cb6f0",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies C et D / Passerelle",
    "source_location": "Passerelle / Voies C et D",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:eddfba32-0b4e-49f7-9dbc-6a6749cf02c8",
+   "id": "sncf_lift_status@d469fc530417:eddfba32-0b4e-49f7-9dbc-6a6749cf02c8",
    "lift_id": "eddfba32-0b4e-49f7-9dbc-6a6749cf02c8",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Parvis Sud / Passerelle",
    "source_location": "Passerelle / Parvis Sud",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:ad96e6ec-58ec-41d2-8c77-280cbb198dfe",
+   "id": "sncf_lift_status@d469fc530417:ad96e6ec-58ec-41d2-8c77-280cbb198dfe",
    "lift_id": "ad96e6ec-58ec-41d2-8c77-280cbb198dfe",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 1 (côté ville) / Passerelle",
    "source_location": "Passerelle / Voie 1 côté ville",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:cce30cad-1909-4efa-97c4-7a87c8c308d5",
+   "id": "sncf_lift_status@d469fc530417:cce30cad-1909-4efa-97c4-7a87c8c308d5",
    "lift_id": "cce30cad-1909-4efa-97c4-7a87c8c308d5",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 2 / Passerelle",
    "source_location": "Passerelle / Voie 2",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:2f000221-80c0-4d22-9b0b-fb07bb7ca29c",
+   "id": "sncf_lift_status@d469fc530417:2f000221-80c0-4d22-9b0b-fb07bb7ca29c",
    "lift_id": "2f000221-80c0-4d22-9b0b-fb07bb7ca29c",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie A et Parvis / Passerelle",
    "source_location": "Passerelle / Voie A et Parvis",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:4c792f0e-9e83-4f64-9ca9-13c59babdca2",
+   "id": "sncf_lift_status@d469fc530417:4c792f0e-9e83-4f64-9ca9-13c59babdca2",
    "lift_id": "4c792f0e-9e83-4f64-9ca9-13c59babdca2",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies B et C / Passerelle",
    "source_location": "Passerelle / Voies B et C",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:725680ee-479d-4fa6-869f-c55d0a6678a5",
+   "id": "sncf_lift_status@d469fc530417:725680ee-479d-4fa6-869f-c55d0a6678a5",
    "lift_id": "725680ee-479d-4fa6-869f-c55d0a6678a5",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Sortie côté Thau / Passerelle",
    "source_location": "Passerelle / Sortie côté Thau",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:ece4242c-eaf0-4233-958b-3e70db5dc2b0",
+   "id": "sncf_lift_status@d469fc530417:ece4242c-eaf0-4233-958b-3e70db5dc2b0",
    "lift_id": "ece4242c-eaf0-4233-958b-3e70db5dc2b0",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie D / Passerelle",
    "source_location": "Passerelle / Voie D",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:40132347-894e-4959-b25d-635d641c271c",
+   "id": "sncf_lift_status@d469fc530417:40132347-894e-4959-b25d-635d641c271c",
    "lift_id": "40132347-894e-4959-b25d-635d641c271c",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies C et D",
    "source_location": "Voies C et D / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:be561fac-5bb4-4bca-9fac-35a64f388374",
+   "id": "sncf_lift_status@d469fc530417:be561fac-5bb4-4bca-9fac-35a64f388374",
    "lift_id": "be561fac-5bb4-4bca-9fac-35a64f388374",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies A et B",
    "source_location": "Voies A et B / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:4c3b76d6-4a34-46d7-9b35-bd00eb8b8c1e",
+   "id": "sncf_lift_status@d469fc530417:4c3b76d6-4a34-46d7-9b35-bd00eb8b8c1e",
    "lift_id": "4c3b76d6-4a34-46d7-9b35-bd00eb8b8c1e",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies D et E",
    "source_location": "Voies D et E / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:7f974333-ac76-4b7e-9b56-78727d43eb03",
+   "id": "sncf_lift_status@d469fc530417:7f974333-ac76-4b7e-9b56-78727d43eb03",
    "lift_id": "7f974333-ac76-4b7e-9b56-78727d43eb03",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie A (BV)",
    "source_location": "Voie A (BV) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:89643c3f-db25-451d-b9d2-30616ec00f59",
+   "id": "sncf_lift_status@d469fc530417:89643c3f-db25-451d-b9d2-30616ec00f59",
    "lift_id": "89643c3f-db25-451d-b9d2-30616ec00f59",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie F",
    "source_location": "Voie F / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:cc0ee785-c246-4706-82e8-d1b833c96fa6",
+   "id": "sncf_lift_status@d469fc530417:cc0ee785-c246-4706-82e8-d1b833c96fa6",
    "lift_id": "cc0ee785-c246-4706-82e8-d1b833c96fa6",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Hall Saint-Assiscle",
    "source_location": "Hall Saint-Assiscle / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:e573689b-6661-407a-9c15-c75656ffcab5",
+   "id": "sncf_lift_status@d469fc530417:e573689b-6661-407a-9c15-c75656ffcab5",
    "lift_id": "e573689b-6661-407a-9c15-c75656ffcab5",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 2 / Passage souterrain",
    "source_location": "Voie 2 / Souterrain",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:5f6ffe9b-9fb3-4c13-8128-0844fcada335",
+   "id": "sncf_lift_status@d469fc530417:5f6ffe9b-9fb3-4c13-8128-0844fcada335",
    "lift_id": "5f6ffe9b-9fb3-4c13-8128-0844fcada335",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies D et E",
    "source_location": "Voies D et E / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:90e3a6fa-c303-4a07-8546-a64f6949f672",
+   "id": "sncf_lift_status@d469fc530417:90e3a6fa-c303-4a07-8546-a64f6949f672",
    "lift_id": "90e3a6fa-c303-4a07-8546-a64f6949f672",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies B et C",
    "source_location": "Voies B et C / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:cf110e5f-4a5b-48b5-8029-17dc73c685c5",
+   "id": "sncf_lift_status@d469fc530417:cf110e5f-4a5b-48b5-8029-17dc73c685c5",
    "lift_id": "cf110e5f-4a5b-48b5-8029-17dc73c685c5",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur -  Souterrain / Voie A",
    "source_location": "Voie A / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:6fa9d324-6aba-4b27-bc01-7017ae8501d8",
+   "id": "sncf_lift_status@d469fc530417:6fa9d324-6aba-4b27-bc01-7017ae8501d8",
    "lift_id": "6fa9d324-6aba-4b27-bc01-7017ae8501d8",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie C / Hall (Paris) / Passerelle / Voie B",
    "source_location": "Voie B / Passerelle / Hall (Paris) / Voie C",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:7148eba9-3b42-46de-a8f6-f7c2589e7ce9",
+   "id": "sncf_lift_status@d469fc530417:7148eba9-3b42-46de-a8f6-f7c2589e7ce9",
    "lift_id": "7148eba9-3b42-46de-a8f6-f7c2589e7ce9",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Hall (Barcelone) / Voie A",
    "source_location": "Voie A / Hall (Barcelone)",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:ee74a718-0189-4a69-9f22-42e90f70bc35",
+   "id": "sncf_lift_status@d469fc530417:ee74a718-0189-4a69-9f22-42e90f70bc35",
    "lift_id": "ee74a718-0189-4a69-9f22-42e90f70bc35",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie D / Passerelle",
    "source_location": "Passerelle / Voie D",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:efbeb248-d491-4dea-adb8-e35a6f39e91c",
+   "id": "sncf_lift_status@d469fc530417:efbeb248-d491-4dea-adb8-e35a6f39e91c",
    "lift_id": "efbeb248-d491-4dea-adb8-e35a6f39e91c",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Hall (Paris) / Passerelle / Voie B",
    "source_location": "Voie B / Passerelle / Hall (Paris)",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:7c44eab6-43ac-42af-899f-cfd3dca9a6a3",
+   "id": "sncf_lift_status@d469fc530417:7c44eab6-43ac-42af-899f-cfd3dca9a6a3",
    "lift_id": "7c44eab6-43ac-42af-899f-cfd3dca9a6a3",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 2 (BV) / Passerelle",
    "source_location": "Passerelle / Voie 2 (BV)",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:d538dbac-8739-4af9-9073-40838948fb59",
+   "id": "sncf_lift_status@d469fc530417:d538dbac-8739-4af9-9073-40838948fb59",
    "lift_id": "d538dbac-8739-4af9-9073-40838948fb59",
-   "observed_at": "2026-11-30T14:30:14+00:00",
-   "raw_state": "KO",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "observed_at": "2026-12-01T06:30:14+00:00",
+   "raw_state": "OK",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 1 / Passerelle",
    "source_location": "Passerelle / Voie 1",
-   "state": "UNAVAILABLE"
+   "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:56f63b59-a908-4846-902f-0d44d206424d",
+   "id": "sncf_lift_status@d469fc530417:56f63b59-a908-4846-902f-0d44d206424d",
    "lift_id": "56f63b59-a908-4846-902f-0d44d206424d",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 3 et A",
    "source_location": "Voies 3 et A / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:61078405-9230-4d29-9f3b-4860c1551cad",
+   "id": "sncf_lift_status@d469fc530417:61078405-9230-4d29-9f3b-4860c1551cad",
    "lift_id": "61078405-9230-4d29-9f3b-4860c1551cad",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 1 et 2",
    "source_location": "Voies 1 et 2 / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:e793b730-8f4a-4ee6-be0b-c2b0df9b34d5",
+   "id": "sncf_lift_status@d469fc530417:e793b730-8f4a-4ee6-be0b-c2b0df9b34d5",
    "lift_id": "e793b730-8f4a-4ee6-be0b-c2b0df9b34d5",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Accès Hall",
    "source_location": "Accès Hall / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:029e5a59-d701-46cc-9d9e-4e8ae80fe6c7",
+   "id": "sncf_lift_status@d469fc530417:029e5a59-d701-46cc-9d9e-4e8ae80fe6c7",
    "lift_id": "029e5a59-d701-46cc-9d9e-4e8ae80fe6c7",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 2 et 3 (côté Nord)",
    "source_location": "Voies 2 et 3 (côté Nord) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:12546245-83c5-4a17-b0c6-10b044014c4d",
+   "id": "sncf_lift_status@d469fc530417:12546245-83c5-4a17-b0c6-10b044014c4d",
    "lift_id": "12546245-83c5-4a17-b0c6-10b044014c4d",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 6 et 7 (côté Nord)",
    "source_location": "Voies 6 et 7 (côté Nord) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:135a49a4-c8e3-4f5d-a41e-2b9a9dd29249",
+   "id": "sncf_lift_status@d469fc530417:135a49a4-c8e3-4f5d-a41e-2b9a9dd29249",
    "lift_id": "135a49a4-c8e3-4f5d-a41e-2b9a9dd29249",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur Souterrain Hall 1 / Hall 1 Espace Services",
    "source_location": "Hall 1 Espace Services / Souterrain Hall 1",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:227d4acb-d65f-4102-b3ba-b7f3b70962e9",
+   "id": "sncf_lift_status@d469fc530417:227d4acb-d65f-4102-b3ba-b7f3b70962e9",
    "lift_id": "227d4acb-d65f-4102-b3ba-b7f3b70962e9",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Métro / Parvis côté canal",
    "source_location": "Parvis côté canal / Métro",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:34a79aa7-e1e6-4c48-a6c0-bc5cc3a72a11",
+   "id": "sncf_lift_status@d469fc530417:34a79aa7-e1e6-4c48-a6c0-bc5cc3a72a11",
    "lift_id": "34a79aa7-e1e6-4c48-a6c0-bc5cc3a72a11",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 8 et 9 (côté Sud)",
    "source_location": "Voies 8 et 9 (côté Sud) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:38220deb-86ec-483d-81bd-710666be2b18",
+   "id": "sncf_lift_status@d469fc530417:38220deb-86ec-483d-81bd-710666be2b18",
    "lift_id": "38220deb-86ec-483d-81bd-710666be2b18",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 8 et 9 (côté Nord)",
    "source_location": "Voies 8 et 9 (côté Nord) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:4340006b-5327-4842-b12d-2bc22ad44377",
+   "id": "sncf_lift_status@d469fc530417:4340006b-5327-4842-b12d-2bc22ad44377",
    "lift_id": "4340006b-5327-4842-b12d-2bc22ad44377",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 4 et 5 (côté Nord)",
    "source_location": "Voies 4 et 5 (côté Nord) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:4e54384c-2600-499d-8b26-c453dbccff64",
+   "id": "sncf_lift_status@d469fc530417:4e54384c-2600-499d-8b26-c453dbccff64",
    "lift_id": "4e54384c-2600-499d-8b26-c453dbccff64",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 4 et 5 (côté Sud)",
    "source_location": "Voies 4 et 5 (côté Sud) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:552e6991-c091-4414-be12-28165453a1b2",
+   "id": "sncf_lift_status@d469fc530417:552e6991-c091-4414-be12-28165453a1b2",
    "lift_id": "552e6991-c091-4414-be12-28165453a1b2",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - ASC géré Concédé R+1 côté galerie Hall 2",
    "source_location": "Hall 2",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:6ee8972a-de4e-496a-8d41-2fb80b75c04b",
+   "id": "sncf_lift_status@d469fc530417:6ee8972a-de4e-496a-8d41-2fb80b75c04b",
    "lift_id": "6ee8972a-de4e-496a-8d41-2fb80b75c04b",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur Souterrain Hall 1 / Hall 1 côté galerie",
    "source_location": "Hall 1 côté galerie / Souterrain Hall 1",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:73916159-3c51-4bc0-bb2b-37d4bca7d3ef",
+   "id": "sncf_lift_status@d469fc530417:73916159-3c51-4bc0-bb2b-37d4bca7d3ef",
    "lift_id": "73916159-3c51-4bc0-bb2b-37d4bca7d3ef",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 2 et 3 (côté Sud)",
    "source_location": "Voies 2 et 3 (côté Sud) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:90f6f6a5-43d0-43c3-816c-f7e0f8a1b6af",
+   "id": "sncf_lift_status@d469fc530417:90f6f6a5-43d0-43c3-816c-f7e0f8a1b6af",
    "lift_id": "90f6f6a5-43d0-43c3-816c-f7e0f8a1b6af",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie 1 (BV)",
    "source_location": "Voie 1 / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:99510527-0209-4ec6-a579-43b642dee313",
+   "id": "sncf_lift_status@d469fc530417:99510527-0209-4ec6-a579-43b642dee313",
    "lift_id": "99510527-0209-4ec6-a579-43b642dee313",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Concédés côté Parvis",
    "source_location": "Parvis",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:a1403c44-3c9f-4400-bce7-35efd245aa6b",
+   "id": "sncf_lift_status@d469fc530417:a1403c44-3c9f-4400-bce7-35efd245aa6b",
    "lift_id": "a1403c44-3c9f-4400-bce7-35efd245aa6b",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Concessionnaires",
    "source_location": "Ascenseur concessionnaires",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:a229b66c-6a21-4774-9184-4b84a24b9dbc",
+   "id": "sncf_lift_status@d469fc530417:a229b66c-6a21-4774-9184-4b84a24b9dbc",
    "lift_id": "a229b66c-6a21-4774-9184-4b84a24b9dbc",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 10 et 11 (côté Nord)",
    "source_location": "Voies 10 et 11 (côté Nord) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:b1b92212-0a93-442b-80ab-b7d728b9477d",
+   "id": "sncf_lift_status@d469fc530417:b1b92212-0a93-442b-80ab-b7d728b9477d",
    "lift_id": "b1b92212-0a93-442b-80ab-b7d728b9477d",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Métro / Parvis côté gare",
    "source_location": "Parvis côté gare / Métro",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:f286e36b-8c9c-4468-9ccf-2fbb64f844ce",
+   "id": "sncf_lift_status@d469fc530417:f286e36b-8c9c-4468-9ccf-2fbb64f844ce",
    "lift_id": "f286e36b-8c9c-4468-9ccf-2fbb64f844ce",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voies 6 et 7 (côté Sud)",
    "source_location": "Voies 6 et 7 (côté Sud) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:0d609693-8728-4329-afd7-53274ca10b79",
+   "id": "sncf_lift_status@d469fc530417:0d609693-8728-4329-afd7-53274ca10b79",
    "lift_id": "0d609693-8728-4329-afd7-53274ca10b79",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Ville / Passerelle",
    "source_location": "Passerelle / Ville",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:91dcdb2b-cb11-4e9a-b128-4fe1966380ad",
+   "id": "sncf_lift_status@d469fc530417:91dcdb2b-cb11-4e9a-b128-4fe1966380ad",
    "lift_id": "91dcdb2b-cb11-4e9a-b128-4fe1966380ad",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie A (BV) / Passerelle",
    "source_location": "Passerelle / Voie A (BV)",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:957cc2fb-70d3-44b0-85a9-0818a9e14768",
+   "id": "sncf_lift_status@d469fc530417:957cc2fb-70d3-44b0-85a9-0818a9e14768",
    "lift_id": "957cc2fb-70d3-44b0-85a9-0818a9e14768",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "KO",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie D / Passerelle",
    "source_location": "Passerelle / Voie D",
    "state": "UNAVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:b27f969a-d6aa-45e9-a55a-ffc937facc66",
+   "id": "sncf_lift_status@d469fc530417:b27f969a-d6aa-45e9-a55a-ffc937facc66",
    "lift_id": "b27f969a-d6aa-45e9-a55a-ffc937facc66",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies B et C / Passerelle",
    "source_location": "Passerelle / Voies B et C",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:bd1e778c-da19-4add-a735-edd90f2e34c4",
+   "id": "sncf_lift_status@d469fc530417:bd1e778c-da19-4add-a735-edd90f2e34c4",
    "lift_id": "bd1e778c-da19-4add-a735-edd90f2e34c4",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie 2",
    "source_location": "Voie 2 / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:dc6e003f-9506-4699-b05e-4f8bd95a6fa2",
+   "id": "sncf_lift_status@d469fc530417:dc6e003f-9506-4699-b05e-4f8bd95a6fa2",
    "lift_id": "dc6e003f-9506-4699-b05e-4f8bd95a6fa2",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie 1 (BV)",
    "source_location": "Voie 1 (BV) / Souterrain",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:06b90468-83e3-4502-83ef-a32105fd2fe5",
+   "id": "sncf_lift_status@d469fc530417:06b90468-83e3-4502-83ef-a32105fd2fe5",
    "lift_id": "06b90468-83e3-4502-83ef-a32105fd2fe5",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 2 / Passerelle",
    "source_location": "Passerelle / Voie 2",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:775152c9-aedc-49a0-8c35-b48ddb3a6171",
+   "id": "sncf_lift_status@d469fc530417:775152c9-aedc-49a0-8c35-b48ddb3a6171",
    "lift_id": "775152c9-aedc-49a0-8c35-b48ddb3a6171",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 1 (BV) / Passerelle",
    "source_location": "Passerelle / Voie 1 (BV)",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:53a3ce01-2149-4f56-887a-2f0388c743f5",
+   "id": "sncf_lift_status@d469fc530417:53a3ce01-2149-4f56-887a-2f0388c743f5",
    "lift_id": "53a3ce01-2149-4f56-887a-2f0388c743f5",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies B et C / Passerelle",
    "source_location": "Passerelle / Voies B et C",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:9031fd6e-f9a7-49d2-9c0a-c7e7a092d88e",
+   "id": "sncf_lift_status@d469fc530417:9031fd6e-f9a7-49d2-9c0a-c7e7a092d88e",
    "lift_id": "9031fd6e-f9a7-49d2-9c0a-c7e7a092d88e",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies D et E / Passerelle",
    "source_location": "Passerelle / Voies D et E",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:b2cff46a-7ca3-4576-b1bb-7f943b88c079",
+   "id": "sncf_lift_status@d469fc530417:b2cff46a-7ca3-4576-b1bb-7f943b88c079",
    "lift_id": "b2cff46a-7ca3-4576-b1bb-7f943b88c079",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Parvis Sud - Canal du midi / Passerelle",
    "source_location": "Passerelle / Parvis Sud - Canal du midi",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:c48f2d20-810a-4475-be4a-125ee9cef8e5",
+   "id": "sncf_lift_status@d469fc530417:c48f2d20-810a-4475-be4a-125ee9cef8e5",
    "lift_id": "c48f2d20-810a-4475-be4a-125ee9cef8e5",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Accès Parvis Nord - Centre ville (BV) / Passerelle",
    "source_location": "Passerelle / Accès Parvis Nord - Centre ville (BV)",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:0fac3977-f5a5-4ff4-b7d7-6b09137f17d3",
+   "id": "sncf_lift_status@d469fc530417:0fac3977-f5a5-4ff4-b7d7-6b09137f17d3",
    "lift_id": "0fac3977-f5a5-4ff4-b7d7-6b09137f17d3",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voie 1 / Passerelle",
    "source_location": "Passerelle / Voie 1",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:a1a92057-86cd-49f4-99c3-65425cbb354e",
+   "id": "sncf_lift_status@d469fc530417:a1a92057-86cd-49f4-99c3-65425cbb354e",
    "lift_id": "a1a92057-86cd-49f4-99c3-65425cbb354e",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Voies 2 et 4 et Accès Voie 6 / Passerelle",
    "source_location": "Passerelle / Voies 2 et 4 et Accès Voie 6",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:0e10024d-00a4-4955-8fa6-32b66da9cbef",
+   "id": "sncf_lift_status@d469fc530417:0e10024d-00a4-4955-8fa6-32b66da9cbef",
    "lift_id": "0e10024d-00a4-4955-8fa6-32b66da9cbef",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "OK",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Hall / Voies C et E",
    "source_location": "Voies C et E / Hall",
    "state": "AVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:a6ceb129-d612-4eb6-8296-2e33511384d1",
+   "id": "sncf_lift_status@d469fc530417:a6ceb129-d612-4eb6-8296-2e33511384d1",
    "lift_id": "a6ceb129-d612-4eb6-8296-2e33511384d1",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "KO",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Hall / Voies A et B",
    "source_location": "Voies A et B / Hall",
    "state": "UNAVAILABLE"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:a72a7b3c-6dcb-4e34-bec0-7b81b2b58f5d",
+   "id": "sncf_lift_status@d469fc530417:a72a7b3c-6dcb-4e34-bec0-7b81b2b58f5d",
    "lift_id": "a72a7b3c-6dcb-4e34-bec0-7b81b2b58f5d",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Av. de l'URSS sous pont rail / Avenue Jules Julien / Voie 2 (BV)",
    "source_location": "Voie 2 / Sortie Avenue de l’URSS / Sortie Avenue Jules Julien",
    "state": "UNKNOWN"
   },
   {
-   "id": "sncf_lift_status@b8f3fbfa98e6:ee54abbf-ef00-47a3-b403-c62c2a2ee8f2",
+   "id": "sncf_lift_status@d469fc530417:ee54abbf-ef00-47a3-b403-c62c2a2ee8f2",
    "lift_id": "ee54abbf-ef00-47a3-b403-c62c2a2ee8f2",
-   "observed_at": "2026-11-30T14:30:14+00:00",
+   "observed_at": "2026-12-01T06:30:14+00:00",
    "raw_state": "INCONNU",
-   "snapshot_id": "sncf_lift_status@b8f3fbfa98e6",
+   "snapshot_id": "sncf_lift_status@d469fc530417",
    "source_label": "Ascenseur - Souterrain / Voie 1",
    "source_location": "Quai 2 voie 1 / Sortie Avenue Jules Julien / Sortie Avenue de l’URSS",
    "state": "UNKNOWN"
@@ -19424,10 +19432,6 @@
    "zone_id": "OCE87612028"
   },
   {
-   "line_id": "FR:Line::2DF95135-3422-4DBA-9B8B-B9D470AC18EC:",
-   "zone_id": "OCE87612028"
-  },
-  {
    "line_id": "FR:Line::52D5BA37-0A0E-43ED-AB0D-DAF12888D586:",
    "zone_id": "OCE87612028"
   },
@@ -19468,11 +19472,19 @@
    "zone_id": "OCE87613042"
   },
   {
+   "line_id": "FR:Line::e903aa93-d023-451c-af27-bac68d4381d0:",
+   "zone_id": "OCE87613042"
+  },
+  {
    "line_id": "FR:Line::2a6a381b-90fe-4ec1-8d71-4fd7f347e38f:",
    "zone_id": "OCE87613059"
   },
   {
    "line_id": "FR:Line::D50D2493-4502-41C7-B0CE-70D8B2CDD4A5:",
+   "zone_id": "OCE87613059"
+  },
+  {
+   "line_id": "FR:Line::e903aa93-d023-451c-af27-bac68d4381d0:",
    "zone_id": "OCE87613059"
   },
   {
@@ -19481,6 +19493,10 @@
   },
   {
    "line_id": "FR:Line::D50D2493-4502-41C7-B0CE-70D8B2CDD4A5:",
+   "zone_id": "OCE87613075"
+  },
+  {
+   "line_id": "FR:Line::e903aa93-d023-451c-af27-bac68d4381d0:",
    "zone_id": "OCE87613075"
   },
   {
@@ -19508,6 +19524,10 @@
    "zone_id": "OCE87613091"
   },
   {
+   "line_id": "OCESN-87547000-87613091",
+   "zone_id": "OCE87613091"
+  },
+  {
    "line_id": "FR:Line::11F076F8-55AD-4273-8679-AB5D0FBE8F9E:",
    "zone_id": "OCE87613109"
   },
@@ -19525,6 +19545,10 @@
   },
   {
    "line_id": "FR:Line::D50D2493-4502-41C7-B0CE-70D8B2CDD4A5:",
+   "zone_id": "OCE87613109"
+  },
+  {
+   "line_id": "FR:Line::e903aa93-d023-451c-af27-bac68d4381d0:",
    "zone_id": "OCE87613109"
   },
   {
@@ -19568,11 +19592,19 @@
    "zone_id": "OCE87613224"
   },
   {
+   "line_id": "FR:Line::e903aa93-d023-451c-af27-bac68d4381d0:",
+   "zone_id": "OCE87613224"
+  },
+  {
    "line_id": "FR:Line::2a6a381b-90fe-4ec1-8d71-4fd7f347e38f:",
    "zone_id": "OCE87613232"
   },
   {
    "line_id": "FR:Line::D50D2493-4502-41C7-B0CE-70D8B2CDD4A5:",
+   "zone_id": "OCE87613232"
+  },
+  {
+   "line_id": "FR:Line::e903aa93-d023-451c-af27-bac68d4381d0:",
    "zone_id": "OCE87613232"
   },
   {
@@ -19581,6 +19613,10 @@
   },
   {
    "line_id": "FR:Line::D50D2493-4502-41C7-B0CE-70D8B2CDD4A5:",
+   "zone_id": "OCE87613257"
+  },
+  {
+   "line_id": "FR:Line::e903aa93-d023-451c-af27-bac68d4381d0:",
    "zone_id": "OCE87613257"
   },
   {
@@ -19632,6 +19668,10 @@
    "zone_id": "OCE87613422"
   },
   {
+   "line_id": "FR:Line::e903aa93-d023-451c-af27-bac68d4381d0:",
+   "zone_id": "OCE87613422"
+  },
+  {
    "line_id": "FR:Line::11F076F8-55AD-4273-8679-AB5D0FBE8F9E:",
    "zone_id": "OCE87613463"
   },
@@ -19673,6 +19713,10 @@
   },
   {
    "line_id": "FR:Line::D50D2493-4502-41C7-B0CE-70D8B2CDD4A5:",
+   "zone_id": "OCE87613661"
+  },
+  {
+   "line_id": "FR:Line::e903aa93-d023-451c-af27-bac68d4381d0:",
    "zone_id": "OCE87613661"
   },
   {
@@ -19761,10 +19805,6 @@
   },
   {
    "line_id": "FR:Line::1CEA14EA-7F5A-4D44-A739-F6A13138F139:",
-   "zone_id": "OCE87615112"
-  },
-  {
-   "line_id": "FR:Line::2DF95135-3422-4DBA-9B8B-B9D470AC18EC:",
    "zone_id": "OCE87615112"
   },
   {
@@ -20052,10 +20092,6 @@
    "zone_id": "OCE87618207"
   },
   {
-   "line_id": "FR:Line::2DF95135-3422-4DBA-9B8B-B9D470AC18EC:",
-   "zone_id": "OCE87618207"
-  },
-  {
    "line_id": "FR:Line::52D5BA37-0A0E-43ED-AB0D-DAF12888D586:",
    "zone_id": "OCE87618207"
   },
@@ -20128,10 +20164,6 @@
    "zone_id": "OCE87671008"
   },
   {
-   "line_id": "OCESN-87671008-87671339",
-   "zone_id": "OCE87671008"
-  },
-  {
    "line_id": "FR:Line::148cb049-2cd5-4f43-8640-5b4a3ae6e128:",
    "zone_id": "OCE87671123"
   },
@@ -20181,10 +20213,6 @@
   },
   {
    "line_id": "OCESN-87671008-87547000",
-   "zone_id": "OCE87671339"
-  },
-  {
-   "line_id": "OCESN-87671008-87671339",
    "zone_id": "OCE87671339"
   },
   {
@@ -20400,6 +20428,10 @@
    "zone_id": "OCE87773002"
   },
   {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
+   "zone_id": "OCE87773002"
+  },
+  {
    "line_id": "FR:Line::eed1f4f9-faf0-4ff5-a0a9-54e6e17ca1b4:",
    "zone_id": "OCE87773002"
   },
@@ -20465,6 +20497,10 @@
   },
   {
    "line_id": "FR:Line::C51AD929-0AAF-4A21-8B81-C1C0102525F5:",
+   "zone_id": "OCE87773200"
+  },
+  {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
    "zone_id": "OCE87773200"
   },
   {
@@ -20769,6 +20805,10 @@
   },
   {
    "line_id": "FR:Line::C740EC91-0E03-4C5E-BA50-463B09FEE5E4:",
+   "zone_id": "OCE87775007"
+  },
+  {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
    "zone_id": "OCE87775007"
   },
   {
@@ -21168,6 +21208,10 @@
    "zone_id": "OCE87781005"
   },
   {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
+   "zone_id": "OCE87781005"
+  },
+  {
    "line_id": "FR:Line::b262568e-13b4-4352-bcf6-2b290ec3644f:",
    "zone_id": "OCE87781005"
   },
@@ -21224,10 +21268,6 @@
    "zone_id": "OCE87781104"
   },
   {
-   "line_id": "FR:Line::2DF95135-3422-4DBA-9B8B-B9D470AC18EC:",
-   "zone_id": "OCE87781104"
-  },
-  {
    "line_id": "FR:Line::3418b67d-a81f-4dde-b3b0-60cc96ed86f4:",
    "zone_id": "OCE87781104"
   },
@@ -21265,6 +21305,10 @@
   },
   {
    "line_id": "FR:Line::E5FF5D61-7D3C-4DDA-9663-3C36510681CF:",
+   "zone_id": "OCE87781104"
+  },
+  {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
    "zone_id": "OCE87781104"
   },
   {
@@ -21357,6 +21401,10 @@
   },
   {
    "line_id": "FR:Line::C51AD929-0AAF-4A21-8B81-C1C0102525F5:",
+   "zone_id": "OCE87781278"
+  },
+  {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
    "zone_id": "OCE87781278"
   },
   {
@@ -21684,6 +21732,10 @@
    "zone_id": "OCE87784009"
   },
   {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
+   "zone_id": "OCE87784009"
+  },
+  {
    "line_id": "FR:Line::eed1f4f9-faf0-4ff5-a0a9-54e6e17ca1b4:",
    "zone_id": "OCE87784009"
   },
@@ -21732,6 +21784,10 @@
    "zone_id": "OCE87784207"
   },
   {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
+   "zone_id": "OCE87784207"
+  },
+  {
    "line_id": "OCESN-87547000-87785006",
    "zone_id": "OCE87784207"
   },
@@ -21752,6 +21808,10 @@
    "zone_id": "OCE87784231"
   },
   {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
+   "zone_id": "OCE87784231"
+  },
+  {
    "line_id": "OCESN-87547000-87785006",
    "zone_id": "OCE87784231"
   },
@@ -21772,6 +21832,10 @@
    "zone_id": "OCE87784256"
   },
   {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
+   "zone_id": "OCE87784256"
+  },
+  {
    "line_id": "OCESN-87547000-87785006",
    "zone_id": "OCE87784256"
   },
@@ -21792,6 +21856,10 @@
    "zone_id": "OCE87784264"
   },
   {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
+   "zone_id": "OCE87784264"
+  },
+  {
    "line_id": "OCESN-87547000-87785006",
    "zone_id": "OCE87784264"
   },
@@ -21809,6 +21877,10 @@
   },
   {
    "line_id": "FR:Line::E5FF5D61-7D3C-4DDA-9663-3C36510681CF:",
+   "zone_id": "OCE87784298"
+  },
+  {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
    "zone_id": "OCE87784298"
   },
   {
@@ -21901,6 +21973,10 @@
   },
   {
    "line_id": "FR:Line::E5FF5D61-7D3C-4DDA-9663-3C36510681CF:",
+   "zone_id": "OCE87785006"
+  },
+  {
+   "line_id": "FR:Line::ac342a6c-fac9-468e-bf4e-d245d7fb6ce8:",
    "zone_id": "OCE87785006"
   },
   {

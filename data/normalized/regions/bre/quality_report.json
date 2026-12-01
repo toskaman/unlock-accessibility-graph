@@ -19,8 +19,8 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 114,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 58,
-  "status_UNAVAILABLE": 1,
+  "status_AVAILABLE": 56,
+  "status_UNAVAILABLE": 3,
   "status_UNKNOWN": 3,
   "zone_line_links": 338,
   "zones": 114
@@ -35,10 +35,10 @@
  },
  "serves_derivations": {
   "VOIE_TOKEN": 65,
-  "NAMED_SPACE": 71,
   "NAMED_SPACE_WITH_TRACK": 5,
-  "UNSPECIFIED_END": 4,
-  "NAME_VOIE_TOKEN": 2
+  "NAMED_SPACE": 71,
+  "NAME_VOIE_TOKEN": 2,
+  "UNSPECIFIED_END": 4
  },
  "unmatched_tokens": [
   {
