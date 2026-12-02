@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3424,
+  "gtfs_stop_areas": 3428,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 115,
   "lifts_no_resolved_end": 1,
@@ -19,9 +19,9 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 145,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 97,
-  "status_UNAVAILABLE": 14,
-  "status_UNKNOWN": 4,
+  "status_AVAILABLE": 93,
+  "status_UNAVAILABLE": 19,
+  "status_UNKNOWN": 3,
   "zone_line_links": 430,
   "zones": 145
  },
@@ -46,13 +46,13 @@
   },
   {
    "station": "Septèmes-les-Vallons",
-   "lift_id": "02712160-6bfa-4e69-bef4-a9cc6a0c658b",
-   "token": "b"
+   "lift_id": "f6ab887b-46fe-44bb-b066-ec97207fe2ad",
+   "token": "a"
   },
   {
    "station": "Septèmes-les-Vallons",
-   "lift_id": "f6ab887b-46fe-44bb-b066-ec97207fe2ad",
-   "token": "a"
+   "lift_id": "02712160-6bfa-4e69-bef4-a9cc6a0c658b",
+   "token": "b"
   },
   {
    "station": "Arles",

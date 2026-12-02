@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3424,
+  "gtfs_stop_areas": 3428,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 115,
   "lifts_no_resolved_end": 2,
@@ -19,8 +19,8 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 298,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 96,
-  "status_UNAVAILABLE": 7,
+  "status_AVAILABLE": 95,
+  "status_UNAVAILABLE": 8,
   "status_UNKNOWN": 12,
   "zone_line_links": 805,
   "zones": 298
@@ -53,13 +53,13 @@
   },
   {
    "station": "Cenon",
-   "lift_id": "553897c7-5f38-4054-97b1-df84176badfa",
-   "token": "1"
+   "lift_id": "d842cbc1-0c8f-46d4-83f2-544b63d07f52",
+   "token": "2"
   },
   {
    "station": "Cenon",
-   "lift_id": "d842cbc1-0c8f-46d4-83f2-544b63d07f52",
-   "token": "2"
+   "lift_id": "553897c7-5f38-4054-97b1-df84176badfa",
+   "token": "1"
   },
   {
    "station": "Talence Médoquine",

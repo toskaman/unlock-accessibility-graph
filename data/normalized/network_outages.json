@@ -1,6 +1,6 @@
 {
 "format": "unlock-outages/1",
-"observed_at": "2026-12-01T06:50:35+00:00",
+"observed_at": "2026-12-02T04:24:55+00:00",
 "source": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "dataset": {
 "key": "prim_lift_outages",
@@ -8,22 +8,22 @@
 "publisher": "Île-de-France Mobilités (PRIM)",
 "url": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "file": "prim/line_reports.json",
-"bytes": 27072178,
-"sha256": "1e5f1c37b8f6692f82c7351ea8d0b46750524326ccb40cb357fb9a2caaa302f3",
-"retrieved_at": "2026-12-01T06:50:35+00:00",
+"bytes": 27851303,
+"sha256": "3f5c3228ae88f4f5484a72a7e40adf8799f396fab3c196af9e2a0295f4aa0623",
+"retrieved_at": "2026-12-02T04:24:55+00:00",
 "publisher_modified": null,
 "licence": "Licence Mobilités",
 "licence_url": "https://prim.iledefrance-mobilites.fr/fr/licences",
 "role": "Lift outages published to passengers and re-users for RATP and SNCF stations, with location text"
 },
 "feed_last_lift_update": "2026-10-09T09:53:34",
-"feed_non_lift_last_update": "2026-12-01T07:49:46",
+"feed_non_lift_last_update": "2026-12-02T05:23:50",
 "counts": {
 "lifts": 356,
 "messages": 1044,
 "affects_DIRECTION_MATCH": 35,
 "affects_LINE_AT_STATION": 76,
-"affects_RAIL_STATION": 474,
+"affects_RAIL_STATION": 477,
 "operator_RATP": 89,
 "operator_SNCF_GC": 264,
 "operator_UNKNOWN": 3,
@@ -2417,7 +2417,7 @@
 "id": "GC:1234",
 "operator": "SNCF_GC",
 "station_zone_id": "65562",
-"stop_area_name": "Deuil - Montmagny (Montmagny)",
+"stop_area_name": "Deuil - Montmagny (Deuil-la-Barre)",
 "lines": [
 "IDFM:C01247",
 "IDFM:C01737",
@@ -2449,7 +2449,7 @@
 "id": "GC:1235",
 "operator": "SNCF_GC",
 "station_zone_id": "65562",
-"stop_area_name": "Deuil - Montmagny (Montmagny)",
+"stop_area_name": "Deuil - Montmagny (Deuil-la-Barre)",
 "lines": [
 "IDFM:C01247",
 "IDFM:C01737",
@@ -2602,6 +2602,12 @@
 "placement": "PLACED",
 "affects": [
 {
+"platform_id": "IDFM:470776",
+"line_id": "IDFM:C01748",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
 "platform_id": "IDFM:472013",
 "line_id": "IDFM:C01748",
 "derivation": "RAIL_STATION",
@@ -2669,6 +2675,12 @@
 "announced_until": null,
 "placement": "PLACED",
 "affects": [
+{
+"platform_id": "IDFM:471646",
+"line_id": "IDFM:C01857",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
 {
 "platform_id": "IDFM:472718",
 "line_id": "IDFM:C01857",
@@ -2964,6 +2976,12 @@
 "announced_until": null,
 "placement": "PLACED",
 "affects": [
+{
+"platform_id": "IDFM:471918",
+"line_id": "IDFM:C01744",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
 {
 "platform_id": "IDFM:472319",
 "line_id": "IDFM:C01744",
@@ -8920,7 +8938,7 @@
 "id": "GC:653",
 "operator": "SNCF_GC",
 "station_zone_id": "426083",
-"stop_area_name": "Stains la Cerisaie (Stains)",
+"stop_area_name": "Stains La Cerisaie (Stains)",
 "lines": [
 "IDFM:C01245",
 "IDFM:C01253",
@@ -8951,7 +8969,7 @@
 "id": "GC:656",
 "operator": "SNCF_GC",
 "station_zone_id": "426083",
-"stop_area_name": "Stains la Cerisaie (Stains)",
+"stop_area_name": "Stains La Cerisaie (Stains)",
 "lines": [
 "IDFM:C01245",
 "IDFM:C01253",
@@ -11367,6 +11385,11 @@
 "IDFM:C01745",
 "IDFM:C01848",
 "IDFM:C02032",
+"IDFM:C02574",
+"IDFM:C02575",
+"IDFM:C02576",
+"IDFM:C02577",
+"IDFM:C02578",
 "IDFM:C02580",
 "IDFM:C02594"
 ],
@@ -11560,6 +11583,11 @@
 "IDFM:C01745",
 "IDFM:C01848",
 "IDFM:C02032",
+"IDFM:C02574",
+"IDFM:C02575",
+"IDFM:C02576",
+"IDFM:C02577",
+"IDFM:C02578",
 "IDFM:C02580",
 "IDFM:C02594"
 ],
@@ -11631,6 +11659,11 @@
 "IDFM:C01745",
 "IDFM:C01848",
 "IDFM:C02032",
+"IDFM:C02574",
+"IDFM:C02575",
+"IDFM:C02576",
+"IDFM:C02577",
+"IDFM:C02578",
 "IDFM:C02580",
 "IDFM:C02594"
 ],

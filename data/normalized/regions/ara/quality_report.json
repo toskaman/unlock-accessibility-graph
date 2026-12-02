@@ -1,14 +1,13 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3424,
+  "gtfs_stop_areas": 3428,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 228,
   "lifts_no_resolved_end": 6,
-  "lifts_one_resolved_end": 5,
-  "lifts_two_resolved_ends": 217,
-  "lifts_with_status_record": 227,
-  "lifts_without_status_record": 1,
-  "lines_non_bus": 141,
+  "lifts_one_resolved_end": 6,
+  "lifts_two_resolved_ends": 216,
+  "lifts_with_status_record": 228,
+  "lines_non_bus": 142,
   "netex_stop_places_in_region": 328,
   "netex_stop_places_total": 2800,
   "quay_step_free_ACCESSIBLE": 234,
@@ -20,42 +19,37 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 328,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 212,
-  "status_UNAVAILABLE": 11,
-  "status_UNKNOWN": 4,
-  "zone_line_links": 1173,
+  "status_AVAILABLE": 201,
+  "status_UNAVAILABLE": 21,
+  "status_UNKNOWN": 6,
+  "zone_line_links": 1175,
   "zones": 328
  },
  "space_roles": {
   "PLATFORM": 216,
   "EXIT": 71,
   "CONNECTOR": 70,
-  "UNSPECIFIED": 17,
+  "UNSPECIFIED": 18,
   "UNRESOLVED_PLATFORM": 17,
   "UNRESOLVED": 15
  },
  "serves_derivations": {
-  "NAMED_SPACE": 272,
-  "VOIE_TOKEN": 246,
+  "NAMED_SPACE": 271,
+  "VOIE_TOKEN": 245,
   "NAMED_SPACE_WITH_TRACK": 27,
-  "NAME_VOIE_TOKEN": 5,
-  "UNSPECIFIED_END": 17
+  "NAME_VOIE_TOKEN": 6,
+  "UNSPECIFIED_END": 18
  },
  "unmatched_tokens": [
-  {
-   "station": "Balbigny",
-   "lift_id": "9edcb748-ef86-4a0a-bbbb-954d553fa099",
-   "token": "2"
-  },
   {
    "station": "Balbigny",
    "lift_id": "a7a1e77d-0c0f-41f8-b444-08c57185426a",
    "token": "1"
   },
   {
-   "station": "L'Arbresle",
-   "lift_id": "43a6d4ac-9b12-4ae5-b24c-8523c20b7dc4",
-   "token": "1"
+   "station": "Balbigny",
+   "lift_id": "9edcb748-ef86-4a0a-bbbb-954d553fa099",
+   "token": "2"
   },
   {
    "station": "L'Arbresle",
@@ -63,8 +57,8 @@
    "token": "2"
   },
   {
-   "station": "Loriol-sur-Drôme",
-   "lift_id": "fb96815b-479b-4fcf-aa67-8ea2acb02431",
+   "station": "L'Arbresle",
+   "lift_id": "43a6d4ac-9b12-4ae5-b24c-8523c20b7dc4",
    "token": "1"
   },
   {
@@ -73,8 +67,8 @@
    "token": "2"
   },
   {
-   "station": "Livron-sur-Drôme",
-   "lift_id": "f7b519e6-1672-497c-85fd-5f7fbe7d49f8",
+   "station": "Loriol-sur-Drôme",
+   "lift_id": "fb96815b-479b-4fcf-aa67-8ea2acb02431",
    "token": "1"
   },
   {
@@ -83,14 +77,19 @@
    "token": "2"
   },
   {
-   "station": "Lancey",
-   "lift_id": "55524687-4a3d-4fce-bf51-530d6cfe23dd",
-   "token": "2"
+   "station": "Livron-sur-Drôme",
+   "lift_id": "f7b519e6-1672-497c-85fd-5f7fbe7d49f8",
+   "token": "1"
   },
   {
    "station": "Lancey",
    "lift_id": "29426fd2-50c2-474e-bba3-d82148af46f0",
    "token": "1"
+  },
+  {
+   "station": "Lancey",
+   "lift_id": "55524687-4a3d-4fce-bf51-530d6cfe23dd",
+   "token": "2"
   },
   {
    "station": "Feurs",
@@ -104,17 +103,12 @@
   },
   {
    "station": "Quincieux",
-   "lift_id": "50b6c00d-df78-4e28-a0da-db621bae8fad",
-   "token": "2"
-  },
-  {
-   "station": "Quincieux",
    "lift_id": "feaa91dd-44b7-47ea-8f60-d1dca162965d",
    "token": "1"
   },
   {
-   "station": "Irigny Yvours",
-   "lift_id": "1a94bb08-adcd-4eb4-8dc5-06a600831375",
+   "station": "Quincieux",
+   "lift_id": "50b6c00d-df78-4e28-a0da-db621bae8fad",
    "token": "2"
   },
   {
@@ -123,19 +117,24 @@
    "token": "1"
   },
   {
+   "station": "Irigny Yvours",
+   "lift_id": "1a94bb08-adcd-4eb4-8dc5-06a600831375",
+   "token": "2"
+  },
+  {
    "station": "Villefranche-sur-Saône",
    "lift_id": "85120451-625b-44fa-86d0-ea39b5a9044b",
    "token": "3"
   },
   {
    "station": "Voiron",
-   "lift_id": "099380d1-5eae-49ee-9961-c1b31cce824e",
-   "token": "2"
+   "lift_id": "f81c1f97-c914-4465-b347-cd393bbac252",
+   "token": "2bis"
   },
   {
    "station": "Voiron",
-   "lift_id": "f81c1f97-c914-4465-b347-cd393bbac252",
-   "token": "2bis"
+   "lift_id": "099380d1-5eae-49ee-9961-c1b31cce824e",
+   "token": "2"
   }
  ],
  "unmatched_token_count": 19,

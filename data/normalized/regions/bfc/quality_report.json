@@ -1,13 +1,13 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3424,
+  "gtfs_stop_areas": 3428,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 67,
   "lifts_no_resolved_end": 3,
   "lifts_one_resolved_end": 3,
   "lifts_two_resolved_ends": 61,
   "lifts_with_status_record": 67,
-  "lines_non_bus": 81,
+  "lines_non_bus": 82,
   "netex_stop_places_in_region": 195,
   "netex_stop_places_total": 2800,
   "quay_step_free_ACCESSIBLE": 77,
@@ -19,10 +19,10 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 195,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 59,
-  "status_UNAVAILABLE": 2,
+  "status_AVAILABLE": 44,
+  "status_UNAVAILABLE": 17,
   "status_UNKNOWN": 6,
-  "zone_line_links": 617,
+  "zone_line_links": 618,
   "zones": 195
  },
  "space_roles": {
@@ -36,8 +36,8 @@
   "NAMED_SPACE": 71,
   "VOIE_TOKEN": 76,
   "NAMED_SPACE_WITH_TRACK": 8,
-  "NAME_VOIE_TOKEN": 6,
   "UNSPECIFIED_END": 9,
+  "NAME_VOIE_TOKEN": 6,
   "QUAI_NUMBER": 2
  },
  "unmatched_tokens": [
@@ -73,6 +73,11 @@
   },
   {
    "station": "Chalon-sur-Saône",
+   "lift_id": "d597c619-7e4e-4b5d-b3ef-8f90324e4b65",
+   "token": "5"
+  },
+  {
+   "station": "Chalon-sur-Saône",
    "lift_id": "329643d3-ba6c-47c1-85ab-3c1903a6960a",
    "token": "3"
   },
@@ -80,11 +85,6 @@
    "station": "Chalon-sur-Saône",
    "lift_id": "77bc5106-b8c9-4c25-af18-d0807266dfb3",
    "token": "4"
-  },
-  {
-   "station": "Chalon-sur-Saône",
-   "lift_id": "d597c619-7e4e-4b5d-b3ef-8f90324e4b65",
-   "token": "5"
   }
  ],
  "unmatched_token_count": 9,
