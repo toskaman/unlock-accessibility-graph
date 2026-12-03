@@ -1,6 +1,6 @@
 {
 "format": "unlock-outages/1",
-"observed_at": "2026-12-02T04:24:55+00:00",
+"observed_at": "2026-12-03T04:57:32+00:00",
 "source": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "dataset": {
 "key": "prim_lift_outages",
@@ -8,22 +8,22 @@
 "publisher": "Île-de-France Mobilités (PRIM)",
 "url": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "file": "prim/line_reports.json",
-"bytes": 27851303,
-"sha256": "3f5c3228ae88f4f5484a72a7e40adf8799f396fab3c196af9e2a0295f4aa0623",
-"retrieved_at": "2026-12-02T04:24:55+00:00",
+"bytes": 27927734,
+"sha256": "94c5b20bf0b3082fa1fb750d7261afb269ba25261b4c6673b33574aa6b929097",
+"retrieved_at": "2026-12-03T04:57:32+00:00",
 "publisher_modified": null,
 "licence": "Licence Mobilités",
 "licence_url": "https://prim.iledefrance-mobilites.fr/fr/licences",
 "role": "Lift outages published to passengers and re-users for RATP and SNCF stations, with location text"
 },
 "feed_last_lift_update": "2026-10-09T09:53:34",
-"feed_non_lift_last_update": "2026-12-02T05:23:50",
+"feed_non_lift_last_update": "2026-12-03T05:54:12",
 "counts": {
 "lifts": 356,
 "messages": 1044,
 "affects_DIRECTION_MATCH": 35,
 "affects_LINE_AT_STATION": 76,
-"affects_RAIL_STATION": 477,
+"affects_RAIL_STATION": 494,
 "operator_RATP": 89,
 "operator_SNCF_GC": 264,
 "operator_UNKNOWN": 3,
@@ -203,8 +203,7 @@
 "IDFM:C01390",
 "IDFM:C01740",
 "IDFM:C01741",
-"IDFM:C01840",
-"IDFM:C01847"
+"IDFM:C01840"
 ],
 "first_reported": "2026-07-26T08:27:54",
 "last_update": "2026-09-11T17:49:25",
@@ -1143,7 +1142,6 @@
 "IDFM:C01735",
 "IDFM:C01737",
 "IDFM:C01746",
-"IDFM:C01842",
 "IDFM:C02624",
 "IDFM:C02675"
 ],
@@ -1189,7 +1187,6 @@
 "IDFM:C01735",
 "IDFM:C01737",
 "IDFM:C01746",
-"IDFM:C01842",
 "IDFM:C02624",
 "IDFM:C02675"
 ],
@@ -1248,7 +1245,6 @@
 "IDFM:C01735",
 "IDFM:C01737",
 "IDFM:C01746",
-"IDFM:C01842",
 "IDFM:C02624",
 "IDFM:C02675"
 ],
@@ -1520,6 +1516,12 @@
 "line_id": "IDFM:C01729",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:44201",
+"line_id": "IDFM:C01730",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
 }
 ],
 "directions": []
@@ -1554,6 +1556,12 @@
 {
 "platform_id": "IDFM:monomodalStopPlace:44201",
 "line_id": "IDFM:C01729",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:44201",
+"line_id": "IDFM:C01730",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
 }
@@ -1773,7 +1781,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -1836,6 +1843,12 @@
 {
 "platform_id": "IDFM:monomodalStopPlace:44201",
 "line_id": "IDFM:C01729",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:44201",
+"line_id": "IDFM:C01730",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
 }
@@ -2977,6 +2990,12 @@
 "placement": "PLACED",
 "affects": [
 {
+"platform_id": "IDFM:471650",
+"line_id": "IDFM:C01744",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
 "platform_id": "IDFM:471918",
 "line_id": "IDFM:C01744",
 "derivation": "RAIL_STATION",
@@ -3054,6 +3073,24 @@
 "announced_until": null,
 "placement": "PLACED",
 "affects": [
+{
+"platform_id": "IDFM:471022",
+"line_id": "IDFM:C01746",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:471186",
+"line_id": "IDFM:C01863",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:472861",
+"line_id": "IDFM:C01746",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
 {
 "platform_id": "IDFM:monomodalStopPlace:462394",
 "line_id": "IDFM:C01728",
@@ -3138,6 +3175,24 @@
 "announced_until": null,
 "placement": "PLACED",
 "affects": [
+{
+"platform_id": "IDFM:471022",
+"line_id": "IDFM:C01746",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:471186",
+"line_id": "IDFM:C01863",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:472861",
+"line_id": "IDFM:C01746",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
 {
 "platform_id": "IDFM:monomodalStopPlace:462394",
 "line_id": "IDFM:C01728",
@@ -3933,7 +3988,6 @@
 "IDFM:C01740",
 "IDFM:C01741",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02314"
 ],
 "first_reported": "2026-09-28T07:29:05",
@@ -4673,6 +4727,12 @@
 "line_id": "IDFM:C01729",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:43044",
+"line_id": "IDFM:C01730",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
 }
 ],
 "directions": [
@@ -4712,6 +4772,12 @@
 "line_id": "IDFM:C01729",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:43096",
+"line_id": "IDFM:C01730",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
 }
 ],
 "directions": [
@@ -4749,6 +4815,12 @@
 {
 "platform_id": "IDFM:monomodalStopPlace:43096",
 "line_id": "IDFM:C01729",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:43096",
+"line_id": "IDFM:C01730",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
 }
@@ -4791,6 +4863,12 @@
 "line_id": "IDFM:C01729",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:43096",
+"line_id": "IDFM:C01730",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
 }
 ],
 "directions": [
@@ -4829,6 +4907,12 @@
 {
 "platform_id": "IDFM:monomodalStopPlace:43096",
 "line_id": "IDFM:C01729",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:43096",
+"line_id": "IDFM:C01730",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
 }
@@ -6320,7 +6404,6 @@
 "IDFM:C01805",
 "IDFM:C01807",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02300",
 "IDFM:C02301",
 "IDFM:C02304"
@@ -6442,8 +6525,7 @@
 "stop_area_name": "Le Val d'Or (Saint-Cloud)",
 "lines": [
 "IDFM:C01740",
-"IDFM:C01741",
-"IDFM:C01847"
+"IDFM:C01741"
 ],
 "first_reported": "2026-09-08T13:42:54",
 "last_update": "2026-09-08T13:43:02",
@@ -6473,8 +6555,7 @@
 "stop_area_name": "Le Val d'Or (Saint-Cloud)",
 "lines": [
 "IDFM:C01740",
-"IDFM:C01741",
-"IDFM:C01847"
+"IDFM:C01741"
 ],
 "first_reported": "2026-08-13T18:31:47",
 "last_update": "2026-09-29T14:31:08",
@@ -6507,8 +6588,7 @@
 "stop_area_name": "Le Val d'Or (Saint-Cloud)",
 "lines": [
 "IDFM:C01740",
-"IDFM:C01741",
-"IDFM:C01847"
+"IDFM:C01741"
 ],
 "first_reported": "2026-09-07T18:42:09",
 "last_update": "2026-09-07T18:42:19",
@@ -6536,8 +6616,7 @@
 "stop_area_name": "Le Val d'Or (Saint-Cloud)",
 "lines": [
 "IDFM:C01740",
-"IDFM:C01741",
-"IDFM:C01847"
+"IDFM:C01741"
 ],
 "first_reported": "2026-09-29T14:08:39",
 "last_update": "2026-09-29T14:08:47",
@@ -6586,7 +6665,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -6737,7 +6815,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -6785,8 +6862,7 @@
 "IDFM:C00698",
 "IDFM:C00699",
 "IDFM:C01691",
-"IDFM:C01740",
-"IDFM:C01847"
+"IDFM:C01740"
 ],
 "first_reported": "2026-09-26T17:27:37",
 "last_update": "2026-09-26T17:27:46",
@@ -7997,7 +8073,6 @@
 "IDFM:C01472",
 "IDFM:C01737",
 "IDFM:C01746",
-"IDFM:C01842",
 "IDFM:C02624"
 ],
 "first_reported": "2026-08-04T06:47:16",
@@ -8218,7 +8293,6 @@
 "IDFM:C01431",
 "IDFM:C01737",
 "IDFM:C01746",
-"IDFM:C01842",
 "IDFM:C02463"
 ],
 "first_reported": "2026-08-27T06:33:10",
@@ -8257,7 +8331,6 @@
 "IDFM:C01431",
 "IDFM:C01737",
 "IDFM:C01746",
-"IDFM:C01842",
 "IDFM:C02463"
 ],
 "first_reported": "2026-09-18T07:41:31",
@@ -9008,7 +9081,6 @@
 "IDFM:C00062",
 "IDFM:C00064",
 "IDFM:C01736",
-"IDFM:C01845",
 "IDFM:C02642"
 ],
 "first_reported": "2026-07-31T10:29:34",
@@ -9142,7 +9214,6 @@
 "IDFM:C00062",
 "IDFM:C00064",
 "IDFM:C01736",
-"IDFM:C01845",
 "IDFM:C02642"
 ],
 "first_reported": "2026-07-28T17:57:11",
@@ -10174,6 +10245,12 @@
 "line_id": "IDFM:C01729",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:43176",
+"line_id": "IDFM:C01730",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
 }
 ],
 "directions": [
@@ -10702,6 +10779,12 @@
 "line_id": "IDFM:C01729",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:43176",
+"line_id": "IDFM:C01730",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
 }
 ],
 "directions": []
@@ -11093,7 +11176,6 @@
 "lines": [
 "IDFM:C01197",
 "IDFM:C01740",
-"IDFM:C01847",
 "IDFM:C02744"
 ],
 "first_reported": "2026-09-27T05:51:13",
@@ -11126,7 +11208,6 @@
 "lines": [
 "IDFM:C01197",
 "IDFM:C01740",
-"IDFM:C01847",
 "IDFM:C02744"
 ],
 "first_reported": "2026-08-01T23:02:32",
@@ -12046,7 +12127,6 @@
 "IDFM:C00163",
 "IDFM:C00172",
 "IDFM:C01736",
-"IDFM:C01845",
 "IDFM:C01952",
 "IDFM:C01953",
 "IDFM:C01957",
@@ -12087,7 +12167,6 @@
 "IDFM:C01740",
 "IDFM:C01741",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02300"
 ],
 "first_reported": "2026-08-09T07:09:57",
@@ -12240,7 +12319,6 @@
 "IDFM:C00163",
 "IDFM:C00172",
 "IDFM:C01736",
-"IDFM:C01845",
 "IDFM:C01952",
 "IDFM:C01953",
 "IDFM:C01957",
@@ -14334,7 +14412,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -14391,7 +14468,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -14687,7 +14763,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -14832,7 +14907,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -15377,7 +15451,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -15481,7 +15554,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -15548,7 +15620,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",
@@ -15609,7 +15680,6 @@
 "IDFM:C01741",
 "IDFM:C01742",
 "IDFM:C01840",
-"IDFM:C01847",
 "IDFM:C02248",
 "IDFM:C02249",
 "IDFM:C02269",

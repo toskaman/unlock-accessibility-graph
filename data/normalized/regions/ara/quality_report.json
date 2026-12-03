@@ -19,10 +19,10 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 328,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 201,
-  "status_UNAVAILABLE": 21,
+  "status_AVAILABLE": 215,
+  "status_UNAVAILABLE": 7,
   "status_UNKNOWN": 6,
-  "zone_line_links": 1175,
+  "zone_line_links": 1176,
   "zones": 328
  },
  "space_roles": {
