@@ -1,6 +1,6 @@
 {
 "format": "unlock-outages/1",
-"observed_at": "2026-12-03T04:57:32+00:00",
+"observed_at": "2026-12-04T05:55:15+00:00",
 "source": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "dataset": {
 "key": "prim_lift_outages",
@@ -8,16 +8,16 @@
 "publisher": "Île-de-France Mobilités (PRIM)",
 "url": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "file": "prim/line_reports.json",
-"bytes": 27927734,
-"sha256": "94c5b20bf0b3082fa1fb750d7261afb269ba25261b4c6673b33574aa6b929097",
-"retrieved_at": "2026-12-03T04:57:32+00:00",
+"bytes": 26917517,
+"sha256": "94f30f913e884c8ad3fb07d1ada3403c4cb55f0c20b8c6002321fa35b1ccc288",
+"retrieved_at": "2026-12-04T05:55:15+00:00",
 "publisher_modified": null,
 "licence": "Licence Mobilités",
 "licence_url": "https://prim.iledefrance-mobilites.fr/fr/licences",
 "role": "Lift outages published to passengers and re-users for RATP and SNCF stations, with location text"
 },
 "feed_last_lift_update": "2026-10-09T09:53:34",
-"feed_non_lift_last_update": "2026-12-03T05:54:12",
+"feed_non_lift_last_update": "2026-12-04T06:50:28",
 "counts": {
 "lifts": 356,
 "messages": 1044,
@@ -440,7 +440,6 @@
 "IDFM:C01484",
 "IDFM:C01740",
 "IDFM:C01772",
-"IDFM:C01847",
 "IDFM:C02239"
 ],
 "first_reported": "2026-08-10T07:02:56",
@@ -476,7 +475,6 @@
 "IDFM:C01484",
 "IDFM:C01740",
 "IDFM:C01772",
-"IDFM:C01847",
 "IDFM:C02239"
 ],
 "first_reported": "2026-09-21T11:29:27",
@@ -2701,6 +2699,12 @@
 "line_derivation": "ALL_LINES_AT_STATION"
 },
 {
+"platform_id": "IDFM:472724",
+"line_id": "IDFM:C01857",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
 "platform_id": "IDFM:monomodalStopPlace:43072",
 "line_id": "IDFM:C01727",
 "derivation": "RAIL_STATION",
@@ -4814,15 +4818,9 @@
 "affects": [
 {
 "platform_id": "IDFM:monomodalStopPlace:43096",
-"line_id": "IDFM:C01729",
-"derivation": "RAIL_STATION",
-"line_derivation": "ALL_LINES_AT_STATION"
-},
-{
-"platform_id": "IDFM:monomodalStopPlace:43096",
 "line_id": "IDFM:C01730",
 "derivation": "RAIL_STATION",
-"line_derivation": "ALL_LINES_AT_STATION"
+"line_derivation": "DIRECTION_NAMES_LINE"
 }
 ],
 "directions": [
@@ -7669,7 +7667,7 @@
 "platform_id": "IDFM:monomodalStopPlace:47412",
 "line_id": "IDFM:C01740",
 "derivation": "RAIL_STATION",
-"line_derivation": "ALL_LINES_AT_STATION"
+"line_derivation": "DIRECTION_NAMES_LINE"
 }
 ],
 "directions": [
@@ -7810,6 +7808,12 @@
 "affects": [
 {
 "platform_id": "IDFM:monomodalStopPlace:47412",
+"line_id": "IDFM:C01739",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:47412",
 "line_id": "IDFM:C01740",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
@@ -7870,6 +7874,7 @@
 "IDFM:C01638",
 "IDFM:C01679",
 "IDFM:C01729",
+"IDFM:C01730",
 "IDFM:C01853"
 ],
 "first_reported": "2026-09-10T05:02:35",
@@ -7885,6 +7890,12 @@
 {
 "platform_id": "IDFM:monomodalStopPlace:58498",
 "line_id": "IDFM:C01729",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:monomodalStopPlace:58498",
+"line_id": "IDFM:C01730",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
 }
@@ -7991,19 +8002,7 @@
 "placement": "PLACED",
 "affects": [
 {
-"platform_id": "IDFM:470737",
-"line_id": "IDFM:C02370",
-"derivation": "RAIL_STATION",
-"line_derivation": "DIRECTION_NAMES_LINE"
-},
-{
 "platform_id": "IDFM:470766",
-"line_id": "IDFM:C01744",
-"derivation": "RAIL_STATION",
-"line_derivation": "DIRECTION_NAMES_LINE"
-},
-{
-"platform_id": "IDFM:471389",
 "line_id": "IDFM:C01744",
 "derivation": "RAIL_STATION",
 "line_derivation": "DIRECTION_NAMES_LINE"
@@ -9371,7 +9370,8 @@
 "IDFM:C00649",
 "IDFM:C01635",
 "IDFM:C01739",
-"IDFM:C01846"
+"IDFM:C01846",
+"IDFM:C02875"
 ],
 "first_reported": "2026-08-07T07:03:35",
 "last_update": "2026-09-01T21:37:58",
@@ -9447,7 +9447,8 @@
 "IDFM:C00649",
 "IDFM:C01635",
 "IDFM:C01739",
-"IDFM:C01846"
+"IDFM:C01846",
+"IDFM:C02875"
 ],
 "first_reported": "2026-08-05T16:53:31",
 "last_update": "2026-08-05T16:53:39",
