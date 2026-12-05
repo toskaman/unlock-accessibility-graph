@@ -45,7 +45,7 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-12-04T19:30:15+00:00",
-   "retrieved_at": "2026-12-05T04:19:30+00:00",
+   "retrieved_at": "2026-12-05T14:18:47+00:00",
    "role": "Latest published lift status (OK / KO / INCONNU), refreshed hourly by the publisher",
    "sha256": "920a546df5baf0d5efbf2910caa08ce81fe5dd8847e229cf64d336ca089cd098",
    "title": "Etat de fonctionnement des équipements d'élévatique en gare",
