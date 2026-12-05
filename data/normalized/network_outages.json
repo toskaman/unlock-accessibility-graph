@@ -1,6 +1,6 @@
 {
 "format": "unlock-outages/1",
-"observed_at": "2026-12-05T14:19:00+00:00",
+"observed_at": "2026-12-05T22:17:58+00:00",
 "source": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "dataset": {
 "key": "prim_lift_outages",
@@ -8,16 +8,16 @@
 "publisher": "Île-de-France Mobilités (PRIM)",
 "url": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "file": "prim/line_reports.json",
-"bytes": 26960205,
-"sha256": "bd5f911b6b7f6bfa0822a8369614cb822c2f4ff1dd75a88880a5b20df09a223d",
-"retrieved_at": "2026-12-05T14:19:00+00:00",
+"bytes": 26640673,
+"sha256": "e5ecd3542fce1af08d0d3f45f98de6e87c3eaadbc319438979ee048c6f6ebb4d",
+"retrieved_at": "2026-12-05T22:17:58+00:00",
 "publisher_modified": null,
 "licence": "Licence Mobilités",
 "licence_url": "https://prim.iledefrance-mobilites.fr/fr/licences",
 "role": "Lift outages published to passengers and re-users for RATP and SNCF stations, with location text"
 },
 "feed_last_lift_update": "2026-10-09T09:53:34",
-"feed_non_lift_last_update": "2026-12-05T15:18:12",
+"feed_non_lift_last_update": "2026-12-05T23:16:10",
 "counts": {
 "lifts": 356,
 "messages": 1044,
