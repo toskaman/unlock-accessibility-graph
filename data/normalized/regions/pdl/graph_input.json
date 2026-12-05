@@ -10,17 +10,17 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-11-13T14:00:43+00:00",
-   "retrieved_at": "2026-12-04T05:54:57+00:00",
+   "retrieved_at": "2026-12-05T04:19:23+00:00",
    "role": "Passengers per station per year (2025): a weight for how many people use a station, not a count of wheelchair users; UIC + postcode locate NeTEx stop places in a département since the 2026-11-24 NeTEx carries no INSEE code",
    "sha256": "c6d77aafacf75fffeb3adba132a488588ed27801f6a24c519c91e4c93814dada",
    "title": "Fréquentation en gares",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/frequentation-gares/exports/json"
   },
   {
-   "bytes": 6066839,
+   "bytes": 6110701,
    "file": "sncf_national/sncf-gtfs.zip",
    "gtfs_calendar_span": [
-    "20261203",
+    "20261204",
     "20270531"
    ],
    "key": "sncf_gtfs",
@@ -29,9 +29,9 @@
    "published": null,
    "publisher": "SNCF Voyageurs",
    "publisher_modified": "2025-11-05T13:33:21+00:00",
-   "retrieved_at": "2026-12-04T05:54:55+00:00",
+   "retrieved_at": "2026-12-05T04:19:21+00:00",
    "role": "National train timetables: stations, stop points and stopping patterns for regions outside Île-de-France (second-region network layer)",
-   "sha256": "13f07dc7e054fc565a2f11416a85b88e82e0b33b848ebbdb5634ee13f756e7aa",
+   "sha256": "f300665a0cba5a1e88ca6fc11a48d7117ba4230579141d9323f8e3b07a161350",
    "title": "Horaires SNCF (GTFS théorique TER, Intercités, TGV)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip"
   },
@@ -45,25 +45,25 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-12-04T19:30:15+00:00",
-   "retrieved_at": "2026-12-04T22:29:38+00:00",
+   "retrieved_at": "2026-12-05T04:19:30+00:00",
    "role": "Latest published lift status (OK / KO / INCONNU), refreshed hourly by the publisher",
    "sha256": "920a546df5baf0d5efbf2910caa08ce81fe5dd8847e229cf64d336ca089cd098",
    "title": "Etat de fonctionnement des équipements d'élévatique en gare",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/etat-fonctionnement-elevatique-gare/exports/csv?delimiter=%3B&use_labels=false"
   },
   {
-   "bytes": 16838651,
+   "bytes": 16837964,
    "file": "sncf/SNCF_GC_accessibilite_gares.xml",
    "gtfs_calendar_span": null,
    "key": "sncf_netex_accessibility",
    "licence": "ODbL 1.0",
    "licence_url": "https://data.sncf.com/pages/licence",
-   "published": "2026-12-03T19:08:45Z",
+   "published": "2026-12-04T19:08:36Z",
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-03-27T14:56:48+00:00",
-   "retrieved_at": "2026-12-04T05:54:41+00:00",
+   "retrieved_at": "2026-12-05T04:19:08+00:00",
    "role": "Stations, platforms (quays), platform accessibility assessments, lift equipment and lift location text",
-   "sha256": "a29495c0cf4b4034622e39d41b2f58e35cf99aef3ad769df9b84c0936e581378",
+   "sha256": "89a081b4966ed6e4235224c166e057a285d38c85e4e453b112791ed60f72f839",
    "title": "Accessibilité des gares (NeTEx)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/G&C/NeTEx_accessibilite/SNCF_GC_accessibilite_gares.xml"
   }

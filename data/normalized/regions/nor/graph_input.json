@@ -10,17 +10,17 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-11-13T14:00:43+00:00",
-   "retrieved_at": "2026-12-04T05:54:57+00:00",
+   "retrieved_at": "2026-12-05T04:19:23+00:00",
    "role": "Passengers per station per year (2025): a weight for how many people use a station, not a count of wheelchair users; UIC + postcode locate NeTEx stop places in a département since the 2026-11-24 NeTEx carries no INSEE code",
    "sha256": "c6d77aafacf75fffeb3adba132a488588ed27801f6a24c519c91e4c93814dada",
    "title": "Fréquentation en gares",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/frequentation-gares/exports/json"
   },
   {
-   "bytes": 6066839,
+   "bytes": 6110701,
    "file": "sncf_national/sncf-gtfs.zip",
    "gtfs_calendar_span": [
-    "20261203",
+    "20261204",
     "20270531"
    ],
    "key": "sncf_gtfs",
@@ -29,9 +29,9 @@
    "published": null,
    "publisher": "SNCF Voyageurs",
    "publisher_modified": "2025-11-05T13:33:21+00:00",
-   "retrieved_at": "2026-12-04T05:54:55+00:00",
+   "retrieved_at": "2026-12-05T04:19:21+00:00",
    "role": "National train timetables: stations, stop points and stopping patterns for regions outside Île-de-France (second-region network layer)",
-   "sha256": "13f07dc7e054fc565a2f11416a85b88e82e0b33b848ebbdb5634ee13f756e7aa",
+   "sha256": "f300665a0cba5a1e88ca6fc11a48d7117ba4230579141d9323f8e3b07a161350",
    "title": "Horaires SNCF (GTFS théorique TER, Intercités, TGV)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip"
   },
@@ -45,25 +45,25 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-12-04T19:30:15+00:00",
-   "retrieved_at": "2026-12-04T22:29:38+00:00",
+   "retrieved_at": "2026-12-05T04:19:30+00:00",
    "role": "Latest published lift status (OK / KO / INCONNU), refreshed hourly by the publisher",
    "sha256": "920a546df5baf0d5efbf2910caa08ce81fe5dd8847e229cf64d336ca089cd098",
    "title": "Etat de fonctionnement des équipements d'élévatique en gare",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/etat-fonctionnement-elevatique-gare/exports/csv?delimiter=%3B&use_labels=false"
   },
   {
-   "bytes": 16838651,
+   "bytes": 16837964,
    "file": "sncf/SNCF_GC_accessibilite_gares.xml",
    "gtfs_calendar_span": null,
    "key": "sncf_netex_accessibility",
    "licence": "ODbL 1.0",
    "licence_url": "https://data.sncf.com/pages/licence",
-   "published": "2026-12-03T19:08:45Z",
+   "published": "2026-12-04T19:08:36Z",
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-03-27T14:56:48+00:00",
-   "retrieved_at": "2026-12-04T05:54:41+00:00",
+   "retrieved_at": "2026-12-05T04:19:08+00:00",
    "role": "Stations, platforms (quays), platform accessibility assessments, lift equipment and lift location text",
-   "sha256": "a29495c0cf4b4034622e39d41b2f58e35cf99aef3ad769df9b84c0936e581378",
+   "sha256": "89a081b4966ed6e4235224c166e057a285d38c85e4e453b112791ed60f72f839",
    "title": "Accessibilité des gares (NeTEx)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/G&C/NeTEx_accessibilite/SNCF_GC_accessibilite_gares.xml"
   }
@@ -898,6 +898,14 @@
   },
   {
    "color": "006600",
+   "id": "FR:Line::92DB98EC-5A2B-415E-829C-C0262FDC5AD3:",
+   "long_name": "DEAUVILLE-DIVES",
+   "mode": "RAIL",
+   "short_name": "P31",
+   "text_color": "FFFFFF"
+  },
+  {
+   "color": "006600",
    "id": "FR:Line::95D7FD74-472E-41BE-8455-BCCC03A72D17:",
    "long_name": "Chartres - Le Mans - Angers",
    "mode": "RAIL",
@@ -1674,6 +1682,20 @@
    "wheelchair": "ACCESSIBLE"
   },
   {
+   "code": "u",
+   "description": "Les coordonnées du quai sont ceux de la gare",
+   "id": "FR::Quay:9c6e7572-1e1c-4087-8453-d371a0d8077b:LOC",
+   "lat": 49.3313919,
+   "lift_free": "ACCESSIBLE",
+   "lon": 0.0356856,
+   "mobility_impaired_access": "INACCESSIBLE",
+   "name": "Voie U",
+   "public_code": "Voie U",
+   "station_id": "FR::monomodalStopPlace:264c1f0b-1c2b-4212-a5dd-570def5381e1:LOC",
+   "step_free": "INACCESSIBLE",
+   "wheelchair": "INACCESSIBLE"
+  },
+  {
    "code": "b",
    "description": "Les coordonnées du quai sont ceux de la gare",
    "id": "FR::Quay:5fcfd3f5-0085-42ba-8c62-bbf5280a9d77:LOC",
@@ -2416,6 +2438,20 @@
    "wheelchair": "INACCESSIBLE"
   },
   {
+   "code": "u",
+   "description": "Les coordonnées du quai sont ceux de la gare",
+   "id": "FR::Quay:95029c4e-a219-468a-b87b-e9eaeb7ff086:LOC",
+   "lat": 49.2910882,
+   "lift_free": "ACCESSIBLE",
+   "lon": -0.1008455,
+   "mobility_impaired_access": "UNKNOWN",
+   "name": "Voie U",
+   "public_code": "Voie U",
+   "station_id": "FR::monomodalStopPlace:59eb52c7-3cd7-4e6d-b8b9-2921016711e3:LOC",
+   "step_free": "ACCESSIBLE",
+   "wheelchair": "ACCESSIBLE"
+  },
+  {
    "code": "2",
    "description": "Les coordonnées du quai sont ceux de la gare",
    "id": "FR::Quay:5760cf23-ce5f-4bdf-8f6e-cdb3e4aaaebd:LOC",
@@ -2750,6 +2786,34 @@
    "station_id": "FR::monomodalStopPlace:76953777-beb7-42ca-9565-b2a3fad9191e:LOC",
    "step_free": "INACCESSIBLE",
    "wheelchair": "INACCESSIBLE"
+  },
+  {
+   "code": "u",
+   "description": "Les coordonnées du quai sont ceux de la gare",
+   "id": "FR::Quay:551cb197-6e33-4a27-adae-22db49e5f9c0:LOC",
+   "lat": 49.3000711,
+   "lift_free": "ACCESSIBLE",
+   "lon": -0.0772276,
+   "mobility_impaired_access": "INACCESSIBLE",
+   "name": "Voie U",
+   "public_code": "Voie U",
+   "station_id": "FR::monomodalStopPlace:82713283-9aba-40d7-92c0-2329c8a4ed18:LOC",
+   "step_free": "INACCESSIBLE",
+   "wheelchair": "INACCESSIBLE"
+  },
+  {
+   "code": "a",
+   "description": "Les coordonnées du quai sont ceux de la gare",
+   "id": "FR::Quay:81015433-4772-4f0e-8c2b-07cd3c470a86:LOC",
+   "lat": 49.2864776,
+   "lift_free": "ACCESSIBLE",
+   "lon": -0.1074996,
+   "mobility_impaired_access": "UNKNOWN",
+   "name": "Voie A",
+   "public_code": "Voie A",
+   "station_id": "FR::monomodalStopPlace:82ce98ea-5aaf-4dab-93e4-9a2aab562347:LOC",
+   "step_free": "ACCESSIBLE",
+   "wheelchair": "ACCESSIBLE"
   },
   {
    "code": "u",
@@ -3098,6 +3162,20 @@
    "name": "Voie 2",
    "public_code": "Voie 2",
    "station_id": "FR::monomodalStopPlace:9428f685-adf9-45a4-a6e0-0d247e3c07c6:LOC",
+   "step_free": "INACCESSIBLE",
+   "wheelchair": "INACCESSIBLE"
+  },
+  {
+   "code": "u",
+   "description": "Les coordonnées du quai sont ceux de la gare",
+   "id": "FR::Quay:4ffb7932-f3ab-49e2-ac95-a56634d3f4c6:LOC",
+   "lat": 49.3159865,
+   "lift_free": "ACCESSIBLE",
+   "lon": 0.0099283,
+   "mobility_impaired_access": "INACCESSIBLE",
+   "name": "Voie U",
+   "public_code": "Voie U",
+   "station_id": "FR::monomodalStopPlace:945784b9-a16d-474b-b36f-772ea9a72eb4:LOC",
    "step_free": "INACCESSIBLE",
    "wheelchair": "INACCESSIBLE"
   },
@@ -6000,6 +6078,13 @@
   },
   {
    "derivation": "NAME_AND_DISTANCE",
+   "distance_m": 1.8,
+   "name_score": 1.0,
+   "station_id": "FR::monomodalStopPlace:264c1f0b-1c2b-4212-a5dd-570def5381e1:LOC",
+   "zone_id": "OCE87444380"
+  },
+  {
+   "derivation": "NAME_AND_DISTANCE",
    "distance_m": 0.0,
    "name_score": 1.0,
    "station_id": "FR::monomodalStopPlace:2a1a9052-aa74-42f2-8f3c-cece51b237d4:LOC",
@@ -6112,6 +6197,13 @@
   },
   {
    "derivation": "NAME_AND_DISTANCE",
+   "distance_m": 12.6,
+   "name_score": 1.0,
+   "station_id": "FR::monomodalStopPlace:59eb52c7-3cd7-4e6d-b8b9-2921016711e3:LOC",
+   "zone_id": "OCE87337378"
+  },
+  {
+   "derivation": "NAME_AND_DISTANCE",
    "distance_m": 0.0,
    "name_score": 1.0,
    "station_id": "FR::monomodalStopPlace:5a088317-8f8f-4a3e-b354-d5a4978ceb2e:LOC",
@@ -6189,6 +6281,20 @@
   },
   {
    "derivation": "NAME_AND_DISTANCE",
+   "distance_m": 16.6,
+   "name_score": 1.0,
+   "station_id": "FR::monomodalStopPlace:82713283-9aba-40d7-92c0-2329c8a4ed18:LOC",
+   "zone_id": "OCE87444406"
+  },
+  {
+   "derivation": "NAME_AND_DISTANCE",
+   "distance_m": 14.3,
+   "name_score": 0.667,
+   "station_id": "FR::monomodalStopPlace:82ce98ea-5aaf-4dab-93e4-9a2aab562347:LOC",
+   "zone_id": "OCE87444414"
+  },
+  {
+   "derivation": "NAME_AND_DISTANCE",
    "distance_m": 9.6,
    "name_score": 1.0,
    "station_id": "FR::monomodalStopPlace:841341a4-e8ce-4a26-af38-f9498001de16:LOC",
@@ -6256,6 +6362,13 @@
    "name_score": 1.0,
    "station_id": "FR::monomodalStopPlace:9428f685-adf9-45a4-a6e0-0d247e3c07c6:LOC",
    "zone_id": "OCE87444604"
+  },
+  {
+   "derivation": "NAME_AND_DISTANCE",
+   "distance_m": 19.7,
+   "name_score": 1.0,
+   "station_id": "FR::monomodalStopPlace:945784b9-a16d-474b-b36f-772ea9a72eb4:LOC",
+   "zone_id": "OCE87444398"
   },
   {
    "derivation": "NAME_AND_DISTANCE",
@@ -6731,6 +6844,21 @@
   {
    "department": "14",
    "department_derivation": "UIC_POSTAL",
+   "id": "FR::monomodalStopPlace:264c1f0b-1c2b-4212-a5dd-570def5381e1:LOC",
+   "insee": "",
+   "lat": 49.3313919,
+   "lon": 0.0356856,
+   "mobility_impaired_access": "INACCESSIBLE",
+   "name": "Blonville-sur-Mer - Benerville",
+   "step_free": "INACCESSIBLE",
+   "stop_place_type": "railStation",
+   "transport_mode": "rail",
+   "uuid": "264c1f0b-1c2b-4212-a5dd-570def5381e1",
+   "wheelchair": "INACCESSIBLE"
+  },
+  {
+   "department": "14",
+   "department_derivation": "UIC_POSTAL",
    "id": "FR::monomodalStopPlace:2a1a9052-aa74-42f2-8f3c-cece51b237d4:LOC",
    "insee": "",
    "lat": 48.846329,
@@ -6984,6 +7112,21 @@
    "wheelchair": "INACCESSIBLE"
   },
   {
+   "department": "14",
+   "department_derivation": "UIC_POSTAL",
+   "id": "FR::monomodalStopPlace:59eb52c7-3cd7-4e6d-b8b9-2921016711e3:LOC",
+   "insee": "",
+   "lat": 49.2910882,
+   "lon": -0.1008455,
+   "mobility_impaired_access": "UNKNOWN",
+   "name": "Dives-sur-Mer Port Guillaume",
+   "step_free": "ACCESSIBLE",
+   "stop_place_type": "railStation",
+   "transport_mode": "rail",
+   "uuid": "59eb52c7-3cd7-4e6d-b8b9-2921016711e3",
+   "wheelchair": "ACCESSIBLE"
+  },
+  {
    "department": "76",
    "department_derivation": "UIC_POSTAL",
    "id": "FR::monomodalStopPlace:5a088317-8f8f-4a3e-b354-d5a4978ceb2e:LOC",
@@ -7149,6 +7292,36 @@
    "wheelchair": "INACCESSIBLE"
   },
   {
+   "department": "14",
+   "department_derivation": "UIC_POSTAL",
+   "id": "FR::monomodalStopPlace:82713283-9aba-40d7-92c0-2329c8a4ed18:LOC",
+   "insee": "",
+   "lat": 49.3000711,
+   "lon": -0.0772276,
+   "mobility_impaired_access": "INACCESSIBLE",
+   "name": "Houlgate",
+   "step_free": "INACCESSIBLE",
+   "stop_place_type": "railStation",
+   "transport_mode": "rail",
+   "uuid": "82713283-9aba-40d7-92c0-2329c8a4ed18",
+   "wheelchair": "INACCESSIBLE"
+  },
+  {
+   "department": "14",
+   "department_derivation": "UIC_POSTAL",
+   "id": "FR::monomodalStopPlace:82ce98ea-5aaf-4dab-93e4-9a2aab562347:LOC",
+   "insee": "",
+   "lat": 49.2864776,
+   "lon": -0.1074996,
+   "mobility_impaired_access": "UNKNOWN",
+   "name": "Dives-sur-Mer - Cabourg",
+   "step_free": "ACCESSIBLE",
+   "stop_place_type": "railStation",
+   "transport_mode": "rail",
+   "uuid": "82ce98ea-5aaf-4dab-93e4-9a2aab562347",
+   "wheelchair": "ACCESSIBLE"
+  },
+  {
    "department": "76",
    "department_derivation": "UIC_POSTAL",
    "id": "FR::monomodalStopPlace:841341a4-e8ce-4a26-af38-f9498001de16:LOC",
@@ -7296,6 +7469,21 @@
    "stop_place_type": "railStation",
    "transport_mode": "rail",
    "uuid": "9428f685-adf9-45a4-a6e0-0d247e3c07c6",
+   "wheelchair": "INACCESSIBLE"
+  },
+  {
+   "department": "14",
+   "department_derivation": "UIC_POSTAL",
+   "id": "FR::monomodalStopPlace:945784b9-a16d-474b-b36f-772ea9a72eb4:LOC",
+   "insee": "",
+   "lat": 49.3159865,
+   "lon": 0.0099283,
+   "mobility_impaired_access": "INACCESSIBLE",
+   "name": "Villers-sur-Mer",
+   "step_free": "INACCESSIBLE",
+   "stop_place_type": "railStation",
+   "transport_mode": "rail",
+   "uuid": "945784b9-a16d-474b-b36f-772ea9a72eb4",
    "wheelchair": "INACCESSIBLE"
   },
   {
@@ -8440,6 +8628,10 @@
    "zone_id": "OCE87317537"
   },
   {
+   "line_id": "FR:Line::92DB98EC-5A2B-415E-829C-C0262FDC5AD3:",
+   "zone_id": "OCE87337378"
+  },
+  {
    "line_id": "FR:Line::03A83359-7D9D-4301-9C87-92FED4666451:",
    "zone_id": "OCE87387001"
   },
@@ -9096,6 +9288,26 @@
    "zone_id": "OCE87444372"
   },
   {
+   "line_id": "FR:Line::92DB98EC-5A2B-415E-829C-C0262FDC5AD3:",
+   "zone_id": "OCE87444372"
+  },
+  {
+   "line_id": "FR:Line::92DB98EC-5A2B-415E-829C-C0262FDC5AD3:",
+   "zone_id": "OCE87444380"
+  },
+  {
+   "line_id": "FR:Line::92DB98EC-5A2B-415E-829C-C0262FDC5AD3:",
+   "zone_id": "OCE87444398"
+  },
+  {
+   "line_id": "FR:Line::92DB98EC-5A2B-415E-829C-C0262FDC5AD3:",
+   "zone_id": "OCE87444406"
+  },
+  {
+   "line_id": "FR:Line::92DB98EC-5A2B-415E-829C-C0262FDC5AD3:",
+   "zone_id": "OCE87444414"
+  },
+  {
    "line_id": "FR:Line::1f647a2c-138d-47de-8fb5-333f230e16f7:",
    "zone_id": "OCE87444539"
   },
@@ -9311,6 +9523,15 @@
    "lat": 50.054139,
    "lon": 1.417087,
    "name": "Eu",
+   "town": null,
+   "type": null
+  },
+  {
+   "id": "OCE87337378",
+   "in_zdc_reference": null,
+   "lat": 49.291056,
+   "lon": -0.101012,
+   "name": "Dives-sur-Mer Port-Guillaume",
    "town": null,
    "type": null
   },
@@ -9878,6 +10099,42 @@
    "lat": 49.360005,
    "lon": 0.084167,
    "name": "Trouville - Deauville",
+   "town": null,
+   "type": null
+  },
+  {
+   "id": "OCE87444380",
+   "in_zdc_reference": null,
+   "lat": 49.331398,
+   "lon": 0.035663,
+   "name": "Blonville-sur-Mer - Benerville",
+   "town": null,
+   "type": null
+  },
+  {
+   "id": "OCE87444398",
+   "in_zdc_reference": null,
+   "lat": 49.315876,
+   "lon": 0.009715,
+   "name": "Villers-sur-Mer",
+   "town": null,
+   "type": null
+  },
+  {
+   "id": "OCE87444406",
+   "in_zdc_reference": null,
+   "lat": 49.300195,
+   "lon": -0.077355,
+   "name": "Houlgate",
+   "town": null,
+   "type": null
+  },
+  {
+   "id": "OCE87444414",
+   "in_zdc_reference": null,
+   "lat": 49.286472,
+   "lon": -0.107696,
+   "name": "Dives - Cabourg",
    "town": null,
    "type": null
   },

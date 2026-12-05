@@ -1,7 +1,7 @@
 {
  "counts": {
-  "gtfs_stop_areas": 15449,
-  "gtfs_stop_areas_matching_zdc": 15449,
+  "gtfs_stop_areas": 15451,
+  "gtfs_stop_areas_matching_zdc": 15451,
   "lifts": 591,
   "lifts_no_resolved_end": 2,
   "lifts_one_resolved_end": 249,
@@ -14,8 +14,8 @@
   "quay_step_free_INACCESSIBLE": 438,
   "quays": 1280,
   "stations_dept_quarantined_drg_mismatch": 1,
-  "stations_dept_uic_postal": 2383,
-  "stations_dept_unknown": 30,
+  "stations_dept_uic_postal": 2388,
+  "stations_dept_unknown": 25,
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 401,
   "stations_unmatched_to_zone": 0,
@@ -348,15 +348,11 @@
  "dept_unknown_stations": [
   "Bellevigny",
   "Belz - Ploemel",
-  "Blonville-sur-Mer - Benerville",
   "Boën-sur-Lignon",
   "Digne les Bains",
-  "Dives-sur-Mer - Cabourg",
-  "Dives-sur-Mer Port Guillaume",
   "Escaudœuvres",
   "Fondettes",
   "Gournay - Ferrières",
-  "Houlgate",
   "Hundling",
   "Jœuf",
   "Kerhostin",
@@ -374,10 +370,9 @@
   "Saint-Pierre-Quiberon",
   "Sérifontaine",
   "Torfou-Sèvremoine",
-  "Villers-sur-Mer",
   "Viévola"
  ],
- "dept_unknown_station_count": 30,
+ "dept_unknown_station_count": 25,
  "dept_quarantined_stations": [
   "Pont-sur-Yonne"
  ],
