@@ -17,7 +17,7 @@
    "url": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/accessibilite-en-gare/exports/json"
   },
   {
-   "bytes": 579449,
+   "bytes": 576479,
    "file": "idfm/etat-des-ascenseurs.json",
    "gtfs_calendar_span": null,
    "key": "idfm_etat_ascenseurs",
@@ -26,9 +26,9 @@
    "published": null,
    "publisher": "Île-de-France Mobilités",
    "publisher_modified": null,
-   "retrieved_at": "2026-12-06T03:55:43+00:00",
+   "retrieved_at": "2026-12-06T13:24:31+00:00",
    "role": "Every lift of RATP and SNCF stations in IDF with its current status and the levels it joins",
-   "sha256": "97d2bf8accca8208a191e75a555a0c79b1e58e18c65b5cf33dc1c66b1da09258",
+   "sha256": "11c15ed648b81a6e3b690e56b2014e4214263b43e1ae65d6d1e521c950f30536",
    "title": "État des ascenseurs",
    "url": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/etat-des-ascenseurs/exports/json"
   },
@@ -84,7 +84,7 @@
    "url": "https://data.iledefrance-mobilites.fr/api/explore/v2.1/catalog/datasets/zones-de-correspondance/exports/csv?delimiter=%3B&use_labels=false"
   },
   {
-   "bytes": 26904507,
+   "bytes": 26059733,
    "file": "prim/line_reports.json",
    "gtfs_calendar_span": null,
    "key": "prim_lift_outages",
@@ -93,9 +93,9 @@
    "published": null,
    "publisher": "Île-de-France Mobilités (PRIM)",
    "publisher_modified": null,
-   "retrieved_at": "2026-12-06T03:55:40+00:00",
+   "retrieved_at": "2026-12-06T13:24:28+00:00",
    "role": "Lift outages published to passengers and re-users for RATP and SNCF stations, with location text",
-   "sha256": "a7adf1b4883aeb0419555df5e82ccde24feaa6939bbfcdd28a5b279ea04cb617",
+   "sha256": "f9e4100f0917ee4640b1c371189843ff8ca76ba70b020a8b1b22600d7f08d987",
    "title": "Calculateur Île-de-France Mobilités - Messages Info Trafic (Navitia line_reports), tag « Ascenseur »",
    "url": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports"
   },
@@ -109,7 +109,7 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-12-05T18:30:16+00:00",
-   "retrieved_at": "2026-12-06T03:55:29+00:00",
+   "retrieved_at": "2026-12-06T13:24:16+00:00",
    "role": "Latest published lift status (OK / KO / INCONNU), refreshed hourly by the publisher",
    "sha256": "5a0890d9916803dd1f4c401e2619903127c5ff6710927311ddc677440dc95832",
    "title": "Etat de fonctionnement des équipements d'élévatique en gare",
