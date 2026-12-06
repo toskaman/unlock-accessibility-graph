@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3432,
+  "gtfs_stop_areas": 3429,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 163,
   "lifts_no_resolved_end": 0,
@@ -22,7 +22,7 @@
   "status_AVAILABLE": 146,
   "status_UNAVAILABLE": 10,
   "status_UNKNOWN": 7,
-  "zone_line_links": 943,
+  "zone_line_links": 942,
   "zones": 335
  },
  "space_roles": {
@@ -54,6 +54,11 @@
   },
   {
    "station": "Lunéville",
+   "lift_id": "850c86f4-c901-4c85-a053-2c022fd33a0e",
+   "token": "2"
+  },
+  {
+   "station": "Lunéville",
    "lift_id": "a38479f8-b350-4935-ada0-e6e9d1cbbe6b",
    "token": "3"
   },
@@ -63,19 +68,14 @@
    "token": "1"
   },
   {
-   "station": "Lunéville",
-   "lift_id": "850c86f4-c901-4c85-a053-2c022fd33a0e",
+   "station": "Obernai",
+   "lift_id": "baec25ba-7c06-4ec7-a9c3-e4540710f8a0",
    "token": "2"
   },
   {
    "station": "Obernai",
    "lift_id": "ce21383f-7e2f-4e2c-b943-54f44ee3febb",
    "token": "1"
-  },
-  {
-   "station": "Obernai",
-   "lift_id": "baec25ba-7c06-4ec7-a9c3-e4540710f8a0",
-   "token": "2"
   },
   {
    "station": "Saint-Dizier",

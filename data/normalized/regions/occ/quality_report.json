@@ -1,13 +1,13 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3432,
+  "gtfs_stop_areas": 3429,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 92,
   "lifts_no_resolved_end": 0,
   "lifts_one_resolved_end": 3,
   "lifts_two_resolved_ends": 89,
   "lifts_with_status_record": 92,
-  "lines_non_bus": 83,
+  "lines_non_bus": 80,
   "netex_stop_places_in_region": 248,
   "netex_stop_places_total": 2800,
   "quay_step_free_ACCESSIBLE": 83,
@@ -22,7 +22,7 @@
   "status_AVAILABLE": 71,
   "status_UNAVAILABLE": 2,
   "status_UNKNOWN": 19,
-  "zone_line_links": 873,
+  "zone_line_links": 852,
   "zones": 248
  },
  "space_roles": {

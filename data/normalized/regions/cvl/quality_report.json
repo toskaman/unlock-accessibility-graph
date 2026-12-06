@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3432,
+  "gtfs_stop_areas": 3429,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 35,
   "lifts_no_resolved_end": 0,
@@ -33,12 +33,17 @@
   "UNSPECIFIED": 2
  },
  "serves_derivations": {
-  "NAMED_SPACE": 44,
   "VOIE_TOKEN": 34,
+  "NAMED_SPACE": 44,
   "UNSPECIFIED_END": 2,
   "NAMED_SPACE_WITH_TRACK": 1
  },
  "unmatched_tokens": [
+  {
+   "station": "Les Aubrais",
+   "lift_id": "bc9edfb6-a36b-4fae-8170-cb7666d0d381",
+   "token": "a"
+  },
   {
    "station": "Les Aubrais",
    "lift_id": "efa0e9f6-6831-47f7-826a-1f7ffe878c20",
@@ -50,24 +55,19 @@
    "token": "c"
   },
   {
-   "station": "Les Aubrais",
-   "lift_id": "bc9edfb6-a36b-4fae-8170-cb7666d0d381",
-   "token": "a"
-  },
-  {
    "station": "Vierzon",
    "lift_id": "1c6624f9-79e6-45f4-b2ad-9df32f8823ec",
    "token": "4"
   },
   {
    "station": "Chartres",
-   "lift_id": "68d2c41a-df21-4e79-84b9-6e5bff25b6ae",
-   "token": "b"
+   "lift_id": "b75c9e58-1e0b-41b5-8f9f-e94f7f8e3e68",
+   "token": "a"
   },
   {
    "station": "Chartres",
-   "lift_id": "b75c9e58-1e0b-41b5-8f9f-e94f7f8e3e68",
-   "token": "a"
+   "lift_id": "68d2c41a-df21-4e79-84b9-6e5bff25b6ae",
+   "token": "b"
   },
   {
    "station": "Chartres",

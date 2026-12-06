@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3432,
+  "gtfs_stop_areas": 3429,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 62,
   "lifts_no_resolved_end": 1,
@@ -35,8 +35,8 @@
  },
  "serves_derivations": {
   "VOIE_TOKEN": 65,
-  "NAMED_SPACE_WITH_TRACK": 5,
   "NAMED_SPACE": 71,
+  "NAMED_SPACE_WITH_TRACK": 5,
   "NAME_VOIE_TOKEN": 2,
   "UNSPECIFIED_END": 4
  },

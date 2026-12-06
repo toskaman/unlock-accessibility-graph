@@ -10,17 +10,17 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-11-13T14:00:43+00:00",
-   "retrieved_at": "2026-12-05T04:19:23+00:00",
+   "retrieved_at": "2026-12-06T03:55:23+00:00",
    "role": "Passengers per station per year (2025): a weight for how many people use a station, not a count of wheelchair users; UIC + postcode locate NeTEx stop places in a département since the 2026-11-24 NeTEx carries no INSEE code",
    "sha256": "c6d77aafacf75fffeb3adba132a488588ed27801f6a24c519c91e4c93814dada",
    "title": "Fréquentation en gares",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/frequentation-gares/exports/json"
   },
   {
-   "bytes": 6110701,
+   "bytes": 6064871,
    "file": "sncf_national/sncf-gtfs.zip",
    "gtfs_calendar_span": [
-    "20261204",
+    "20261205",
     "20270531"
    ],
    "key": "sncf_gtfs",
@@ -29,9 +29,9 @@
    "published": null,
    "publisher": "SNCF Voyageurs",
    "publisher_modified": "2025-11-05T13:33:21+00:00",
-   "retrieved_at": "2026-12-05T04:19:21+00:00",
+   "retrieved_at": "2026-12-06T03:55:21+00:00",
    "role": "National train timetables: stations, stop points and stopping patterns for regions outside Île-de-France (second-region network layer)",
-   "sha256": "f300665a0cba5a1e88ca6fc11a48d7117ba4230579141d9323f8e3b07a161350",
+   "sha256": "a3d5477e0ee6eb244ccc0a22bf1ae0c90728d76b849e22889cb064535da2a7a9",
    "title": "Horaires SNCF (GTFS théorique TER, Intercités, TGV)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip"
   },
@@ -45,25 +45,25 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-12-05T18:30:16+00:00",
-   "retrieved_at": "2026-12-05T22:17:46+00:00",
+   "retrieved_at": "2026-12-06T03:55:29+00:00",
    "role": "Latest published lift status (OK / KO / INCONNU), refreshed hourly by the publisher",
    "sha256": "5a0890d9916803dd1f4c401e2619903127c5ff6710927311ddc677440dc95832",
    "title": "Etat de fonctionnement des équipements d'élévatique en gare",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/etat-fonctionnement-elevatique-gare/exports/csv?delimiter=%3B&use_labels=false"
   },
   {
-   "bytes": 16837964,
+   "bytes": 16837018,
    "file": "sncf/SNCF_GC_accessibilite_gares.xml",
    "gtfs_calendar_span": null,
    "key": "sncf_netex_accessibility",
    "licence": "ODbL 1.0",
    "licence_url": "https://data.sncf.com/pages/licence",
-   "published": "2026-12-04T19:08:36Z",
+   "published": "2026-12-05T19:09:08Z",
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-03-27T14:56:48+00:00",
-   "retrieved_at": "2026-12-05T04:19:08+00:00",
+   "retrieved_at": "2026-12-06T03:55:10+00:00",
    "role": "Stations, platforms (quays), platform accessibility assessments, lift equipment and lift location text",
-   "sha256": "89a081b4966ed6e4235224c166e057a285d38c85e4e453b112791ed60f72f839",
+   "sha256": "bb2cb95214c4be2bf98dcdce53492d70d1297ddd1f36769ca0edde63117206b3",
    "title": "Accessibilité des gares (NeTEx)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/G&C/NeTEx_accessibilite/SNCF_GC_accessibilite_gares.xml"
   }
@@ -11699,20 +11699,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "2eeefa1f-ec21-4aef-a377-4e1768ac2138",
-   "side_index": 0,
-   "side_text": "batiment voyageurs",
-   "space_id": "0d1f6d5b-15a8-4d08-9474-2ca0bc17bd2e:space:batiment-voyageurs"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "2eeefa1f-ec21-4aef-a377-4e1768ac2138",
-   "side_index": 1,
-   "side_text": "parvis",
-   "space_id": "0d1f6d5b-15a8-4d08-9474-2ca0bc17bd2e:space:parvis"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "83225350-8d6b-4a11-a0b5-4ade44791d48",
    "side_index": 0,
    "side_text": "passerelle",
@@ -11752,6 +11738,20 @@
    "side_index": 1,
    "side_text": "",
    "space_id": "0d1f6d5b-15a8-4d08-9474-2ca0bc17bd2e:unspecified:36cee9d2-5779-41e2-9302-bf0f3cc41257:b"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "2eeefa1f-ec21-4aef-a377-4e1768ac2138",
+   "side_index": 0,
+   "side_text": "batiment voyageurs",
+   "space_id": "0d1f6d5b-15a8-4d08-9474-2ca0bc17bd2e:space:batiment-voyageurs"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "2eeefa1f-ec21-4aef-a377-4e1768ac2138",
+   "side_index": 1,
+   "side_text": "parvis",
+   "space_id": "0d1f6d5b-15a8-4d08-9474-2ca0bc17bd2e:space:parvis"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -11825,6 +11825,20 @@
   },
   {
    "derivation": "NAMED_SPACE",
+   "lift_id": "578efe1a-4441-4ca2-a04f-d0ffbc889984",
+   "side_index": 0,
+   "side_text": "parvis",
+   "space_id": "319e337a-9971-4bdc-9223-ce1a3f05092b:space:parvis"
+  },
+  {
+   "derivation": "UNSPECIFIED_END",
+   "lift_id": "578efe1a-4441-4ca2-a04f-d0ffbc889984",
+   "side_index": 1,
+   "side_text": "",
+   "space_id": "319e337a-9971-4bdc-9223-ce1a3f05092b:unspecified:578efe1a-4441-4ca2-a04f-d0ffbc889984"
+  },
+  {
+   "derivation": "NAMED_SPACE",
    "lift_id": "d2b757e5-5f94-47ea-8d58-35b2aff74d06",
    "side_index": 0,
    "side_text": "voie 3",
@@ -11853,20 +11867,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "578efe1a-4441-4ca2-a04f-d0ffbc889984",
-   "side_index": 0,
-   "side_text": "parvis",
-   "space_id": "319e337a-9971-4bdc-9223-ce1a3f05092b:space:parvis"
-  },
-  {
-   "derivation": "UNSPECIFIED_END",
-   "lift_id": "578efe1a-4441-4ca2-a04f-d0ffbc889984",
-   "side_index": 1,
-   "side_text": "",
-   "space_id": "319e337a-9971-4bdc-9223-ce1a3f05092b:unspecified:578efe1a-4441-4ca2-a04f-d0ffbc889984"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "5157174e-d09e-40d0-9c59-1489ff23f0e3",
    "side_index": 0,
    "side_text": "pem",
@@ -11878,20 +11878,6 @@
    "side_index": 1,
    "side_text": "",
    "space_id": "319e337a-9971-4bdc-9223-ce1a3f05092b:unspecified:5157174e-d09e-40d0-9c59-1489ff23f0e3"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "4f7a9589-8bff-4737-8074-f46d43e6a48a",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "37652d5f-3760-4551-8896-7bb5c36a64ae:space:passerelle"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "4f7a9589-8bff-4737-8074-f46d43e6a48a",
-   "side_index": 1,
-   "side_text": "voie 1",
-   "space_id": "37652d5f-3760-4551-8896-7bb5c36a64ae:quay:1"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -11913,6 +11899,20 @@
    "side_index": 1,
    "side_text": "voies 2 et 4",
    "space_id": "37652d5f-3760-4551-8896-7bb5c36a64ae:quay:4"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "4f7a9589-8bff-4737-8074-f46d43e6a48a",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "37652d5f-3760-4551-8896-7bb5c36a64ae:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "4f7a9589-8bff-4737-8074-f46d43e6a48a",
+   "side_index": 1,
+   "side_text": "voie 1",
+   "space_id": "37652d5f-3760-4551-8896-7bb5c36a64ae:quay:1"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -11944,20 +11944,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "6d6102d6-7d01-47a3-b621-229113ce611d",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "4bfef43f-ee71-4f8c-8ea9-95d4953ce809:space:passerelle"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "6d6102d6-7d01-47a3-b621-229113ce611d",
-   "side_index": 1,
-   "side_text": "voie 1",
-   "space_id": "4bfef43f-ee71-4f8c-8ea9-95d4953ce809:quay:1"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "824b480a-5fe0-4fe3-a747-c162c198e0f8",
    "side_index": 0,
    "side_text": "passerelle",
@@ -11969,6 +11955,20 @@
    "side_index": 1,
    "side_text": "voie 2",
    "space_id": "4bfef43f-ee71-4f8c-8ea9-95d4953ce809:quay:2"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "6d6102d6-7d01-47a3-b621-229113ce611d",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "4bfef43f-ee71-4f8c-8ea9-95d4953ce809:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "6d6102d6-7d01-47a3-b621-229113ce611d",
+   "side_index": 1,
+   "side_text": "voie 1",
+   "space_id": "4bfef43f-ee71-4f8c-8ea9-95d4953ce809:quay:1"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -12077,20 +12077,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "d842cbc1-0c8f-46d4-83f2-544b63d07f52",
-   "side_index": 0,
-   "side_text": "avenue jean jaures",
-   "space_id": "5fff0671-e78f-4aa1-af6d-4ba40b84d9dd:space:avenue-jean-jaures"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "d842cbc1-0c8f-46d4-83f2-544b63d07f52",
-   "side_index": 1,
-   "side_text": "voie 2 p",
-   "space_id": "5fff0671-e78f-4aa1-af6d-4ba40b84d9dd:space:voie-2-p"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "553897c7-5f38-4054-97b1-df84176badfa",
    "side_index": 0,
    "side_text": "avenue jean jaures",
@@ -12133,17 +12119,17 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "7314326d-5e8e-4318-859d-2e29ed342fd0",
+   "lift_id": "d842cbc1-0c8f-46d4-83f2-544b63d07f52",
    "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "6f600345-4165-452b-8412-f91564f39b49:space:passerelle"
+   "side_text": "avenue jean jaures",
+   "space_id": "5fff0671-e78f-4aa1-af6d-4ba40b84d9dd:space:avenue-jean-jaures"
   },
   {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "7314326d-5e8e-4318-859d-2e29ed342fd0",
+   "derivation": "NAMED_SPACE",
+   "lift_id": "d842cbc1-0c8f-46d4-83f2-544b63d07f52",
    "side_index": 1,
-   "side_text": "voie 1",
-   "space_id": "6f600345-4165-452b-8412-f91564f39b49:quay:1"
+   "side_text": "voie 2 p",
+   "space_id": "5fff0671-e78f-4aa1-af6d-4ba40b84d9dd:space:voie-2-p"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -12158,6 +12144,20 @@
    "side_index": 1,
    "side_text": "voie 2",
    "space_id": "6f600345-4165-452b-8412-f91564f39b49:quay:2"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "7314326d-5e8e-4318-859d-2e29ed342fd0",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "6f600345-4165-452b-8412-f91564f39b49:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "7314326d-5e8e-4318-859d-2e29ed342fd0",
+   "side_index": 1,
+   "side_text": "voie 1",
+   "space_id": "6f600345-4165-452b-8412-f91564f39b49:quay:1"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -12258,6 +12258,20 @@
    "space_id": "72a31fc3-3b7f-4e0d-823f-ce3a878505de:space:hall-2-niveau-souterrain"
   },
   {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "b51fd6fb-950d-4623-9ad5-2d50da41616e",
+   "side_index": 0,
+   "side_text": "parvis",
+   "space_id": "72a31fc3-3b7f-4e0d-823f-ce3a878505de:space:parvis"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "b51fd6fb-950d-4623-9ad5-2d50da41616e",
+   "side_index": 1,
+   "side_text": "espace affaires regus pavillon nord",
+   "space_id": "72a31fc3-3b7f-4e0d-823f-ce3a878505de:space:espace-affaires-regus-pavillon-nord"
+  },
+  {
    "derivation": "VOIE_TOKEN",
    "lift_id": "fc111c49-e09f-45b0-abfc-6e613ae5fc21",
    "side_index": 0,
@@ -12336,20 +12350,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "b51fd6fb-950d-4623-9ad5-2d50da41616e",
-   "side_index": 0,
-   "side_text": "parvis",
-   "space_id": "72a31fc3-3b7f-4e0d-823f-ce3a878505de:space:parvis"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "b51fd6fb-950d-4623-9ad5-2d50da41616e",
-   "side_index": 1,
-   "side_text": "espace affaires regus pavillon nord",
-   "space_id": "72a31fc3-3b7f-4e0d-823f-ce3a878505de:space:espace-affaires-regus-pavillon-nord"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "4e353962-2e4e-4ae4-ba7b-936202ae7219",
    "side_index": 0,
    "side_text": "hall 3 belcier",
@@ -12412,6 +12412,20 @@
    "space_id": "72e78a64-1f5a-4978-ba85-8e532376f3d1:unspecified:cc905348-5cd9-4db7-bdb3-a61bbd590eeb"
   },
   {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "bc16fd3e-7cc0-4f0f-8874-e03723d71302",
+   "side_index": 0,
+   "side_text": "voie 4",
+   "space_id": "7690828a-69bb-4d02-b65a-4d2fcf1b3f6d:space:voie-4"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "bc16fd3e-7cc0-4f0f-8874-e03723d71302",
+   "side_index": 1,
+   "side_text": "souterrain",
+   "space_id": "7690828a-69bb-4d02-b65a-4d2fcf1b3f6d:space:souterrain"
+  },
+  {
    "derivation": "UNSPECIFIED_END",
    "lift_id": "b9e463ad-6744-464c-834f-264508886423",
    "side_index": 0,
@@ -12435,20 +12449,6 @@
   {
    "derivation": "NAMED_SPACE",
    "lift_id": "3b9e77c4-377e-4a8d-ad77-11b287020d4c",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "7690828a-69bb-4d02-b65a-4d2fcf1b3f6d:space:souterrain"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "bc16fd3e-7cc0-4f0f-8874-e03723d71302",
-   "side_index": 0,
-   "side_text": "voie 4",
-   "space_id": "7690828a-69bb-4d02-b65a-4d2fcf1b3f6d:space:voie-4"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "bc16fd3e-7cc0-4f0f-8874-e03723d71302",
    "side_index": 1,
    "side_text": "souterrain",
    "space_id": "7690828a-69bb-4d02-b65a-4d2fcf1b3f6d:space:souterrain"
@@ -12595,27 +12595,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "6ff8d122-7c74-49b7-929e-73e338989159",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "8f4f1f79-694c-4b09-a153-cad7d092012a:space:passerelle"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "6ff8d122-7c74-49b7-929e-73e338989159",
-   "side_index": 1,
-   "side_text": "voie d",
-   "space_id": "8f4f1f79-694c-4b09-a153-cad7d092012a:quay:d"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "6ff8d122-7c74-49b7-929e-73e338989159",
-   "side_index": 2,
-   "side_text": "souterrain",
-   "space_id": "8f4f1f79-694c-4b09-a153-cad7d092012a:space:souterrain"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "cbe487f9-e939-462e-9ce3-e7833c12dec1",
    "side_index": 0,
    "side_text": "passerelle",
@@ -12652,6 +12631,27 @@
   {
    "derivation": "NAMED_SPACE",
    "lift_id": "c9e4c0b9-eb4c-4b6b-ac2d-342dd4e01260",
+   "side_index": 2,
+   "side_text": "souterrain",
+   "space_id": "8f4f1f79-694c-4b09-a153-cad7d092012a:space:souterrain"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "6ff8d122-7c74-49b7-929e-73e338989159",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "8f4f1f79-694c-4b09-a153-cad7d092012a:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "6ff8d122-7c74-49b7-929e-73e338989159",
+   "side_index": 1,
+   "side_text": "voie d",
+   "space_id": "8f4f1f79-694c-4b09-a153-cad7d092012a:quay:d"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "6ff8d122-7c74-49b7-929e-73e338989159",
    "side_index": 2,
    "side_text": "souterrain",
    "space_id": "8f4f1f79-694c-4b09-a153-cad7d092012a:space:souterrain"
@@ -12833,6 +12833,27 @@
   },
   {
    "derivation": "NAMED_SPACE",
+   "lift_id": "72626edf-f6c9-4b64-8ff6-83b6e629b344",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "a9d553c1-b2c2-446e-a1fe-08a1d8538909:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "72626edf-f6c9-4b64-8ff6-83b6e629b344",
+   "side_index": 1,
+   "side_text": "voies 2 et 4",
+   "space_id": "a9d553c1-b2c2-446e-a1fe-08a1d8538909:quay:2"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "72626edf-f6c9-4b64-8ff6-83b6e629b344",
+   "side_index": 1,
+   "side_text": "voies 2 et 4",
+   "space_id": "a9d553c1-b2c2-446e-a1fe-08a1d8538909:quay:4"
+  },
+  {
+   "derivation": "NAMED_SPACE",
    "lift_id": "82ae74e2-5cf4-49e8-94b8-5f9ffe06f3da",
    "side_index": 0,
    "side_text": "passerelle",
@@ -12867,25 +12888,18 @@
    "space_id": "a9d553c1-b2c2-446e-a1fe-08a1d8538909:quay:5"
   },
   {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "72626edf-f6c9-4b64-8ff6-83b6e629b344",
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "5453faa4-f860-4a75-bb05-208615825e87",
    "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "a9d553c1-b2c2-446e-a1fe-08a1d8538909:space:passerelle"
+   "side_text": "voie 2",
+   "space_id": "ab1d8932-c005-4c6d-9c3a-d13ff399b74d:quay:2"
   },
   {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "72626edf-f6c9-4b64-8ff6-83b6e629b344",
+   "derivation": "NAMED_SPACE",
+   "lift_id": "5453faa4-f860-4a75-bb05-208615825e87",
    "side_index": 1,
-   "side_text": "voies 2 et 4",
-   "space_id": "a9d553c1-b2c2-446e-a1fe-08a1d8538909:quay:2"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "72626edf-f6c9-4b64-8ff6-83b6e629b344",
-   "side_index": 1,
-   "side_text": "voies 2 et 4",
-   "space_id": "a9d553c1-b2c2-446e-a1fe-08a1d8538909:quay:4"
+   "side_text": "souterrain",
+   "space_id": "ab1d8932-c005-4c6d-9c3a-d13ff399b74d:space:souterrain"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -12897,20 +12911,6 @@
   {
    "derivation": "NAMED_SPACE",
    "lift_id": "21fca672-0c32-4650-8620-d7ca21bd76fb",
-   "side_index": 1,
-   "side_text": "souterrain",
-   "space_id": "ab1d8932-c005-4c6d-9c3a-d13ff399b74d:space:souterrain"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "5453faa4-f860-4a75-bb05-208615825e87",
-   "side_index": 0,
-   "side_text": "voie 2",
-   "space_id": "ab1d8932-c005-4c6d-9c3a-d13ff399b74d:quay:2"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "5453faa4-f860-4a75-bb05-208615825e87",
    "side_index": 1,
    "side_text": "souterrain",
    "space_id": "ab1d8932-c005-4c6d-9c3a-d13ff399b74d:space:souterrain"
@@ -12980,20 +12980,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "b3d02f46-f9c1-493e-8724-6ddc90a73572",
-   "side_index": 0,
-   "side_text": "passerelle",
-   "space_id": "b6d65df1-ac3f-4af9-b775-f4898ec97ea4:space:passerelle"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "b3d02f46-f9c1-493e-8724-6ddc90a73572",
-   "side_index": 1,
-   "side_text": "voie 1",
-   "space_id": "b6d65df1-ac3f-4af9-b775-f4898ec97ea4:quay:1"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "74fa2a06-70ef-437f-9270-8788cc26687f",
    "side_index": 0,
    "side_text": "passerelle",
@@ -13005,6 +12991,20 @@
    "side_index": 1,
    "side_text": "voie 2",
    "space_id": "b6d65df1-ac3f-4af9-b775-f4898ec97ea4:quay:2"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "b3d02f46-f9c1-493e-8724-6ddc90a73572",
+   "side_index": 0,
+   "side_text": "passerelle",
+   "space_id": "b6d65df1-ac3f-4af9-b775-f4898ec97ea4:space:passerelle"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "b3d02f46-f9c1-493e-8724-6ddc90a73572",
+   "side_index": 1,
+   "side_text": "voie 1",
+   "space_id": "b6d65df1-ac3f-4af9-b775-f4898ec97ea4:quay:1"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -13169,20 +13169,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "c878c3c8-ce6c-406f-8b2f-10d954c8df56",
-   "side_index": 0,
-   "side_text": "route du medo",
-   "space_id": "bb957ade-255d-4818-8c10-cd6e6152c908:space:route-du-medo"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "c878c3c8-ce6c-406f-8b2f-10d954c8df56",
-   "side_index": 1,
-   "side_text": "voie 2",
-   "space_id": "bb957ade-255d-4818-8c10-cd6e6152c908:quay:2"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "d47f07e7-a000-48b0-96ac-c6cd587059b2",
    "side_index": 0,
    "side_text": "route du medo",
@@ -13194,6 +13180,20 @@
    "side_index": 1,
    "side_text": "voie 1",
    "space_id": "bb957ade-255d-4818-8c10-cd6e6152c908:quay:1"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "c878c3c8-ce6c-406f-8b2f-10d954c8df56",
+   "side_index": 0,
+   "side_text": "route du medo",
+   "space_id": "bb957ade-255d-4818-8c10-cd6e6152c908:space:route-du-medo"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "c878c3c8-ce6c-406f-8b2f-10d954c8df56",
+   "side_index": 1,
+   "side_text": "voie 2",
+   "space_id": "bb957ade-255d-4818-8c10-cd6e6152c908:quay:2"
   },
   {
    "derivation": "VOIE_TOKEN",
@@ -13225,20 +13225,6 @@
   },
   {
    "derivation": "VOIE_TOKEN",
-   "lift_id": "01eeed00-d6b5-4288-abee-0c8945897e39",
-   "side_index": 0,
-   "side_text": "voie 1",
-   "space_id": "d35619d4-4788-4b84-b808-7cb6891816f6:quay:1"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "01eeed00-d6b5-4288-abee-0c8945897e39",
-   "side_index": 1,
-   "side_text": "parvis",
-   "space_id": "d35619d4-4788-4b84-b808-7cb6891816f6:space:parvis"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
    "lift_id": "c2dfdb90-11b9-4957-ae8c-359baedb7a4d",
    "side_index": 0,
    "side_text": "voie 2",
@@ -13252,25 +13238,18 @@
    "space_id": "d35619d4-4788-4b84-b808-7cb6891816f6:space:parvis-cote-parc-relais"
   },
   {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "b6cd20d6-5568-4933-a93d-0183fe90468a",
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "01eeed00-d6b5-4288-abee-0c8945897e39",
    "side_index": 0,
-   "side_text": "hall",
-   "space_id": "d47727ab-a07f-4835-a53f-6961a9123387:space:hall"
+   "side_text": "voie 1",
+   "space_id": "d35619d4-4788-4b84-b808-7cb6891816f6:quay:1"
   },
   {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "b6cd20d6-5568-4933-a93d-0183fe90468a",
+   "derivation": "NAMED_SPACE",
+   "lift_id": "01eeed00-d6b5-4288-abee-0c8945897e39",
    "side_index": 1,
-   "side_text": "voies g et h",
-   "space_id": "d47727ab-a07f-4835-a53f-6961a9123387:quay:g"
-  },
-  {
-   "derivation": "VOIE_TOKEN",
-   "lift_id": "b6cd20d6-5568-4933-a93d-0183fe90468a",
-   "side_index": 1,
-   "side_text": "voies g et h",
-   "space_id": "d47727ab-a07f-4835-a53f-6961a9123387:quay:h"
+   "side_text": "parvis",
+   "space_id": "d35619d4-4788-4b84-b808-7cb6891816f6:space:parvis"
   },
   {
    "derivation": "NAMED_SPACE",
@@ -13336,6 +13315,27 @@
    "space_id": "d47727ab-a07f-4835-a53f-6961a9123387:quay:d"
   },
   {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "b6cd20d6-5568-4933-a93d-0183fe90468a",
+   "side_index": 0,
+   "side_text": "hall",
+   "space_id": "d47727ab-a07f-4835-a53f-6961a9123387:space:hall"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "b6cd20d6-5568-4933-a93d-0183fe90468a",
+   "side_index": 1,
+   "side_text": "voies g et h",
+   "space_id": "d47727ab-a07f-4835-a53f-6961a9123387:quay:g"
+  },
+  {
+   "derivation": "VOIE_TOKEN",
+   "lift_id": "b6cd20d6-5568-4933-a93d-0183fe90468a",
+   "side_index": 1,
+   "side_text": "voies g et h",
+   "space_id": "d47727ab-a07f-4835-a53f-6961a9123387:quay:h"
+  },
+  {
    "derivation": "VOIE_TOKEN",
    "lift_id": "703faaab-2246-464b-9884-5304660e0357",
    "side_index": 0,
@@ -13393,20 +13393,6 @@
   },
   {
    "derivation": "NAMED_SPACE",
-   "lift_id": "a4438948-86f5-4a83-84fb-8f523ee31b75",
-   "side_index": 0,
-   "side_text": "voie 1 cote bureau de vente",
-   "space_id": "e2545845-4674-4a10-a97f-6bec457ff105:space:voie-1-cote-bureau-de-vente"
-  },
-  {
-   "derivation": "NAMED_SPACE",
-   "lift_id": "a4438948-86f5-4a83-84fb-8f523ee31b75",
-   "side_index": 1,
-   "side_text": "souterrian",
-   "space_id": "e2545845-4674-4a10-a97f-6bec457ff105:space:souterrian"
-  },
-  {
-   "derivation": "NAMED_SPACE",
    "lift_id": "3fde76c4-a183-423f-8dad-3272da33add9",
    "side_index": 0,
    "side_text": "voie 2",
@@ -13418,6 +13404,20 @@
    "side_index": 1,
    "side_text": "souterrain",
    "space_id": "e2545845-4674-4a10-a97f-6bec457ff105:space:souterrain"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "a4438948-86f5-4a83-84fb-8f523ee31b75",
+   "side_index": 0,
+   "side_text": "voie 1 cote bureau de vente",
+   "space_id": "e2545845-4674-4a10-a97f-6bec457ff105:space:voie-1-cote-bureau-de-vente"
+  },
+  {
+   "derivation": "NAMED_SPACE",
+   "lift_id": "a4438948-86f5-4a83-84fb-8f523ee31b75",
+   "side_index": 1,
+   "side_text": "souterrian",
+   "space_id": "e2545845-4674-4a10-a97f-6bec457ff105:space:souterrian"
   },
   {
    "derivation": "VOIE_TOKEN",
