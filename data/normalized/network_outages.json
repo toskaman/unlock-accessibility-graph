@@ -1,6 +1,6 @@
 {
 "format": "unlock-outages/1",
-"observed_at": "2026-12-07T03:26:23+00:00",
+"observed_at": "2026-12-07T15:11:06+00:00",
 "source": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "dataset": {
 "key": "prim_lift_outages",
@@ -8,16 +8,16 @@
 "publisher": "Île-de-France Mobilités (PRIM)",
 "url": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "file": "prim/line_reports.json",
-"bytes": 25396371,
-"sha256": "d7d17bc5b2cc7b2b48a70cfd0bdfeec2808b79687588c4d0225ef571f6051568",
-"retrieved_at": "2026-12-07T03:26:23+00:00",
+"bytes": 27312763,
+"sha256": "c28fcaff2848e5ea3dfd0294d861829456d6ac5ba458cef3ec8c0906413ace46",
+"retrieved_at": "2026-12-07T15:11:06+00:00",
 "publisher_modified": null,
 "licence": "Licence Mobilités",
 "licence_url": "https://prim.iledefrance-mobilites.fr/fr/licences",
 "role": "Lift outages published to passengers and re-users for RATP and SNCF stations, with location text"
 },
 "feed_last_lift_update": "2026-10-09T09:53:34",
-"feed_non_lift_last_update": "2026-12-07T04:24:28",
+"feed_non_lift_last_update": "2026-12-07T16:10:38",
 "counts": {
 "lifts": 356,
 "messages": 1044,
@@ -821,6 +821,7 @@
 "IDFM:C01746",
 "IDFM:C01795",
 "IDFM:C01808",
+"IDFM:C01842",
 "IDFM:C01852"
 ],
 "first_reported": "2026-09-15T16:35:41",
@@ -868,6 +869,7 @@
 "IDFM:C01746",
 "IDFM:C01795",
 "IDFM:C01808",
+"IDFM:C01842",
 "IDFM:C01852"
 ],
 "first_reported": "2026-08-23T20:52:49",
@@ -912,6 +914,7 @@
 "IDFM:C01746",
 "IDFM:C01795",
 "IDFM:C01808",
+"IDFM:C01842",
 "IDFM:C01852"
 ],
 "first_reported": "2026-09-28T10:41:32",
@@ -2434,6 +2437,7 @@
 "IDFM:C01737",
 "IDFM:C01746",
 "IDFM:C01756",
+"IDFM:C01842",
 "IDFM:C02891"
 ],
 "first_reported": "2026-08-26T18:44:10",
@@ -2467,6 +2471,7 @@
 "IDFM:C01737",
 "IDFM:C01746",
 "IDFM:C01756",
+"IDFM:C01842",
 "IDFM:C02891"
 ],
 "first_reported": "2026-09-01T07:09:16",
@@ -3049,10 +3054,12 @@
 "IDFM:C01738",
 "IDFM:C01743",
 "IDFM:C01746",
+"IDFM:C01842",
 "IDFM:C01850",
 "IDFM:C01852",
 "IDFM:C01863",
 "IDFM:C02244",
+"IDFM:C02372",
 "IDFM:C02624",
 "IDFM:C02709"
 ],
@@ -3155,10 +3162,12 @@
 "IDFM:C01738",
 "IDFM:C01743",
 "IDFM:C01746",
+"IDFM:C01842",
 "IDFM:C01850",
 "IDFM:C01852",
 "IDFM:C01863",
 "IDFM:C02244",
+"IDFM:C02372",
 "IDFM:C02624",
 "IDFM:C02709"
 ],
@@ -5909,6 +5918,7 @@
 "IDFM:C00307",
 "IDFM:C01737",
 "IDFM:C01746",
+"IDFM:C01842",
 "IDFM:C02463"
 ],
 "first_reported": "2026-09-04T08:35:35",
@@ -5942,6 +5952,7 @@
 "IDFM:C00307",
 "IDFM:C01737",
 "IDFM:C01746",
+"IDFM:C01842",
 "IDFM:C02463"
 ],
 "first_reported": "2026-09-21T23:18:04",
@@ -8289,6 +8300,7 @@
 "IDFM:C01431",
 "IDFM:C01737",
 "IDFM:C01746",
+"IDFM:C01842",
 "IDFM:C02463"
 ],
 "first_reported": "2026-08-27T06:33:10",
@@ -8327,6 +8339,7 @@
 "IDFM:C01431",
 "IDFM:C01737",
 "IDFM:C01746",
+"IDFM:C01842",
 "IDFM:C02463"
 ],
 "first_reported": "2026-09-18T07:41:31",
@@ -8719,6 +8732,7 @@
 "IDFM:C01746",
 "IDFM:C01756",
 "IDFM:C01804",
+"IDFM:C01842",
 "IDFM:C01999"
 ],
 "first_reported": "2026-09-22T07:49:28",
@@ -8756,6 +8770,7 @@
 "IDFM:C01746",
 "IDFM:C01756",
 "IDFM:C01804",
+"IDFM:C01842",
 "IDFM:C01999"
 ],
 "first_reported": "2026-09-22T07:38:22",
@@ -8793,6 +8808,7 @@
 "IDFM:C01746",
 "IDFM:C01756",
 "IDFM:C01804",
+"IDFM:C01842",
 "IDFM:C01999"
 ],
 "first_reported": "2026-08-03T11:18:40",
@@ -12208,6 +12224,7 @@
 "IDFM:C01746",
 "IDFM:C01756",
 "IDFM:C01804",
+"IDFM:C01842",
 "IDFM:C01999"
 ],
 "first_reported": "2026-08-29T08:09:06",
@@ -12245,6 +12262,7 @@
 "IDFM:C01746",
 "IDFM:C01756",
 "IDFM:C01804",
+"IDFM:C01842",
 "IDFM:C01999"
 ],
 "first_reported": "2026-08-20T06:03:31",
@@ -12284,6 +12302,7 @@
 "IDFM:C01746",
 "IDFM:C01756",
 "IDFM:C01804",
+"IDFM:C01842",
 "IDFM:C01999"
 ],
 "first_reported": "2026-08-25T06:02:35",
@@ -12840,7 +12859,6 @@
 "station_zone_id": "72240",
 "stop_area_name": "Les Agnettes (Gennevilliers)",
 "lines": [
-"IDFM:C01166",
 "IDFM:C01199",
 "IDFM:C01237",
 "IDFM:C01306",
@@ -12879,7 +12897,6 @@
 "station_zone_id": "72286",
 "stop_area_name": "Asnières - Gennevilliers - Les Courtilles (Asnières-sur-Seine)",
 "lines": [
-"IDFM:C01166",
 "IDFM:C01235",
 "IDFM:C01237",
 "IDFM:C01257",
@@ -12925,7 +12942,6 @@
 "station_zone_id": "72286",
 "stop_area_name": "Asnières - Gennevilliers - Les Courtilles (Asnières-sur-Seine)",
 "lines": [
-"IDFM:C01166",
 "IDFM:C01235",
 "IDFM:C01237",
 "IDFM:C01257",
@@ -15887,7 +15903,6 @@
 "station_zone_id": "72240",
 "stop_area_name": "Les Agnettes (Gennevilliers)",
 "lines": [
-"IDFM:C01166",
 "IDFM:C01199",
 "IDFM:C01237",
 "IDFM:C01306",
@@ -15922,7 +15937,6 @@
 "station_zone_id": "72240",
 "stop_area_name": "Les Agnettes (Gennevilliers)",
 "lines": [
-"IDFM:C01166",
 "IDFM:C01199",
 "IDFM:C01237",
 "IDFM:C01306",
