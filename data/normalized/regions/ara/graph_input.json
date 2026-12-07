@@ -10,17 +10,17 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-11-13T14:00:43+00:00",
-   "retrieved_at": "2026-12-06T03:55:23+00:00",
+   "retrieved_at": "2026-12-07T03:26:00+00:00",
    "role": "Passengers per station per year (2025): a weight for how many people use a station, not a count of wheelchair users; UIC + postcode locate NeTEx stop places in a département since the 2026-11-24 NeTEx carries no INSEE code",
    "sha256": "c6d77aafacf75fffeb3adba132a488588ed27801f6a24c519c91e4c93814dada",
    "title": "Fréquentation en gares",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/frequentation-gares/exports/json"
   },
   {
-   "bytes": 6064871,
+   "bytes": 6004268,
    "file": "sncf_national/sncf-gtfs.zip",
    "gtfs_calendar_span": [
-    "20261205",
+    "20261206",
     "20270531"
    ],
    "key": "sncf_gtfs",
@@ -29,9 +29,9 @@
    "published": null,
    "publisher": "SNCF Voyageurs",
    "publisher_modified": "2025-11-05T13:33:21+00:00",
-   "retrieved_at": "2026-12-06T03:55:21+00:00",
+   "retrieved_at": "2026-12-07T03:25:58+00:00",
    "role": "National train timetables: stations, stop points and stopping patterns for regions outside Île-de-France (second-region network layer)",
-   "sha256": "a3d5477e0ee6eb244ccc0a22bf1ae0c90728d76b849e22889cb064535da2a7a9",
+   "sha256": "b8b71ac5ee52414c2ee85b0e033293a138269d412676d9447694807bd68b3730",
    "title": "Horaires SNCF (GTFS théorique TER, Intercités, TGV)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip"
   },
@@ -45,7 +45,7 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-12-05T18:30:16+00:00",
-   "retrieved_at": "2026-12-06T21:50:19+00:00",
+   "retrieved_at": "2026-12-07T03:26:07+00:00",
    "role": "Latest published lift status (OK / KO / INCONNU), refreshed hourly by the publisher",
    "sha256": "5a0890d9916803dd1f4c401e2619903127c5ff6710927311ddc677440dc95832",
    "title": "Etat de fonctionnement des équipements d'élévatique en gare",
@@ -58,12 +58,12 @@
    "key": "sncf_netex_accessibility",
    "licence": "ODbL 1.0",
    "licence_url": "https://data.sncf.com/pages/licence",
-   "published": "2026-12-05T19:09:08Z",
+   "published": "2026-12-06T19:08:20Z",
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-03-27T14:56:48+00:00",
-   "retrieved_at": "2026-12-06T03:55:10+00:00",
+   "retrieved_at": "2026-12-07T03:25:44+00:00",
    "role": "Stations, platforms (quays), platform accessibility assessments, lift equipment and lift location text",
-   "sha256": "bb2cb95214c4be2bf98dcdce53492d70d1297ddd1f36769ca0edde63117206b3",
+   "sha256": "0bfa409dd253920d6f5f1274d949c31b784867dd6509422900ec9896ce4f7320",
    "title": "Accessibilité des gares (NeTEx)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/G&C/NeTEx_accessibilite/SNCF_GC_accessibilite_gares.xml"
   }
@@ -32132,10 +32132,6 @@
    "zone_id": "OCE87721001"
   },
   {
-   "line_id": "FR:Line::6349C213-7B19-4078-BF2B-43CBECDA9545:",
-   "zone_id": "OCE87721001"
-  },
-  {
    "line_id": "FR:Line::84762773-6B8B-4442-9CC3-2B637DB175D6:",
    "zone_id": "OCE87721001"
   },
@@ -32633,10 +32629,6 @@
   },
   {
    "line_id": "FR:Line::6349C213-7B19-4078-BF2B-43CBECDA9545:",
-   "zone_id": "OCE87722025"
-  },
-  {
-   "line_id": "FR:Line::6F1D7ABC-B729-498A-B3BD-DE55587C60E2:",
    "zone_id": "OCE87722025"
   },
   {
@@ -34172,10 +34164,6 @@
    "zone_id": "OCE87741009"
   },
   {
-   "line_id": "FR:Line::6F1D7ABC-B729-498A-B3BD-DE55587C60E2:",
-   "zone_id": "OCE87741009"
-  },
-  {
    "line_id": "FR:Line::872509D5-9DC9-4F24-8BB0-3716CA6C6F27:",
    "zone_id": "OCE87741009"
   },
@@ -34404,10 +34392,6 @@
    "zone_id": "OCE87741439"
   },
   {
-   "line_id": "FR:Line::6F1D7ABC-B729-498A-B3BD-DE55587C60E2:",
-   "zone_id": "OCE87741439"
-  },
-  {
    "line_id": "FR:Line::872509D5-9DC9-4F24-8BB0-3716CA6C6F27:",
    "zone_id": "OCE87741439"
   },
@@ -34433,10 +34417,6 @@
   },
   {
    "line_id": "FR:Line::5C7E6571-E713-456B-9CC6-C22814EB3809:",
-   "zone_id": "OCE87741470"
-  },
-  {
-   "line_id": "FR:Line::6F1D7ABC-B729-498A-B3BD-DE55587C60E2:",
    "zone_id": "OCE87741470"
   },
   {
@@ -34713,10 +34693,6 @@
   },
   {
    "line_id": "FR:Line::58FC3A74-C0EE-43AD-98F7-313645A935BF:",
-   "zone_id": "OCE87743005"
-  },
-  {
-   "line_id": "FR:Line::6349C213-7B19-4078-BF2B-43CBECDA9545:",
    "zone_id": "OCE87743005"
   },
   {

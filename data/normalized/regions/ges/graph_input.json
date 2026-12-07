@@ -10,17 +10,17 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-11-13T14:00:43+00:00",
-   "retrieved_at": "2026-12-06T03:55:23+00:00",
+   "retrieved_at": "2026-12-07T03:26:00+00:00",
    "role": "Passengers per station per year (2025): a weight for how many people use a station, not a count of wheelchair users; UIC + postcode locate NeTEx stop places in a département since the 2026-11-24 NeTEx carries no INSEE code",
    "sha256": "c6d77aafacf75fffeb3adba132a488588ed27801f6a24c519c91e4c93814dada",
    "title": "Fréquentation en gares",
    "url": "https://ressources.data.sncf.com/api/explore/v2.1/catalog/datasets/frequentation-gares/exports/json"
   },
   {
-   "bytes": 6064871,
+   "bytes": 6004268,
    "file": "sncf_national/sncf-gtfs.zip",
    "gtfs_calendar_span": [
-    "20261205",
+    "20261206",
     "20270531"
    ],
    "key": "sncf_gtfs",
@@ -29,9 +29,9 @@
    "published": null,
    "publisher": "SNCF Voyageurs",
    "publisher_modified": "2025-11-05T13:33:21+00:00",
-   "retrieved_at": "2026-12-06T03:55:21+00:00",
+   "retrieved_at": "2026-12-07T03:25:58+00:00",
    "role": "National train timetables: stations, stop points and stopping patterns for regions outside Île-de-France (second-region network layer)",
-   "sha256": "a3d5477e0ee6eb244ccc0a22bf1ae0c90728d76b849e22889cb064535da2a7a9",
+   "sha256": "b8b71ac5ee52414c2ee85b0e033293a138269d412676d9447694807bd68b3730",
    "title": "Horaires SNCF (GTFS théorique TER, Intercités, TGV)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/plandata/Export_OpenData_SNCF_GTFS_NewTripId.zip"
   },
@@ -45,7 +45,7 @@
    "published": null,
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-12-05T18:30:16+00:00",
-   "retrieved_at": "2026-12-06T21:50:19+00:00",
+   "retrieved_at": "2026-12-07T03:26:07+00:00",
    "role": "Latest published lift status (OK / KO / INCONNU), refreshed hourly by the publisher",
    "sha256": "5a0890d9916803dd1f4c401e2619903127c5ff6710927311ddc677440dc95832",
    "title": "Etat de fonctionnement des équipements d'élévatique en gare",
@@ -58,12 +58,12 @@
    "key": "sncf_netex_accessibility",
    "licence": "ODbL 1.0",
    "licence_url": "https://data.sncf.com/pages/licence",
-   "published": "2026-12-05T19:09:08Z",
+   "published": "2026-12-06T19:08:20Z",
    "publisher": "SNCF Gares & Connexions",
    "publisher_modified": "2026-03-27T14:56:48+00:00",
-   "retrieved_at": "2026-12-06T03:55:10+00:00",
+   "retrieved_at": "2026-12-07T03:25:44+00:00",
    "role": "Stations, platforms (quays), platform accessibility assessments, lift equipment and lift location text",
-   "sha256": "bb2cb95214c4be2bf98dcdce53492d70d1297ddd1f36769ca0edde63117206b3",
+   "sha256": "0bfa409dd253920d6f5f1274d949c31b784867dd6509422900ec9896ce4f7320",
    "title": "Accessibilité des gares (NeTEx)",
    "url": "https://eu.ftp.opendatasoft.com/sncf/G&C/NeTEx_accessibilite/SNCF_GC_accessibilite_gares.xml"
   }
@@ -2827,14 +2827,6 @@
    "mode": "RAIL",
    "short_name": "C42+",
    "text_color": "FFFFFF"
-  },
-  {
-   "color": null,
-   "id": "OCESN-87113001-87142125",
-   "long_name": " -",
-   "mode": "RAIL",
-   "short_name": "INCONNU",
-   "text_color": null
   },
   {
    "color": null,
@@ -28356,39 +28348,7 @@
    "zone_id": "OCE87118000"
   },
   {
-   "line_id": "FR:Line::5728B123-A2A2-4344-9BA6-F78FFC42AE57:",
-   "zone_id": "OCE87118000"
-  },
-  {
-   "line_id": "FR:Line::6c285671-9f9c-44db-80ac-068653b4e95a:",
-   "zone_id": "OCE87118000"
-  },
-  {
-   "line_id": "FR:Line::7F9EA7BE-952E-4092-8844-7DF608079E43:",
-   "zone_id": "OCE87118000"
-  },
-  {
-   "line_id": "FR:Line::8386b67c-20d6-4521-abfa-f87aed64db30:",
-   "zone_id": "OCE87118000"
-  },
-  {
-   "line_id": "FR:Line::8D10DD09-16EC-4CD4-95AA-86221A3B1AD3:",
-   "zone_id": "OCE87118000"
-  },
-  {
    "line_id": "FR:Line::9302e13e-8434-45ce-a5bc-9fe445fd95bc:",
-   "zone_id": "OCE87118000"
-  },
-  {
-   "line_id": "FR:Line::E540AB86-7F66-45AB-8337-ADA88FFA7208:",
-   "zone_id": "OCE87118000"
-  },
-  {
-   "line_id": "FR:Line::d0cae41c-a6c4-4707-89d4-80e72d814b36:",
-   "zone_id": "OCE87118000"
-  },
-  {
-   "line_id": "FR:Line::ffe6d3aa-3a90-47ea-aeeb-92fa84909329:",
    "zone_id": "OCE87118000"
   },
   {
@@ -28400,23 +28360,7 @@
    "zone_id": "OCE87118158"
   },
   {
-   "line_id": "FR:Line::6c285671-9f9c-44db-80ac-068653b4e95a:",
-   "zone_id": "OCE87118158"
-  },
-  {
-   "line_id": "FR:Line::7F5715D2-21BD-40D4-BE90-E85A7C077771:",
-   "zone_id": "OCE87118158"
-  },
-  {
-   "line_id": "FR:Line::8D10DD09-16EC-4CD4-95AA-86221A3B1AD3:",
-   "zone_id": "OCE87118158"
-  },
-  {
    "line_id": "FR:Line::9302e13e-8434-45ce-a5bc-9fe445fd95bc:",
-   "zone_id": "OCE87118158"
-  },
-  {
-   "line_id": "FR:Line::E0A47A78-21C0-4090-BD86-6F38A1343942:",
    "zone_id": "OCE87118158"
   },
   {
@@ -28428,23 +28372,7 @@
    "zone_id": "OCE87118190"
   },
   {
-   "line_id": "FR:Line::6c285671-9f9c-44db-80ac-068653b4e95a:",
-   "zone_id": "OCE87118190"
-  },
-  {
-   "line_id": "FR:Line::7F5715D2-21BD-40D4-BE90-E85A7C077771:",
-   "zone_id": "OCE87118190"
-  },
-  {
-   "line_id": "FR:Line::8D10DD09-16EC-4CD4-95AA-86221A3B1AD3:",
-   "zone_id": "OCE87118190"
-  },
-  {
    "line_id": "FR:Line::9302e13e-8434-45ce-a5bc-9fe445fd95bc:",
-   "zone_id": "OCE87118190"
-  },
-  {
-   "line_id": "FR:Line::E0A47A78-21C0-4090-BD86-6F38A1343942:",
    "zone_id": "OCE87118190"
   },
   {
@@ -29048,10 +28976,6 @@
    "zone_id": "OCE87142000"
   },
   {
-   "line_id": "OCESN-87113001-87142125",
-   "zone_id": "OCE87142000"
-  },
-  {
    "line_id": "FR:Line::03E1BDEA-B40B-48F0-A7B5-330EBD3C552F:",
    "zone_id": "OCE87142091"
   },
@@ -29073,10 +28997,6 @@
   },
   {
    "line_id": "FR:Line::9302e13e-8434-45ce-a5bc-9fe445fd95bc:",
-   "zone_id": "OCE87142091"
-  },
-  {
-   "line_id": "OCESN-87113001-87142125",
    "zone_id": "OCE87142091"
   },
   {
@@ -29137,10 +29057,6 @@
   },
   {
    "line_id": "FR:Line::9302e13e-8434-45ce-a5bc-9fe445fd95bc:",
-   "zone_id": "OCE87142125"
-  },
-  {
-   "line_id": "OCESN-87113001-87142125",
    "zone_id": "OCE87142125"
   },
   {
@@ -29888,19 +29804,7 @@
    "zone_id": "OCE87174003"
   },
   {
-   "line_id": "FR:Line::5728B123-A2A2-4344-9BA6-F78FFC42AE57:",
-   "zone_id": "OCE87174003"
-  },
-  {
    "line_id": "FR:Line::6833bf81-1ed0-4954-a4e7-803f6801897b:",
-   "zone_id": "OCE87174003"
-  },
-  {
-   "line_id": "FR:Line::7F9EA7BE-952E-4092-8844-7DF608079E43:",
-   "zone_id": "OCE87174003"
-  },
-  {
-   "line_id": "FR:Line::8386b67c-20d6-4521-abfa-f87aed64db30:",
    "zone_id": "OCE87174003"
   },
   {
@@ -29916,27 +29820,11 @@
    "zone_id": "OCE87174003"
   },
   {
-   "line_id": "FR:Line::E540AB86-7F66-45AB-8337-ADA88FFA7208:",
-   "zone_id": "OCE87174003"
-  },
-  {
    "line_id": "FR:Line::af758ed4-13bf-488a-bc6a-246ad17d499e:",
    "zone_id": "OCE87174003"
   },
   {
-   "line_id": "FR:Line::d0cae41c-a6c4-4707-89d4-80e72d814b36:",
-   "zone_id": "OCE87174003"
-  },
-  {
    "line_id": "FR:Line::f476471e-bbd4-4974-bf95-8c7cb9ca3e4a:",
-   "zone_id": "OCE87174003"
-  },
-  {
-   "line_id": "FR:Line::ffe6d3aa-3a90-47ea-aeeb-92fa84909329:",
-   "zone_id": "OCE87174003"
-  },
-  {
-   "line_id": "OCESN-87113001-87142125",
    "zone_id": "OCE87174003"
   },
   {
@@ -30013,10 +29901,6 @@
   },
   {
    "line_id": "FR:Line::9a13b0be-a3ff-46de-8c0c-75f24e313e98:",
-   "zone_id": "OCE87175000"
-  },
-  {
-   "line_id": "FR:Line::9d60af5b-0820-49a1-8134-9d94f2d2e92a:",
    "zone_id": "OCE87175000"
   },
   {
