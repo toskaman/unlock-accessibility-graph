@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3428,
+  "gtfs_stop_areas": 3427,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 228,
   "lifts_no_resolved_end": 6,
@@ -19,8 +19,8 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 328,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 213,
-  "status_UNAVAILABLE": 10,
+  "status_AVAILABLE": 194,
+  "status_UNAVAILABLE": 29,
   "status_UNKNOWN": 5,
   "zone_line_links": 1167,
   "zones": 328
