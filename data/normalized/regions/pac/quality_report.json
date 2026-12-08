@@ -19,8 +19,8 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 145,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 100,
-  "status_UNAVAILABLE": 13,
+  "status_AVAILABLE": 104,
+  "status_UNAVAILABLE": 9,
   "status_UNKNOWN": 2,
   "zone_line_links": 409,
   "zones": 145
