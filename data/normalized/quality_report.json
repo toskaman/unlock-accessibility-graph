@@ -1,7 +1,7 @@
 {
  "counts": {
-  "gtfs_stop_areas": 15454,
-  "gtfs_stop_areas_matching_zdc": 15453,
+  "gtfs_stop_areas": 15459,
+  "gtfs_stop_areas_matching_zdc": 15458,
   "lifts": 591,
   "lifts_no_resolved_end": 2,
   "lifts_one_resolved_end": 249,
@@ -37,8 +37,8 @@
  "serves_derivations": {
   "VOIE_TOKEN": 515,
   "NAMED_SPACE": 556,
-  "UNSPECIFIED_END": 253,
   "QUAI_NUMBER": 72,
+  "UNSPECIFIED_END": 253,
   "NAMED_SPACE_WITH_TRACK": 21,
   "NAME_VOIE_TOKEN": 3
  },
@@ -155,13 +155,13 @@
   },
   {
    "station": "Choisy-le-Roi",
-   "lift_id": "9ee7bac6-868d-4c14-a691-4f849476db43",
-   "token": "2"
+   "lift_id": "7b4f582e-860f-4118-aeed-06dc78575ed6",
+   "token": "1"
   },
   {
    "station": "Choisy-le-Roi",
-   "lift_id": "7b4f582e-860f-4118-aeed-06dc78575ed6",
-   "token": "1"
+   "lift_id": "9ee7bac6-868d-4c14-a691-4f849476db43",
+   "token": "2"
   },
   {
    "station": "Massy Europe",
@@ -190,13 +190,13 @@
   },
   {
    "station": "Sartrouville",
-   "lift_id": "7ec69609-4096-4332-b493-c2e3cedc74bc",
-   "token": "b"
+   "lift_id": "5fdba95c-fad1-43de-90ba-3245314996af",
+   "token": "c"
   },
   {
    "station": "Sartrouville",
-   "lift_id": "5fdba95c-fad1-43de-90ba-3245314996af",
-   "token": "c"
+   "lift_id": "7ec69609-4096-4332-b493-c2e3cedc74bc",
+   "token": "b"
   },
   {
    "station": "Créteil Pompadour",
@@ -250,21 +250,6 @@
   },
   {
    "station": "Argenteuil",
-   "lift_id": "9c94daf2-4638-439d-ade1-1ebf2f6b9099",
-   "token": "1"
-  },
-  {
-   "station": "Argenteuil",
-   "lift_id": "851b356c-05df-4714-a791-05ba7652fbc9",
-   "token": "c"
-  },
-  {
-   "station": "Argenteuil",
-   "lift_id": "851b356c-05df-4714-a791-05ba7652fbc9",
-   "token": "e"
-  },
-  {
-   "station": "Argenteuil",
    "lift_id": "e5520116-d1d2-49cb-872e-e298e63f0d9b",
    "token": "1bis"
   },
@@ -277,6 +262,21 @@
    "station": "Argenteuil",
    "lift_id": "00e9d20c-4e00-4e8c-a368-b3088e75a055",
    "token": "2"
+  },
+  {
+   "station": "Argenteuil",
+   "lift_id": "9c94daf2-4638-439d-ade1-1ebf2f6b9099",
+   "token": "1"
+  },
+  {
+   "station": "Argenteuil",
+   "lift_id": "851b356c-05df-4714-a791-05ba7652fbc9",
+   "token": "c"
+  },
+  {
+   "station": "Argenteuil",
+   "lift_id": "851b356c-05df-4714-a791-05ba7652fbc9",
+   "token": "e"
   },
   {
    "station": "Bondy",
@@ -315,12 +315,12 @@
   },
   {
    "station": "Champlan",
-   "lift_id": "6cce1d1e-6e80-435e-9347-6d6fa9cb764d",
+   "lift_id": "dddf2744-9119-4ec6-8ea6-65bf405be828",
    "token": "1"
   },
   {
    "station": "Champlan",
-   "lift_id": "dddf2744-9119-4ec6-8ea6-65bf405be828",
+   "lift_id": "6cce1d1e-6e80-435e-9347-6d6fa9cb764d",
    "token": "1"
   },
   {

@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3427,
+  "gtfs_stop_areas": 3426,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 228,
   "lifts_no_resolved_end": 6,
@@ -19,8 +19,8 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 328,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 213,
-  "status_UNAVAILABLE": 10,
+  "status_AVAILABLE": 194,
+  "status_UNAVAILABLE": 29,
   "status_UNKNOWN": 5,
   "zone_line_links": 1167,
   "zones": 328
@@ -43,13 +43,13 @@
  "unmatched_tokens": [
   {
    "station": "Balbigny",
-   "lift_id": "9edcb748-ef86-4a0a-bbbb-954d553fa099",
-   "token": "2"
+   "lift_id": "a7a1e77d-0c0f-41f8-b444-08c57185426a",
+   "token": "1"
   },
   {
    "station": "Balbigny",
-   "lift_id": "a7a1e77d-0c0f-41f8-b444-08c57185426a",
-   "token": "1"
+   "lift_id": "9edcb748-ef86-4a0a-bbbb-954d553fa099",
+   "token": "2"
   },
   {
    "station": "L'Arbresle",
@@ -93,23 +93,23 @@
   },
   {
    "station": "Feurs",
-   "lift_id": "fbe577c8-0bc0-485a-b51f-670171000dee",
-   "token": "2"
-  },
-  {
-   "station": "Feurs",
    "lift_id": "95ec5dbb-94b4-4376-8f55-154269c072fa",
    "token": "1"
   },
   {
-   "station": "Quincieux",
-   "lift_id": "50b6c00d-df78-4e28-a0da-db621bae8fad",
+   "station": "Feurs",
+   "lift_id": "fbe577c8-0bc0-485a-b51f-670171000dee",
    "token": "2"
   },
   {
    "station": "Quincieux",
    "lift_id": "feaa91dd-44b7-47ea-8f60-d1dca162965d",
    "token": "1"
+  },
+  {
+   "station": "Quincieux",
+   "lift_id": "50b6c00d-df78-4e28-a0da-db621bae8fad",
+   "token": "2"
   },
   {
    "station": "Irigny Yvours",

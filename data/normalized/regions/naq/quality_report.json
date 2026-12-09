@@ -1,13 +1,13 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3427,
+  "gtfs_stop_areas": 3426,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 117,
   "lifts_no_resolved_end": 2,
   "lifts_one_resolved_end": 6,
   "lifts_two_resolved_ends": 109,
   "lifts_with_status_record": 117,
-  "lines_non_bus": 87,
+  "lines_non_bus": 88,
   "netex_stop_places_in_region": 298,
   "netex_stop_places_total": 2800,
   "quay_step_free_ACCESSIBLE": 109,
@@ -19,10 +19,10 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 298,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 98,
-  "status_UNAVAILABLE": 5,
+  "status_AVAILABLE": 95,
+  "status_UNAVAILABLE": 8,
   "status_UNKNOWN": 14,
-  "zone_line_links": 803,
+  "zone_line_links": 808,
   "zones": 298
  },
  "space_roles": {
@@ -68,13 +68,13 @@
   },
   {
    "station": "Châtellerault",
-   "lift_id": "3fde76c4-a183-423f-8dad-3272da33add9",
-   "token": "2"
+   "lift_id": "a4438948-86f5-4a83-84fb-8f523ee31b75",
+   "token": "1"
   },
   {
    "station": "Châtellerault",
-   "lift_id": "a4438948-86f5-4a83-84fb-8f523ee31b75",
-   "token": "1"
+   "lift_id": "3fde76c4-a183-423f-8dad-3272da33add9",
+   "token": "2"
   },
   {
    "station": "Libourne",

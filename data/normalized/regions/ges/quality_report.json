@@ -1,6 +1,6 @@
 {
  "counts": {
-  "gtfs_stop_areas": 3427,
+  "gtfs_stop_areas": 3426,
   "gtfs_stop_areas_matching_zdc": 0,
   "lifts": 163,
   "lifts_no_resolved_end": 0,
@@ -19,8 +19,8 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 335,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 150,
-  "status_UNAVAILABLE": 5,
+  "status_AVAILABLE": 147,
+  "status_UNAVAILABLE": 8,
   "status_UNKNOWN": 8,
   "zone_line_links": 938,
   "zones": 335
@@ -89,13 +89,13 @@
   },
   {
    "station": "Lingolsheim",
-   "lift_id": "c276b0c7-82f7-42c2-9424-0098e0aec85c",
-   "token": "2"
+   "lift_id": "64634b2f-2702-464f-aa1c-98b99a3adaf6",
+   "token": "1"
   },
   {
    "station": "Lingolsheim",
-   "lift_id": "64634b2f-2702-464f-aa1c-98b99a3adaf6",
-   "token": "1"
+   "lift_id": "c276b0c7-82f7-42c2-9424-0098e0aec85c",
+   "token": "2"
   }
  ],
  "unmatched_token_count": 11,
