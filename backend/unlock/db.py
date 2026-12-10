@@ -89,14 +89,43 @@ class GraphStore:
             return rows
         return self._submit(_run).result()
 
+    def query_bounded(self, cypher: str, params: dict[str, Any] | None = None,
+                      limit: int = 200) -> tuple[list[dict[str, Any]], bool]:
+        """Run one auto-committed statement fetching at most ``limit + 1`` rows.
+
+        Returns ``(rows, truncated)`` without materialising unbounded result sets
+        on the ``relate-owner`` thread.
+        """
+        n = max(1, int(limit))
+        def _run():
+            t = time.perf_counter()
+            cur = self._conn.execute(cypher, params or {})
+            try:
+                batch = cur.fetchmany(n + 1)
+                truncated = len(batch) > n
+                rows = [{k: _plain(v) for k, v in row.items()} for row in batch[:n]]
+            finally:
+                close = getattr(cur, "close", None)
+                if callable(close):
+                    close()
+            self._record(cypher, params, len(rows), t)
+            return rows, truncated
+        return self._submit(_run).result()
+
     def _record(self, cypher: str, params: dict | None, n: int, t0: float) -> None:
         keys = sorted((params or {}).keys())
-        self._log.append({"at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                          "cypher": " ".join(cypher.split())[:600], "param_keys": keys, "rows": n,
-                          "ms": round((time.perf_counter() - t0) * 1000, 2)})
+        entry = {"at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                 "cypher": " ".join(cypher.split())[:600], "param_keys": keys, "rows": n,
+                 "ms": round((time.perf_counter() - t0) * 1000, 2)}
+        with self._lock:
+            self._log.append(entry)
 
     def recent(self, limit: int = 30) -> list[dict]:
-        return list(self._log)[-limit:][::-1]
+        if limit <= 0:
+            return []
+        with self._lock:
+            items = list(self._log)
+        return items[-limit:][::-1]
 
     def query_with_summary(self, cypher: str, params: dict[str, Any] | None = None) -> tuple[list[dict], dict]:
         def _run():
@@ -107,7 +136,7 @@ class GraphStore:
         return self._submit(_run).result()
 
     def transaction(self, statements: list[tuple[str, dict[str, Any]]]) -> str | None:
-        """Run several statements atomically; returns the commit bookmark."""
+        """Run several statements atomically on the single owner thread; returns the commit bookmark."""
         def _run():
             c = self._conn
             c.autocommit = False
@@ -123,8 +152,7 @@ class GraphStore:
             finally:
                 c.autocommit = True
             return bm
-        with self._lock:
-            return self._submit(_run).result()
+        return self._submit(_run).result()
 
     def counts(self) -> dict[str, int]:
         rows = self.query("MATCH (n) RETURN labels(n)[0] AS label, count(*) AS c ORDER BY label")

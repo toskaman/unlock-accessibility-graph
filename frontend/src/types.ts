@@ -160,3 +160,25 @@ export type TripStatus = { status: TripStatusName; message: string; changed?: bo
   blocking?: OutageLabel[];
   usual_blocked_at?: { station: string; state: string }[];
   alternative?: { board_name: string; alight_name: string; line_name?: string | null }[] };
+
+export type RelateCounts = { stations: number; platforms: number; has_platform: number; legs: number };
+export type RelateQueryLog = { op: "reach" | "legs"; name: "Q_REACH_STEP" | "Q_LEGS"; ms: number; rows: number; rounds?: number; at: string };
+export type RelateInfo = {
+  region: string;
+  counts: RelateCounts;
+  version: string;
+  engine_ms: number;
+  load_ms: number;
+  init_ms: number;
+  wasm_cached: boolean;
+  queries: { Q_REACH_STEP: string; Q_LEGS: string };
+  last: { reach: RelateQueryLog | null; legs: RelateQueryLog | null };
+  recent: RelateQueryLog[];
+};
+export type RelateStatus = {
+  region: string | null;
+  info: RelateInfo | null;
+  queries: { Q_REACH_STEP: string; Q_LEGS: string };
+  last: { reach: RelateQueryLog | null; legs: RelateQueryLog | null };
+  recent: RelateQueryLog[];
+};

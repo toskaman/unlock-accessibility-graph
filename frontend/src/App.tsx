@@ -1,13 +1,14 @@
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { api, ApiError, setApiRegion, STATIC_DEMO } from "./api";
 import { StaticBanner } from "./components/StaticBanner";
 import { LangSwitch } from "./components/LangSwitch";
 import { LiftGlyph } from "./components/Marks";
-import { getLang, tr, useLang } from "./i18n";
+import { getLang, num, tr, useLang } from "./i18n";
 import { MapView } from "./components/MapView";
 import { RegionView } from "./components/RegionView";
 import { STATE_LABEL, StationSection } from "./components/StationSection";
-import type { RegionInfo, Analysis, Candidate, Critical, Explanation, LiftCandidate, PairClass, PairView, Ranking, Resolution, StationGraph, StationRow, Summary, View } from "./types";
+import { relateStatus } from "./static/staticApi";
+import type { RegionInfo, Analysis, Candidate, Critical, Explanation, LiftCandidate, PairClass, PairView, Ranking, RelateStatus, Resolution, StationGraph, StationRow, Summary, View } from "./types";
 
 const CLASS_LABEL: Record<PairClass, string> = {
   CONFIRMED_ACCESSIBLE: "Confirmed step-free",
@@ -46,7 +47,11 @@ export default function App() {
   const [region, setRegion] = useState<string>("idf");
   const [regions, setRegions] = useState<RegionInfo[]>([]);
   useEffect(() => {
-    api.regions().then((rs) => { setRegions(rs); const d = rs.find((r) => r.default); if (d) setRegion(d.code); }).catch(() => setRegions([]));
+    let alive = true;
+    api.regions()
+      .then((rs) => { if (!alive) return; setRegions(rs); const d = rs.find((r) => r.default); if (d) setRegion(d.code); })
+      .catch(() => { if (alive) setRegions([]); });
+    return () => { alive = false; };
   }, []);
   const [stations, setStations] = useState<StationRow[]>([]);
   const [stationId, setStationId] = useState<string | null>(null);
@@ -76,30 +81,41 @@ export default function App() {
   // initial load
   useEffect(() => {
     if (STATIC_DEMO) return;
+    let alive = true;
     setBusy("Loading the network graph…");
     Promise.all([api.summary(), api.stations(), api.rank(null), api.critical()])
       .then(([s, st, r, c]) => {
+        if (!alive) return;
         setSummary(s); setStations(st); setRanking(r); setCritical(c);
         const fromHash = new URLSearchParams(location.hash.slice(1)).get("station");
         const best = [...st].sort((a, b) => b.confirmed - a.confirmed || a.name.localeCompare(b.name))[0];
         setStationId(st.find((x) => x.id === fromHash || x.name === fromHash)?.id || best?.id || null);
       })
-      .catch(fail)
-      .finally(() => setBusy(null));
+      .catch((e) => { if (alive) fail(e); })
+      .finally(() => { if (alive) setBusy(null); });
+    return () => { alive = false; };
   }, []);
 
   // station graph for the current view
   useEffect(() => {
     if (!stationId) return;
+    let alive = true;
     const sc = view === "baseline" ? null : scenario?.id;
     const cand = view === "restoration" ? candidate?.lift_id : null;
-    api.station(stationId, sc, cand).then(setGraph).catch(fail);
+    api.station(stationId, sc, cand)
+      .then((g) => { if (alive) setGraph(g); })
+      .catch((e) => { if (alive) fail(e); });
+    return () => { alive = false; };
   }, [stationId, view, scenario?.id, candidate?.lift_id]);
 
   useEffect(() => {
     setLiftDeps(null);
     if (!lift) return;
-    api.lift(lift, view === "baseline" ? null : scenario?.id).then(setLiftDeps).catch(() => setLiftDeps(null));
+    let alive = true;
+    api.lift(lift, view === "baseline" ? null : scenario?.id)
+      .then((d) => { if (alive) setLiftDeps(d); })
+      .catch(() => { if (alive) setLiftDeps(null); });
+    return () => { alive = false; };
   }, [lift, view, scenario?.id]);
 
   useEffect(() => {
@@ -216,14 +232,20 @@ export default function App() {
             <p>{tr("Find the repair that unlocks the most journeys.", "Trouver la réparation qui rend le plus de trajets.")}</p>
           </div>
           {!STATIC_DEMO && modeTabs}
-          {!STATIC_DEMO && <div className="meta"><button className="ghost" onClick={() => setInspect(true)}>{tr("Inspect the graph", "Explorer le graphe")}</button></div>}
+          <div className="meta">
+            <button className="ghost" onClick={() => setInspect(true)}>
+              {STATIC_DEMO ? tr("Inspect Relate (WASM)", "Inspecter Relate (WASM)") : tr("Inspect the graph", "Explorer le graphe")}
+            </button>
+          </div>
           <LangSwitch />
         </header>
         {STATIC_DEMO && <StaticBanner region={region} />}
         {error && <div className="banner error" role="alert">{error} <button className="ghost" onClick={() => setError(null)}>{tr("Dismiss", "Fermer")}</button></div>}
         <RegionView key={region} region={region} regions={regions} onRegion={(c) => { setApiRegion(regions.find((r) => r.code === c)?.default ? null : c); setRegion(c); }}
           onError={setError} onOpenStation={(id) => { setApiRegion(null); setRegion("idf"); setMode("station"); selectStation(id); }} />
-        {inspect && <Inspector summary={summary} onClose={() => setInspect(false)} />}
+        {inspect && (STATIC_DEMO
+          ? <WasmInspector region={region} onClose={() => setInspect(false)} />
+          : <Inspector summary={summary} onClose={() => setInspect(false)} />)}
       </div>
     );
   }
@@ -556,16 +578,22 @@ function StationCounts({ graph }: { graph: StationGraph }) {
 
 function Inspector({ summary, onClose }: { summary: Summary | null; onClose: () => void }) {
   const [data, setData] = useState<Awaited<ReturnType<typeof api.queries>> | null>(null);
-  useEffect(() => { api.queries().then(setData).catch(() => undefined); }, []);
   useEffect(() => {
+    let alive = true;
+    api.queries().then((d) => { if (alive) setData(d); }).catch(() => undefined);
+    return () => { alive = false; };
+  }, []);
+  useEffect(() => {
+    const prev = document.activeElement as HTMLElement | null;
     const k = (e: KeyboardEvent) => e.key === "Escape" && onClose();
     window.addEventListener("keydown", k);
-    return () => window.removeEventListener("keydown", k);
+    return () => { window.removeEventListener("keydown", k); prev?.focus?.(); };
   }, [onClose]);
   return (
-    <div className="modal" role="dialog" aria-modal="true" aria-label="Inspect the Relate graph">
+    <div className="modal" role="dialog" aria-modal="true" aria-labelledby="inspector-title"
+         onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
       <div className="sheet">
-        <header><h2>Inside the Relate store</h2><button onClick={onClose} autoFocus>Close</button></header>
+        <header><h2 id="inspector-title">Inside the Relate store</h2><button onClick={onClose} autoFocus>Close</button></header>
         {summary && (
           <>
             <p className="small">Persistent single-file store <code>{summary.store}</code> · algorithm {summary.algorithm_version}</p>
@@ -583,6 +611,131 @@ function Inspector({ summary, onClose }: { summary: Summary | null; onClose: () 
         <ol className="qlog">
           {data?.queries.map((q, i) => <li key={i}><span className="ms">{q.ms} ms · {q.rows} rows</span><code>{q.cypher}</code></li>)}
         </ol>
+      </div>
+    </div>
+  );
+}
+
+function WasmInspector({ region, onClose }: { region: string; onClose: () => void }) {
+  useLang();
+  const [status, setStatus] = useState<RelateStatus | null>(null);
+  const [loading, setLoading] = useState(true);
+  const [err, setErr] = useState<string | null>(null);
+  const [tick, setTick] = useState(0);
+  const sheetRef = useRef<HTMLDivElement | null>(null);
+
+  useEffect(() => {
+    let alive = true;
+    setLoading(true);
+    setErr(null);
+    relateStatus(region)
+      .then((s) => { if (alive) setStatus(s); })
+      .catch((e) => { if (alive) setErr(String((e as Error)?.message || e)); })
+      .finally(() => { if (alive) setLoading(false); });
+    return () => { alive = false; };
+  }, [region, tick]);
+
+  useEffect(() => {
+    const prev = document.activeElement as HTMLElement | null;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") { onClose(); return; }
+      if (e.key === "Tab" && sheetRef.current) {
+        const focusables = sheetRef.current.querySelectorAll<HTMLElement>(
+          'button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'
+        );
+        if (!focusables.length) return;
+        const first = focusables[0], last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+        else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => { window.removeEventListener("keydown", onKey); prev?.focus?.(); };
+  }, [onClose]);
+
+  const info = status?.info;
+  return (
+    <div className="modal" role="dialog" aria-modal="true" aria-labelledby="wasm-inspector-title"
+         onClick={(e) => { if (e.target === e.currentTarget) onClose(); }}>
+      <div className="sheet" ref={sheetRef} aria-busy={loading}>
+        <header>
+          <h2 id="wasm-inspector-title">{tr("Inside Relate (WebAssembly)", "Dans Relate (WebAssembly)")}</h2>
+          <div className="sheet-actions">
+            <button className="ghost small" onClick={() => setTick((n) => n + 1)} disabled={loading}>{tr("Refresh", "Actualiser")}</button>
+            <button onClick={onClose} autoFocus>{tr("Close", "Fermer")}</button>
+          </div>
+        </header>
+        {err && (
+          <div className="banner error" role="alert">
+            <span>{tr("Relate WASM could not be inspected:", "Impossible d'inspecter Relate WASM :")} {err}</span>
+            <button className="ghost small" onClick={() => setTick((n) => n + 1)}>{tr("Retry", "Réessayer")}</button>
+          </div>
+        )}
+        {loading && !info && <p className="muted small" role="status">{tr("Loading the in-browser Relate WebAssembly engine…", "Chargement du moteur Relate WebAssembly dans le navigateur…")}</p>}
+        {info && (
+          <>
+            <p className="small">
+              <strong>Relate {info.version}</strong> · {tr("region", "région")} <code>{info.region}</code> ·{" "}
+              {tr("init", "initialisation")} <strong>{num(info.init_ms)} ms</strong>{" "}
+              ({tr("WASM + fetch", "WASM + chargement")} {num(info.engine_ms)} ms, {tr("graph build", "construction du graphe")} {num(info.load_ms)} ms ·{" "}
+              {info.wasm_cached ? tr("WASM module cached", "module WASM en cache") : tr("cold start", "démarrage à froid")})
+            </p>
+            <div className="cols">
+              <table>
+                <caption>{tr("Nodes loaded in Relate", "Nœuds chargés dans Relate")}</caption>
+                <tbody>
+                  <tr><th scope="row">NStation</th><td>{num(info.counts.stations)}</td></tr>
+                  <tr><th scope="row">NPlatform</th><td>{num(info.counts.platforms)}</td></tr>
+                </tbody>
+              </table>
+              <table>
+                <caption>{tr("Relationships loaded in Relate", "Relations chargées dans Relate")}</caption>
+                <tbody>
+                  <tr><th scope="row">HAS_PLATFORM</th><td>{num(info.counts.has_platform)}</td></tr>
+                  <tr><th scope="row">LEG</th><td>{num(info.counts.legs)}</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </>
+        )}
+        {status && (
+          <>
+            <h3>{tr("Cypher verification queries", "Requêtes Cypher de vérification")}</h3>
+            <div className="wasm-qhead">
+              <h4>Q_REACH_STEP</h4>
+              <span className="muted small">
+                {status.last.reach
+                  ? `${status.last.reach.ms} ms · ${status.last.reach.rounds ?? 0} ${tr("rounds", "tours")} · ${num(status.last.reach.rows)} ${tr("stations", "gares")}`
+                  : tr("Not run yet in this region — click a station on the map.", "Pas encore exécutée dans cette région — cliquez sur une gare sur la carte.")}
+              </span>
+            </div>
+            <pre>{status.queries.Q_REACH_STEP}</pre>
+            <div className="wasm-qhead">
+              <h4>Q_LEGS</h4>
+              <span className="muted small">
+                {status.last.legs
+                  ? `${status.last.legs.ms} ms · ${num(status.last.legs.rows)} ${tr("legs verified", "tronçons vérifiés")}`
+                  : tr("Not run yet in this region — check a journey.", "Pas encore exécutée dans cette région — testez un trajet.")}
+              </span>
+            </div>
+            <pre>{status.queries.Q_LEGS}</pre>
+            <h3>{tr("Recent statements executed by Relate (WASM)", "Dernières requêtes exécutées par Relate (WASM)")}</h3>
+            {status.recent.length === 0 ? (
+              <p className="muted small">{tr("No verification query executed yet for this region.", "Aucune requête de vérification exécutée pour cette région pour l'instant.")}</p>
+            ) : (
+              <ol className="qlog">
+                {status.recent.map((q, i) => (
+                  <li key={`${q.at}-${i}`}>
+                    <span className="ms">
+                      <strong>{q.name}</strong> · {q.ms} ms · {num(q.rows)} {tr("rows", "lignes")}
+                      {q.rounds != null ? ` · ${q.rounds} ${tr("rounds", "tours")}` : ""} · {q.at}
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            )}
+          </>
+        )}
       </div>
     </div>
   );

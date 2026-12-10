@@ -11,6 +11,7 @@ from __future__ import annotations
 import json
 import os
 import re
+from importlib.metadata import PackageNotFoundError, version as _pkg_version
 from pathlib import Path
 from typing import Any
 
@@ -47,12 +48,25 @@ Rules for the agent:
 _WRITE = re.compile(r"\b(CREATE|MERGE|DELETE|DETACH|SET|REMOVE|DROP|LOAD|CALL\s+db\.|FOREACH)\b", re.I)
 
 
+def _unlock_version() -> str:
+    from .. import __dict__ as _pkg
+    v = _pkg.get("__version__")
+    if isinstance(v, str) and v:
+        return v
+    for dist in ("unlock", "unlock-accessibility-graph"):
+        try:
+            return _pkg_version(dist)
+        except PackageNotFoundError:
+            pass
+    return "0.10.2"
+
+
 def build_server(store: Path | str = STORE_PATH) -> MCPServer:
     db = GraphStore(store, read_only=True)
     svc = UnlockService(db)
     net = NetworkService(db, svc)
     mcp = MCPServer(name="unlock", title="UNLOCK — Accessibility Impact Graph", instructions=INSTRUCTIONS,
-                    version="0.10.0")
+                    version=_unlock_version())
 
     def _ov(lifts: list[str] | None, state: str = "UNAVAILABLE") -> dict[str, str]:
         return {l: state for l in (lifts or [])}
@@ -128,9 +142,9 @@ def build_server(store: Path | str = STORE_PATH) -> MCPServer:
         MATCHES_LIFT (LiftOutage->Lift)."""
         if _WRITE.search(query):
             return {"error": "Only read queries are allowed."}
-        rows = db.query(query)
         n = max(1, min(limit, 200))
-        return {"rows": json.loads(json.dumps(rows[:n], default=str)), "row_count": len(rows), "truncated": len(rows) > n}
+        rows, truncated = db.query_bounded(query, limit=n)
+        return {"rows": json.loads(json.dumps(rows, default=str)), "row_count": len(rows), "truncated": truncated}
 
     @mcp.tool()
     def network_summary() -> dict[str, Any]:

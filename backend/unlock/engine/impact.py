@@ -168,14 +168,15 @@ def best_plan(pairs: list[Pair], lifts: Mapping[str, LiftInfo], state: Mapping[s
     by_station: dict[str, list[Pair]] = {}
     for p in pairs:
         by_station.setdefault(p.station_id, []).append(p)
-    used = {l for p in pairs for r in p.routes for l in r.lifts}
+    uses: Counter[str] = Counter(l for p in pairs for l in {x for r in p.routes for x in r.lifts})
     cand_by_station: dict[str, list[str]] = {}
     for lid in sorted(lifts):
-        if state.get(lid, K) != A and lid in used:
+        if state.get(lid, K) != A and uses.get(lid, 0) > 0:
             cand_by_station.setdefault(lifts[lid].station_id, []).append(lid)
     tables: dict[str, list[tuple[int, tuple[str, ...]]]] = {}
     exact = True
     for st, cands in sorted(cand_by_station.items()):
+        cands = sorted(cands, key=lambda lid: (-uses[lid], lid))
         if len(cands) > max_station_candidates:
             exact = False
             cands = cands[:max_station_candidates]
@@ -188,9 +189,15 @@ def best_plan(pairs: list[Pair], lifts: Mapping[str, LiftInfo], state: Mapping[s
                 trial = dict(state); trial.update({c: A for c in combo})
                 g = len(evaluate(local, trial).confirmed()) - base
                 if g > best[0]:
-                    best = (g, combo)
+                    best = (g, tuple(sorted(combo)))
             row.append(best)
         tables[st] = row
+    def _better(g: int, cand: tuple[str, ...], cur: tuple[int, tuple[str, ...]]) -> bool:
+        if g != cur[0]:
+            return g > cur[0]
+        if len(cand) != len(cur[1]):
+            return len(cand) < len(cur[1])
+        return cand < cur[1]
     # knapsack over stations: dp[b] = (gain, chosen)
     dp: list[tuple[int, tuple[str, ...]]] = [(0, ())] * (budget + 1)
     for st in sorted(tables):
@@ -200,8 +207,12 @@ def best_plan(pairs: list[Pair], lifts: Mapping[str, LiftInfo], state: Mapping[s
             for k in range(1, len(row)):
                 if k <= b and row[k][0] > 0:
                     g = dp[b - k][0] + row[k][0]
-                    if g > new[b][0]:
-                        new[b] = (g, tuple(sorted(dp[b - k][1] + row[k][1])))
+                    cand = tuple(sorted(dp[b - k][1] + row[k][1]))
+                    if _better(g, cand, new[b]):
+                        new[b] = (g, cand)
+        for b in range(1, budget + 1):
+            if _better(new[b - 1][0], new[b - 1][1], new[b]):
+                new[b] = new[b - 1]
         dp = new
     gain, chosen = dp[budget]
     # greedy for comparison (marginal, recomputed after each pick)

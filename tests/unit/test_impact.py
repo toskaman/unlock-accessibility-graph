@@ -101,3 +101,37 @@ def test_overrides_do_not_mutate_baseline():
     lifts = {"L1": LiftInfo("L1", "S", "L1", None, A, "OK")}
     s = I.effective_state(lifts, {"L1": U})
     assert s["L1"] == U and lifts["L1"].baseline == A
+
+
+def test_best_plan_prioritizes_high_usage_lifts_above_station_cap():
+    # 12 low-usage lifts with alphabetically earlier IDs + 3 high-usage lifts with late IDs
+    low_ids = [f"00_L{i:02d}" for i in range(12)]
+    high_ids = ["zz_L12", "zz_L13", "zz_L14"]
+    pairs = [pair([[lid]], pid=f"p_{lid}", st="S") for lid in low_ids]
+    pairs += [pair([["zz_L12"]], pid=f"h12_{i}", st="S") for i in range(5)]
+    pairs += [pair([["zz_L13"]], pid=f"h13_{i}", st="S") for i in range(4)]
+    pairs += [pair([["zz_L14"]], pid=f"h14_{i}", st="S") for i in range(3)]
+    all_ids = low_ids + high_ids
+    lifts = {lid: LiftInfo(lid, "S", lid, None, U, "KO") for lid in all_ids}
+    state = {lid: U for lid in all_ids}
+    plan = I.best_plan(pairs, lifts, state, budget=2, max_station_candidates=12)
+    assert plan["exact"] is False
+    assert plan["gain"] == 9
+    assert sorted(plan["lifts"]) == ["zz_L12", "zz_L13"]
+
+
+def test_best_plan_dp_prefers_fewer_repairs_on_gain_tie():
+    # Station A needs 2 lifts in series for gain 1; Station B needs 1 lift for gain 1.
+    # With budget=2, max gain is 1 and the single-lift repair must win regardless of station order.
+    for st_series, st_single in (("A", "B"), ("B", "A")):
+        pairs = [pair([["L1", "L2"]], pid="p_series", st=st_series),
+                 pair([["L3"]], pid="p_single", st=st_single)]
+        lifts = {
+            "L1": LiftInfo("L1", st_series, "L1", None, U, "KO"),
+            "L2": LiftInfo("L2", st_series, "L2", None, U, "KO"),
+            "L3": LiftInfo("L3", st_single, "L3", None, U, "KO"),
+        }
+        state = {"L1": U, "L2": U, "L3": U}
+        plan = I.best_plan(pairs, lifts, state, budget=2)
+        assert plan["gain"] == 1
+        assert plan["lifts"] == ["L3"]

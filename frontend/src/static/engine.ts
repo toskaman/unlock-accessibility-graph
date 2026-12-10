@@ -65,11 +65,11 @@ export class StaticNet {
     if (!start.length || !goal.size) return null;
     const dist = new Map<number, number>();
     const prev = new Map<number, [number, number, number] | null>();
-    const heap = new Heap<[number, string, string, number]>((x, y) => x[0] - y[0] || cmp(x[1], y[1]) || cmp(x[2], y[2]));
-    for (const p of start) { dist.set(p, 0); prev.set(p, null); heap.push([0, this.key[p], "", p]); }
+    const heap = new Heap<[number, string, number]>((x, y) => x[0] - y[0] || cmp(x[1], y[1]));
+    for (const p of start) { dist.set(p, 0); prev.set(p, null); heap.push([0, this.key[p], p]); }
     let found: number | null = null;
     while (heap.size) {
-      const [d, , , p] = heap.pop()!;
+      const [d, , p] = heap.pop()!;
       if (d > (dist.get(p) ?? Infinity)) continue;
       if (goal.has(p) && prev.get(p) != null) { found = p; break; }
       for (const [q, hops, li] of this.out.get(p) || []) {
@@ -80,7 +80,7 @@ export class StaticNet {
           if (nd < (dist.get(r) ?? Infinity)) {
             dist.set(r, nd);
             prev.set(r, [p, li, q]);
-            heap.push([nd, this.key[r], this.key[r], r]);
+            heap.push([nd, this.key[r], r]);
           }
         }
       }

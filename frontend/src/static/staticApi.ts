@@ -2,7 +2,7 @@
 // (scripts/export_static.py) + journeys, reaches and rider alerts computed in the browser with the same rules,
 // each re-checked by Relate itself running as WebAssembly in a worker.
 import type { Journey, OutageDetail, Reach, Reconciliation, RegionCompareRow, RegionInfo, RegionOverview, RegionRank,
-  RegionStation, RegionViewName, SavedTrip, TripStatus, FieldReport, FieldReportIn, AgentSession } from "../types";
+  RegionStation, RegionViewName, RelateInfo, RelateStatus, SavedTrip, TripStatus, FieldReport, FieldReportIn, AgentSession } from "../types";
 import { norm, StaticNet, type Graph } from "./engine";
 
 export const BASE = import.meta.env.BASE_URL;           // "/unlock-accessibility-graph/" on GitHub Pages
@@ -32,24 +32,48 @@ let worker: Worker | null = null;
 let workerRegion = "";
 let seq = 0;
 const pending = new Map<number, (m: { ok: boolean; result?: any; error?: string }) => void>();
-export type RelateInfo = { counts: { stations: number; platforms: number; legs: number }; version: string; engine_ms: number; load_ms: number };
+export type { RelateInfo, RelateStatus };
 let relateInfo: Promise<RelateInfo> | null = null;
+function ensureWorker() {
+  if (!worker) {
+    const reset = (err: string) => {
+      for (const fn of pending.values()) fn({ ok: false, error: err });
+      pending.clear();
+      worker?.terminate();
+      worker = null;
+      workerRegion = "";
+      relateInfo = null;
+    };
+    worker = new Worker(new URL("./relateWorker.ts", import.meta.url), { type: "module" });
+    worker.onmessage = (ev) => { pending.get(ev.data.id)?.(ev.data); pending.delete(ev.data.id); };
+    worker.onerror = (ev) => reset(ev.message || "Relate worker error");
+    worker.onmessageerror = () => reset("Relate worker message error");
+  }
+  return worker;
+}
 function call<T>(msg: object): Promise<T> {
   return new Promise((res, rej) => {
     const id = ++seq;
     pending.set(id, (m) => (m.ok ? res(m.result) : rej(new Error(m.error))));
-    worker!.postMessage({ ...msg, id });
+    ensureWorker().postMessage({ ...msg, id });
   });
 }
 export function relate(code: string): Promise<RelateInfo> {
-  if (!worker || workerRegion !== code) {
-    worker?.terminate();
-    worker = new Worker(new URL("./relateWorker.ts", import.meta.url), { type: "module" });
-    worker.onmessage = (ev) => { pending.get(ev.data.id)?.(ev.data); pending.delete(ev.data.id); };
+  if (!relateInfo || workerRegion !== code) {
     workerRegion = code;
-    relateInfo = call<RelateInfo>({ op: "init", base: BASE, region: code });
+    relateInfo = call<RelateInfo>({ op: "init", base: BASE, region: code }).catch((e) => {
+      if (workerRegion === code) {
+        workerRegion = "";
+        relateInfo = null;
+      }
+      throw e;
+    });
   }
-  return relateInfo!;
+  return relateInfo;
+}
+export async function relateStatus(code: string): Promise<RelateStatus> {
+  await relate(code);
+  return call<RelateStatus>({ op: "status" });
 }
 
 // ---------------------------------------------------------------- helpers mirroring service.py

@@ -2,6 +2,16 @@
 
 **Find the repair that unlocks the most journeys.**
 
+> **For judges: zero API keys needed.**
+> - **Zero-install live demo:** https://toskaman.github.io/unlock-accessibility-graph/ — already populated with the
+>   latest data snapshots across all 12 mainland regions, with an **Inspect Relate (WASM)** button/modal to inspect
+>   the in-browser Relate graph and Cypher queries directly.
+> - **Run locally offline in 2 commands (no API keys, no tokens):** `python -m unlock build && python -m unlock serve`
+>   builds `database/unlock.rl` directly from the committed offline snapshots and opens the full app (including station
+>   cross-sections and simulations) on `http://127.0.0.1:8000`.
+> - **Code freeze:** tagged at `v1.0.0-submission` (only the `live-demo` bot updates the data snapshots every 3 hours
+>   during judging).
+
 UNLOCK puts the whole Île-de-France rail, metro and tram network — 996 stations, 60 lines, every platform the
 publishers declare wheelchair-boardable — into a [Relate](https://github.com/relatedb/relate) graph, together with
 the lift-by-lift structure of the 401 SNCF stations and the lift outages that are actually published. It answers,
@@ -18,7 +28,8 @@ for the whole region and down to a single underpass:
   the graph.
 * **Does it work elsewhere?** — the same code runs on **every region of mainland France** from national SNCF open
   data, with a side-by-side comparison ([regions](docs/REGIONS.md)).
-* **How long do outages last, which lifts are always out?** — UNLOCK records the lift status twice a day, lists the
+* **How long do outages last, which lifts are always out?** — UNLOCK has accumulated **594 regional observations**
+  over ~24 days (17 Nov – 10 Dec 2026: 55 Île-de-France, 49 SNCF lift, and 58 PRIM freshness observations), lists the
   lifts that are out again and again, and replays the region on the map, observation by observation
   ([history](docs/HISTORY.md)).
 * **Can an AI agent answer a rider truthfully?** — yes, from the graph: see a real, unedited
@@ -30,24 +41,28 @@ for the whole region and down to a single underpass:
 
 Every number on screen is computed on the graph and can be traced back to a source record.
 
-> **What the data showed on 24 Nov 2026.** The PRIM traffic-information API lists **356 lifts out of service**
-> (1,045 messages) — and **none of those messages has changed since 9 October 2026 (46 days)**, while every other traffic
-> message is updated the same day: 22 fetches since 16 Nov, lift content identical in the last 13. On 24 Nov at
-> 20:05 Paris, SNCF's own hourly lift feed reports **228 of the 264 SNCF lifts it lists as working** (160 read into
-> the exact lift, 68 at stations where every lift reports working), and IDFM's own
-> lift-status dataset contradicts **38 of the 39 RATP messages** UNLOCK can match to a lift. Those stale messages alone
-> hide **130,358** step-free journeys from anyone who builds on the feed.
+> **What the data showed on 10 Dec 2026 (06:53 UTC).** The PRIM traffic-information API lists **356 lifts out of
+> service** (`1,044` messages) — and its last lift update was **`2026-10-09T09:53:34`**, i.e. **62 days** (61.9 days)
+> frozen as of `2026-12-10T06:49:58+00:00`, while non-lift traffic messages were still updated on
+> `2026-12-10T07:45:54` (`58` PRIM freshness observations recorded between 17 Nov and 10 Dec 2026). In Île-de-France,
+> those stale messages hide **130,474** step-free journeys from anyone who builds on the feed (**252,556** published ·
+> **231,883** confirmed · **247,556** possible under best available status, vs **88,139** confirmed if you believe the
+> feed; **30** stations affected: **22** SNCF lifts out / **9** unknown, **38** RATP lifts out / **8** unknown).
+> *(On the 24 Nov 2026 per-lift reconciliation, SNCF's hourly feed contradicted 228 of 264 SNCF entries and IDFM's
+> dataset contradicted 38 of 39 matched RATP entries.)*
 > Method and figures: [docs/research/NETWORK_DISCOVERY.md](docs/research/NETWORK_DISCOVERY.md).
 
 **▶ Try it now, nothing to install: https://toskaman.github.io/unlock-accessibility-graph/** (in English or
 French: switch in the header, or [open it in French](https://toskaman.github.io/unlock-accessibility-graph/?lang=fr)).
-Rebuilt every hour from the live lift status by GitHub Actions ([how](docs/LIVE_DEMO.md)) — every region of
-mainland France, journeys, reach, trip alerts and the bulletin, on a snapshot exported from the Relate stores; every
-journey leg and every reach is re-checked by **Relate itself, compiled to WebAssembly, in your browser**. (Live
-status, station cross-sections and simulations need the installed app below.)
+Rebuilt automatically every hour from live feeds ([how](docs/LIVE_DEMO.md); during judging the code is frozen at
+`v1.0.0-submission` and only the `live-demo` bot updates data snapshots every 3 hours); the zero-install site is a
+static hourly snapshot with no on-demand refresh, station cross-sections or simulations. Every region of mainland
+France, journeys, reach, trip alerts and the bulletin run on snapshots exported from the Relate stores; every journey
+leg and every reach is re-checked by **Relate itself, compiled to WebAssembly, in your browser**, and you can open the
+**Inspect Relate (WASM)** modal directly from the header.
 
-**▶ Demo video:** v0.2.0 (station mode, 1 min 36 s): [unlock-demo.mp4](https://github.com/toskaman/unlock-accessibility-graph/releases/download/v0.2.0/unlock-demo.mp4).
-The region mode (v0.6.0) is shown in the screenshots below.
+**▶ Demo video (≤ 2 min, EN narration with EN/FR subtitles):** https://youtu.be/OsuD9rlQek4
+The screenshots below show the `v0.10.x` interface.
 
 ![UNLOCK in 10 seconds: a step-free journey on the map, then one station's reach recoloured when a single lift is out, re-checked by Relate in the browser](docs/media/demo.gif)
 
@@ -84,27 +99,34 @@ UNLOCK connects these sources so you can ask: *"Which repair restores the most v
 
 ## Whole region in one minute
 
-Figures below: daytime snapshot of **24 Nov 2026, 19:30–20:05 Paris** (the app recomputes them from whatever
-snapshot is loaded; `python -m unlock refresh` fetches a new one). Night snapshots are flagged: lifts switched off at
-the end of service appear in IDFM's dataset as failures — UNLOCK counts those switched off since 23:00 as *unknown*,
-never as outages (166 of them on the night of 16–17 Nov).
+Headline figures below: snapshot of **10 Dec 2026, 06:53 UTC** (the app recomputes them from whatever snapshot is
+loaded; `python -m unlock refresh` fetches a new one). Earlier per-station examples are explicitly dated below. Night
+snapshots are flagged: lifts switched off at the end of service appear in IDFM's dataset as failures — UNLOCK counts
+those switched off since 23:00 as *unknown*, never as outages (166 of them on the night of 16–17 Nov 2026).
 
-1. The app opens on **Whole region**. The headline is the number of ordered station pairs joined by a
-   confirmed step-free journey: **256,592** in the published network, **234,781** with the best available lift
-   status (SNCF's hourly feed for SNCF lifts, IDFM's lift-status dataset for RATP lifts, both read on station lift
-   graphs), **88,255** if you believe the PRIM feed.
-2. The amber card explains the gap: PRIM's lift messages have not moved for 46 days; SNCF contradicts 228 of its
-   264 SNCF entries and IDFM's own dataset 38 of the 39 RATP entries it can be matched to.
-3. *Can I get there in a wheelchair?* — **Rosa Parks → Juvisy**: step-free with the best status (tram T3b, then
-   line 14, then RER D); with the PRIM feed only *possible if listed lifts work*. Each leg
+1. The app opens on **Whole region**. On **10 Dec 2026 (06:53 UTC)**, the headline is the number of ordered station
+   pairs joined by a step-free journey in Île-de-France: **252,556** in the published network, **231,883** confirmed /
+   **247,556** possible with the best available lift status (SNCF's hourly feed for SNCF lifts, IDFM's lift-status
+   dataset for RATP lifts, both read on station lift graphs; **30** stations affected: **22** SNCF lifts out / **9**
+   unknown, **38** RATP lifts out / **8** unknown), and **88,139** confirmed if you believe the PRIM feed. Across all
+   12 mainland regions on **10 Dec 2026**: **261,235** published · **237,901** confirmed · **255,380** possible.
+2. The amber card explains the gap: PRIM's lift messages (`356` lifts, `1,044` messages) last changed on
+   `2026-10-09T09:53:34` — **62 days** (61.9 days) frozen as of `2026-12-10T06:49:58+00:00`, while non-lift messages
+   still updated on `2026-12-10T07:45:54` — hiding **130,474** step-free journeys. *(On the 24 Nov 2026 per-lift
+   reconciliation, SNCF contradicted 228 of its 264 SNCF entries and IDFM's dataset contradicted 38 of the 39 RATP
+   entries it can be matched to.)*
+3. *Can I get there in a wheelchair?* — **Rosa Parks → Juvisy** *(24 Nov 2026 screenshot)*: step-free with the best
+   status (tram T3b, then line 14, then RER D); with the PRIM feed only *possible if listed lifts work*. Each leg
    says "re-checked in Relate". *Watch* it: it joins *My usual trips* and is re-checked at every visit.
-4. *Repairs that matter*: **Paris Est** first (+1,942 journeys: lift CDGX / Asc 20 Fond cours des Messageries);
-   then equal gains (a repair usually gives one station back to the whole network: +970) are ordered by how busy
-   the station is — **Charles de Gaulle - Étoile** (RER A, ≈ 57,498 validations a day) before Haussmann
-   Saint-Lazare, Paris Austerlitz, Vincennes. *Today's maintenance bulletin* turns the list into a printable page.
-5. Click **Rosa Parks** on the map: the whole region recolours — 481 stations reachable step-free from there with the
-   best available status on 17 Nov (22 only if listed lifts work, 3 cut), together ≈ 3.1 million validations a day.
-   With the PRIM feed: 294. *Re-derived in Relate with Cypher: 481 = 481.*
+4. *Repairs that matter* *(example from the 24 Nov 2026 snapshot)*: **Paris Est** ranked first (+1,942 journeys: lift
+   CDGX / Asc 20 Fond cours des Messageries); then equal gains (a repair usually gives one station back to the whole
+   network: +970) were ordered by how busy the station is — **Charles de Gaulle - Étoile** (RER A, ≈ 57,498
+   validations a day) before Haussmann Saint-Lazare, Paris Austerlitz, Vincennes. *Today's maintenance bulletin* turns
+   the list into a printable page.
+5. Click **Rosa Parks** on the map *(example from the 17 Nov 2026 snapshot)*: the whole region recolours — 481
+   stations reachable step-free from there with the best available status on 17 Nov 2026 (22 only if listed lifts
+   work, 3 cut), together ≈ 3.1 million validations a day. With the PRIM feed: 294. *Re-derived in Relate with Cypher:
+   481 = 481.*
 
    ![Where can I go from here? Gare de l'Est on 24 Nov: 0 stations confirmed, 503 only if listed lifts work, 3 cut — one lift out (+1,942 if repaired)](docs/media/region-reach.png)
 
@@ -116,11 +138,19 @@ never as outages (166 of them on the night of 16–17 Nov).
 
 ## Every region of mainland France
 
-Same code, same day. Île-de-France uses richer sources (IDFM GTFS and lift status); the other regions use national
-SNCF data only (timetable, NeTEx stations and lifts, hourly lift status). *Published* = ordered pairs of stations
-joined by a step-free route on the published network; *confirmed* = with today's lift status. The last column says
-how much of each region's station topology the lift text lets UNLOCK model — where no platform↔street route is
-modelled, a lift not reported working puts the station in doubt, never assumed harmless (D31).
+Same code across all **12 mainland regions**. On **10 Dec 2026 (06:53 UTC)**, the 12-region total is **261,235**
+published step-free journeys, **237,901** confirmed and **255,380** possible (including Île-de-France: **252,556**
+published, **231,883** confirmed, **247,556** possible; **22** SNCF lifts out / **9** unknown and **38** RATP lifts
+out / **8** unknown), backed by **594 regional observations** recorded over ~24 days (17 Nov – 10 Dec 2026: **55**
+IDF, **49** SNCF lift, **58** PRIM freshness).
+
+Île-de-France uses richer sources (IDFM GTFS and lift status); the 11 other mainland regions use national SNCF data
+only (timetable, NeTEx stations and lifts, hourly lift status). *Published* = ordered pairs of stations joined by a
+step-free route on the published network; *confirmed* = with that snapshot's lift status. The last column says how
+much of each region's station topology the lift text lets UNLOCK model — where no platform↔street route is modelled, a
+lift not reported working puts the station in doubt, never assumed harmless (D31).
+
+*Illustrative per-region breakdown (daytime snapshot of 24 Nov 2026, 19:30–20:05 Paris):*
 
 | Region | Accessible stations | Published | Confirmed | Share | SNCF lifts out / unknown | Modelled street route |
 |---|---|---|---|---|---|---|
@@ -137,10 +167,12 @@ modelled, a lift not reported working puts the station in doubt, never assumed h
 | Pays de la Loire | 13 | 156 | 72 | 46.2 % | 4 / 3 | 5 of 10 |
 | Provence-Alpes-Côte d'Azur | 32 | 992 | 650 | 65.5 % | 10 / 3 | 10 of 26 |
 
-*Snapshot: lift status of 24 Nov 2026, 19:30–20:05 Paris (daytime). The app and the comparison recompute from
-whatever status is loaded; observations are recorded every 3 hours ([history](docs/HISTORY.md)). At night the same
-table looked very different (Bourgogne-Franche-Comté 31 %, Occitanie 13 % on 17 Nov): SNCF's file carries no per-lift time, so
-lifts switched off for the night look like outages — refresh in the daytime before quoting figures.*
+*Table snapshot: lift status of 24 Nov 2026, 19:30–20:05 Paris (daytime). The live demo and local app recompute from
+whatever status is loaded (**10 Dec 2026, 06:53 UTC** 12-region total: **261,235** published / **237,901** confirmed /
+**255,380** possible); observations are recorded every 3 hours (**594** observations across 17 Nov – 10 Dec 2026,
+[history](docs/HISTORY.md)). At night the same table looked very different (Bourgogne-Franche-Comté 31 %, Occitanie
+13 % on 17 Nov 2026): SNCF's file carries no per-lift time, so lifts switched off for the night look like outages —
+refresh in the daytime before quoting figures.*
 
 ![Journey check: Rosa Parks → Juvisy compared across the three views](docs/media/region-journey.png)
 
@@ -204,11 +236,12 @@ and analyses written back next to the facts they used.
 | Region cross-check | Every reach is re-derived in Cypher by breadth-first rounds over `HAS_PLATFORM`/`LEG`; `scripts/region_crosscheck.py` does all 519 origins × 3 views — all ordered pairs agree with the engine ([region_crosscheck.json](docs/research/region_crosscheck.json)). |
 | Lift status (RATP) | `(:LiftStatusFeed)-[:LISTS]->(:IdfmLift)-[:CONNECTS {derivation}]->(:NPlatform)`, `-[:SAME_LIFT]->(:Lift)`, `(:LiftOutage)-[:REPORTS_ON]->(:IdfmLift)`; `(:LiftStatusObservation)` per fetch. |
 | Regions | One single-file store per region (`database/regions/<code>.rl`, same labels, a `(:Region)` node), opened read-only side by side by the server. |
-| In the browser | The zero-install demo loads the region graph exported from the store into **Relate compiled to WebAssembly** (`@relate/relate-wasm`, in-memory, in a worker) and re-runs the server's own Cypher: the reach rounds and the leg check. |
+| In the browser | The zero-install demo loads the region graph exported from the store into **Relate compiled to WebAssembly** (`@relate/relate-wasm`, in-memory, in a worker), re-runs the server's own Cypher (the reach rounds and the leg check), and exposes an **Inspect Relate (WASM)** button/modal directly in the header. |
 | Region verification | Every journey leg is re-matched in Cypher (`(s1)-[:HAS_PLATFORM]->(x {boardable:true})-[:LEG {line}]->(y)<-[:HAS_PLATFORM]-(s2)`); leg geometry is read back from the `NEXT` chain. |
 
-**Inspect the graph** (top right of the app) shows node and relationship counts, source hashes, the
-route query and the last Cypher statements Relate actually executed, with timings.
+**Inspect the graph** (top right of the local app) and **Inspect Relate (WASM)** (on the zero-install GitHub Pages
+demo) show node and relationship counts, source hashes, the route query and the Cypher statements Relate actually
+executed, with timings.
 
 *Why not a spreadsheet?* A list of lifts with OK/KO tells you a lift is broken, not what it breaks.
 Juvisy's Voie 40 ↔ Voie 50 connection needs **two** lifts in series, and other pairs have alternative
@@ -257,8 +290,8 @@ All sources are listed in [DATA_SOURCES.md](DATA_SOURCES.md), with what was chec
 | Accessibilité en gare | Île-de-France Mobilités | Licence Ouverte 2.0 | rail station accessibility level (autonomous / on request / booked AssistenGare / not accessible) |
 | Messages Info Trafic (PRIM API, tag « Ascenseur ») | Île-de-France Mobilités | Licence Mobilités | lift outages for RATP and SNCF stations — **needs a free personal PRIM token** to refresh; a snapshot is committed |
 | État des ascenseurs | Île-de-France Mobilités | Licence Mobilités | status of every RATP and SNCF lift in IDF and the levels it joins — **needs a free Opendatasoft API key** to refresh; a snapshot is committed |
-| Horaires SNCF (GTFS TER, Intercités, TGV) | SNCF Voyageurs | ODbL 1.0 | second-region network (Auvergne-Rhône-Alpes) |
-| Fréquentation en gares (2025) | SNCF Gares & Connexions | ODbL 1.0 | second-region usage weight |
+| Horaires SNCF (GTFS TER, Intercités, TGV) | SNCF Voyageurs | ODbL 1.0 | network for the 11 mainland regions outside Île-de-France |
+| Fréquentation en gares (2025) | SNCF Gares & Connexions | ODbL 1.0 | usage context and tie-breaker for the 11 mainland regions outside Île-de-France |
 
 **Important findings from the data check:**
 
@@ -351,8 +384,8 @@ this set; there is no held-out set yet.
 ## Run it
 
 You need Python ≥ 3.10. Node ≥ 20 is only needed to rebuild the UI. Tested natively on **Windows 10
-(Python 3.14.4)**, on Linux with Python 3.13, and on a Linux VM with Python 3.10 — the full test suite passes
-on all three. See the [Windows notes](#windows).
+(Python 3.12 and Python 3.14.4)**, on Linux with Python 3.13, and on a Linux VM with Python 3.10 — all **116 pytest**
+tests pass, plus `tsc --noEmit` and `vite build` are green. See the [Windows notes](#windows).
 
 ```bash
 git clone https://github.com/toskaman/unlock-accessibility-graph.git unlock && cd unlock
@@ -395,7 +428,7 @@ python -m unlock fetch-lifts      # + one observation in data/normalized/idfm_li
 python -m unlock refresh          # or everything at once: SNCF + PRIM + IDFM status, then rebuild every region
 ```
 
-**Second region, rider alerts, bulletin**
+**All mainland regions, rider alerts, bulletin**
 
 ```bash
 python -m unlock build-region all           # every mainland region from national SNCF data (~1 min); served by `serve`
@@ -429,7 +462,8 @@ disk (e.g. `py -3 -m venv D:\venvs\unlock`): pip upgrades inside a venv on an SM
 ## Tests
 
 ```bash
-pytest                              # 112 tests: unit, real-Relate integration, API, region, alerts, bulletin, second region, agent/MCP, data quality, département recovery, snapshot validation
+pytest                              # 116 tests (green incl. Python 3.12 on Windows 10): unit, real-Relate integration, API, region, alerts, bulletin, all mainland regions, agent/MCP, data quality, département recovery, snapshot validation
+cd frontend && npx tsc --noEmit && npm run build    # TypeScript check + Vite production build (green)
 cd frontend && npx playwright test  # 14 end-to-end tests, incl. the EN/FR switch, a field report, the agent replay, the map as a list, an axe-core WCAG 2.1 AA scan (0 serious/critical) and the rider-alert flow, on a copy of the store
 python scripts/benchmark.py         # writes docs/BENCHMARK.json
 node frontend/scripts/check-static-a11y.mjs [url]   # axe-core WCAG 2.0/2.1 A+AA on the zero-install demo, desktop and phone (iPhone 13), home and journey+history views
@@ -512,12 +546,15 @@ OpenAPI docs are at `/docs`. No endpoint accepts Cypher.
 - Outside Île-de-France, boardability comes from the station-level NeTEx flag (the national GTFS has none), there is
   no second status source, and many stations have no exit named in the lift text (their lifts can only make them
   *doubtful*). The comparison table shows how much is modelled per region.
-- The zero-install demo is a snapshot: no live status, no station cross-sections, no simulations, no subscriptions.
+- Rebuilt automatically every hour from live feeds (every 3 hours via the `live-demo` bot during judging); the
+  zero-install site is a static hourly snapshot with no on-demand refresh, station cross-sections, simulations or
+  subscriptions.
 - Region journeys are ordered station pairs, not trips or people; RER/Transilien stations are split per line,
   not per track; changes assume step-free paths between two boardable platforms of one GTFS station.
 - The status feed has no per-record timestamp. The dataset's processing time is used as the
   observation time.
-- Connections are counted, not people. No ridership, cost or repair-duration data is used.
+- Connections are counted, not people. No repair-cost or repair-duration data is used; daily station validations are
+  used only as context and tie-breaker.
 
 ## AI and third-party disclosure
 

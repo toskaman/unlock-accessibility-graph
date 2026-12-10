@@ -11,16 +11,15 @@
 - [x] v0.6.0: 87 tests + fetch (all sources) + `fetch-outages` + `fetch-lifts` + build + `build-region ara` + bulletin on Windows 10
 - [x] 1:36 narrated video (station mode) public on the v0.2.0 GitHub release
 - [x] v0.8.0 / v0.8.1 / v0.9.0 pushed (agent transcript + history tab, EN/FR interface, two agents with field reports in Relate, agent replay, hourly live-demo workflow); 96 pytest + 13 e2e
-- [x] v0.10.0 / v0.10.1 / v0.10.2 pushed (map-first UI, trip sharing, repair preview, 24 Nov NeTEx layout fix, fetch hardening); 112 pytest + 14 e2e
-- [x] README and docs/DEVPOST_SUBMISSION.md describe v0.10.x
-- [x] Hourly live demo running: `UNLOCK_PRIM_KEY` + `UNLOCK_IDFM_ODS_KEY` set as repository secrets (18 Nov); history observations committed 21–23 Nov; 0.10.1 re-triggered 24 Nov evening after the NeTEx breakage
-- [x] Final film v7 (118 s, EN narration, EN/FR subtitles, thumbnail) QC-measured 24 Nov — awaiting upload
-- [x] Rules re-read in full on 24 Nov 2026 (relate.devpost.com, /rules, /updates — no change since 17 Nov): video ≤ 2 min, public `relate`-tagged repo, setup instructions, a video *or a working demo link*, tools/AI statement; judges should be able to clone, run and see the graph without asking
-- [x] Zero-install demo link (GitHub Pages) — no login, region mode, clearly labelled snapshot
-- [ ] Submit a draft early on Devpost (public voting is open; edits allowed until the deadline)
-- [ ] Devpost form: title, tagline, description, video link, repo link, screenshots, tool/AI statement (text ready in docs/DEVPOST_SUBMISSION.md — only the video link is missing)
-- [x] Form assets ready 24 Nov: film v7 + EN/FR subtitles + thumbnail (video-v3/deliverables/), 7 fresh screenshots (docs/media/region-overview, region-journey, region-reach, region-stale, regions-compare, region-history, bulletin)
-- [ ] Re-read live rules page within 48 h of submission
+- [x] v0.10.0 / v0.10.1 / v0.10.2 pushed (map-first UI, trip sharing, repair preview, 24 Nov NeTEx layout fix, fetch hardening) and code frozen at tag `v1.0.0-submission` (incl. **Inspect Relate (WASM)** button/modal on the static GitHub Pages frontend)
+- [x] v0.10.2 / `v1.0.0-submission` re-tested natively on Windows 10 (Python 3.12): **116 pytest** green + `tsc --noEmit` & `vite build` green + 14 Playwright e2e
+- [x] README and docs/DEVPOST_SUBMISSION.md updated to 10 Dec 2026 (`v1.0.0-submission`, zero API keys needed for judges, verified metrics)
+- [x] Live demo running on GitHub Pages: `UNLOCK_PRIM_KEY` + `UNLOCK_IDFM_ODS_KEY` set as repository secrets (18 Nov); **594** regional observations committed over ~24 days (17 Nov – 10 Dec 2026: 55 IDF, 49 SNCF lift, 58 PRIM freshness); only the `live-demo` bot updates data snapshots every 3 hours during judging
+- [x] Final film v7 (118 s, EN narration, EN/FR subtitles, thumbnail) published on YouTube: https://youtu.be/OsuD9rlQek4
+- [x] Rules re-read on 10 Dec 2026 (within 48 h of deadline; relate.devpost.com, /rules, /updates): official weights **30 Relate / 25 Functionality / 20 Usefulness / 15 Documentation / 10 Creativity**; 24 Nov update (logo intact) & 27 Nov update (API keys not shown/exposed in demos — compliant, zero API keys needed for judges); video ≤ 2 min, public `relate`-tagged repo, setup instructions, tools/AI statement
+- [x] Zero-install demo link (GitHub Pages) — no login, zero API keys, static snapshot with **Inspect Relate (WASM)** button/modal
+- [x] Devpost submission **published** on Devpost (complete with title, tagline, description, video link https://youtu.be/OsuD9rlQek4, repo link, zero-install demo link, screenshots, tool/AI statement)
+- [x] Form assets ready & uploaded: published video https://youtu.be/OsuD9rlQek4 + EN/FR subtitles + thumbnail, 7 screenshots (docs/media/region-overview, region-journey, region-reach, region-stale, regions-compare, region-history, bulletin)
 - [x] Secret scan before publishing — no secrets in history; agent transcripts sanitised (no local paths/accounts)
 - [x] PRIM token never in the repo (file on D:, env var); data-quality test greps the outage snapshot for it
 - [x] Opendatasoft key (IDFM lift status) never in the repo (file on D:, env var)
