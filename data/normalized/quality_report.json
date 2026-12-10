@@ -1,7 +1,7 @@
 {
  "counts": {
-  "gtfs_stop_areas": 15459,
-  "gtfs_stop_areas_matching_zdc": 15458,
+  "gtfs_stop_areas": 15461,
+  "gtfs_stop_areas_matching_zdc": 15460,
   "lifts": 591,
   "lifts_no_resolved_end": 2,
   "lifts_one_resolved_end": 249,
@@ -19,10 +19,10 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 401,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 564,
-  "status_UNAVAILABLE": 18,
+  "status_AVAILABLE": 560,
+  "status_UNAVAILABLE": 22,
   "status_UNKNOWN": 9,
-  "zone_line_links": 560,
+  "zone_line_links": 559,
   "zones": 392
  },
  "space_roles": {
@@ -155,13 +155,13 @@
   },
   {
    "station": "Choisy-le-Roi",
-   "lift_id": "7b4f582e-860f-4118-aeed-06dc78575ed6",
-   "token": "1"
+   "lift_id": "9ee7bac6-868d-4c14-a691-4f849476db43",
+   "token": "2"
   },
   {
    "station": "Choisy-le-Roi",
-   "lift_id": "9ee7bac6-868d-4c14-a691-4f849476db43",
-   "token": "2"
+   "lift_id": "7b4f582e-860f-4118-aeed-06dc78575ed6",
+   "token": "1"
   },
   {
    "station": "Massy Europe",
@@ -190,13 +190,13 @@
   },
   {
    "station": "Sartrouville",
-   "lift_id": "5fdba95c-fad1-43de-90ba-3245314996af",
-   "token": "c"
+   "lift_id": "7ec69609-4096-4332-b493-c2e3cedc74bc",
+   "token": "b"
   },
   {
    "station": "Sartrouville",
-   "lift_id": "7ec69609-4096-4332-b493-c2e3cedc74bc",
-   "token": "b"
+   "lift_id": "5fdba95c-fad1-43de-90ba-3245314996af",
+   "token": "c"
   },
   {
    "station": "Créteil Pompadour",
@@ -225,13 +225,13 @@
   },
   {
    "station": "Meudon Val Fleury",
-   "lift_id": "65017eac-b3e6-4ee5-b207-817112e5cc28",
-   "token": "a"
+   "lift_id": "7c1efaf6-760b-4208-aef6-13e1fe8e0b63",
+   "token": "b"
   },
   {
    "station": "Meudon Val Fleury",
-   "lift_id": "7c1efaf6-760b-4208-aef6-13e1fe8e0b63",
-   "token": "b"
+   "lift_id": "65017eac-b3e6-4ee5-b207-817112e5cc28",
+   "token": "a"
   },
   {
    "station": "Invalides",
@@ -240,13 +240,13 @@
   },
   {
    "station": "Saint-Michel-sur-Orge",
-   "lift_id": "0fd31561-9d78-4cf9-90ce-4b3430f44d24",
-   "token": "1"
+   "lift_id": "b79cb2af-e4b7-4702-b054-bbbd969b8b1e",
+   "token": "2"
   },
   {
    "station": "Saint-Michel-sur-Orge",
-   "lift_id": "b79cb2af-e4b7-4702-b054-bbbd969b8b1e",
-   "token": "2"
+   "lift_id": "0fd31561-9d78-4cf9-90ce-4b3430f44d24",
+   "token": "1"
   },
   {
    "station": "Argenteuil",

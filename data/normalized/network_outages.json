@@ -1,6 +1,6 @@
 {
 "format": "unlock-outages/1",
-"observed_at": "2026-12-09T16:32:04+00:00",
+"observed_at": "2026-12-10T06:49:58+00:00",
 "source": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "dataset": {
 "key": "prim_lift_outages",
@@ -8,22 +8,22 @@
 "publisher": "Île-de-France Mobilités (PRIM)",
 "url": "https://prim.iledefrance-mobilites.fr/marketplace/v2/navitia/line_reports/line_reports",
 "file": "prim/line_reports.json",
-"bytes": 27523796,
-"sha256": "7dc6c1d6ab1813c47954f2c0a89fa9036293da03934651946a08d193ad44d383",
-"retrieved_at": "2026-12-09T16:32:04+00:00",
+"bytes": 26766850,
+"sha256": "402b6b9b1ca74ddf1c157e913939cf784507828b0d4b3d365fc1500e938570e8",
+"retrieved_at": "2026-12-10T06:49:58+00:00",
 "publisher_modified": null,
 "licence": "Licence Mobilités",
 "licence_url": "https://prim.iledefrance-mobilites.fr/fr/licences",
 "role": "Lift outages published to passengers and re-users for RATP and SNCF stations, with location text"
 },
 "feed_last_lift_update": "2026-10-09T09:53:34",
-"feed_non_lift_last_update": "2026-12-09T17:30:34",
+"feed_non_lift_last_update": "2026-12-10T07:45:54",
 "counts": {
 "lifts": 356,
 "messages": 1044,
 "affects_DIRECTION_MATCH": 35,
 "affects_LINE_AT_STATION": 76,
-"affects_RAIL_STATION": 487,
+"affects_RAIL_STATION": 488,
 "operator_RATP": 89,
 "operator_SNCF_GC": 264,
 "operator_UNKNOWN": 3,
@@ -2635,6 +2635,12 @@
 "line_derivation": "ALL_LINES_AT_STATION"
 },
 {
+"platform_id": "IDFM:472142",
+"line_id": "IDFM:C01748",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
 "platform_id": "IDFM:monomodalStopPlace:58566",
 "line_id": "IDFM:C01739",
 "derivation": "RAIL_STATION",
@@ -2696,6 +2702,12 @@
 "announced_until": null,
 "placement": "PLACED",
 "affects": [
+{
+"platform_id": "IDFM:471592",
+"line_id": "IDFM:C01857",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
 {
 "platform_id": "IDFM:472570",
 "line_id": "IDFM:C01857",
@@ -2869,7 +2881,6 @@
 "IDFM:C01848",
 "IDFM:C01852",
 "IDFM:C02251",
-"IDFM:C02368",
 "IDFM:C02594"
 ],
 "first_reported": "2026-07-01T06:05:15",
@@ -2882,12 +2893,6 @@
 "announced_until": null,
 "placement": "PLACED",
 "affects": [
-{
-"platform_id": "IDFM:471520",
-"line_id": "IDFM:C01745",
-"derivation": "RAIL_STATION",
-"line_derivation": "ALL_LINES_AT_STATION"
-},
 {
 "platform_id": "IDFM:monomodalStopPlace:470195",
 "line_id": "IDFM:C01728",
@@ -2909,12 +2914,6 @@
 {
 "platform_id": "IDFM:monomodalStopPlace:470195",
 "line_id": "IDFM:C01745",
-"derivation": "RAIL_STATION",
-"line_derivation": "ALL_LINES_AT_STATION"
-},
-{
-"platform_id": "IDFM:monomodalStopPlace:470195",
-"line_id": "IDFM:C02368",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
 }
@@ -3011,6 +3010,12 @@
 },
 {
 "platform_id": "IDFM:471650",
+"line_id": "IDFM:C01744",
+"derivation": "RAIL_STATION",
+"line_derivation": "ALL_LINES_AT_STATION"
+},
+{
+"platform_id": "IDFM:472624",
 "line_id": "IDFM:C01744",
 "derivation": "RAIL_STATION",
 "line_derivation": "ALL_LINES_AT_STATION"
@@ -13182,7 +13187,6 @@
 "IDFM:C01848",
 "IDFM:C01852",
 "IDFM:C02251",
-"IDFM:C02368",
 "IDFM:C02594"
 ],
 "first_reported": "2026-10-09T06:18:19",
@@ -13870,7 +13874,6 @@
 "IDFM:C01634",
 "IDFM:C01713",
 "IDFM:C01742",
-"IDFM:C01841",
 "IDFM:C02872"
 ],
 "first_reported": "2026-10-09T08:29:38",
@@ -14793,7 +14796,6 @@
 "IDFM:C01634",
 "IDFM:C01713",
 "IDFM:C01742",
-"IDFM:C01841",
 "IDFM:C02872"
 ],
 "first_reported": "2026-07-01T14:12:20",
@@ -15751,7 +15753,6 @@
 "IDFM:C01634",
 "IDFM:C01713",
 "IDFM:C01742",
-"IDFM:C01841",
 "IDFM:C02872"
 ],
 "first_reported": "2026-09-15T14:10:09",

@@ -7,7 +7,7 @@
   "lifts_one_resolved_end": 6,
   "lifts_two_resolved_ends": 109,
   "lifts_with_status_record": 117,
-  "lines_non_bus": 88,
+  "lines_non_bus": 89,
   "netex_stop_places_in_region": 298,
   "netex_stop_places_total": 2800,
   "quay_step_free_ACCESSIBLE": 109,
@@ -19,10 +19,10 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 298,
   "stations_unmatched_to_zone": 0,
-  "status_AVAILABLE": 98,
-  "status_UNAVAILABLE": 5,
+  "status_AVAILABLE": 99,
+  "status_UNAVAILABLE": 4,
   "status_UNKNOWN": 14,
-  "zone_line_links": 808,
+  "zone_line_links": 809,
   "zones": 298
  },
  "space_roles": {
@@ -53,13 +53,13 @@
   },
   {
    "station": "Cenon",
-   "lift_id": "553897c7-5f38-4054-97b1-df84176badfa",
-   "token": "1"
+   "lift_id": "d842cbc1-0c8f-46d4-83f2-544b63d07f52",
+   "token": "2"
   },
   {
    "station": "Cenon",
-   "lift_id": "d842cbc1-0c8f-46d4-83f2-544b63d07f52",
-   "token": "2"
+   "lift_id": "553897c7-5f38-4054-97b1-df84176badfa",
+   "token": "1"
   },
   {
    "station": "Talence Médoquine",

@@ -19,8 +19,8 @@
   "stations_dept_zdc_postalregion": 386,
   "stations_matched_to_zone": 155,
   "stations_unmatched_to_zone": 4,
-  "status_AVAILABLE": 28,
-  "status_UNAVAILABLE": 4,
+  "status_AVAILABLE": 27,
+  "status_UNAVAILABLE": 5,
   "status_UNKNOWN": 3,
   "zone_line_links": 540,
   "zones": 155
@@ -61,13 +61,13 @@
   },
   {
    "station": "Chartres",
-   "lift_id": "ba09eff6-607b-4b79-9c75-ba4c6d326197",
-   "token": "c"
+   "lift_id": "b75c9e58-1e0b-41b5-8f9f-e94f7f8e3e68",
+   "token": "a"
   },
   {
    "station": "Chartres",
-   "lift_id": "b75c9e58-1e0b-41b5-8f9f-e94f7f8e3e68",
-   "token": "a"
+   "lift_id": "ba09eff6-607b-4b79-9c75-ba4c6d326197",
+   "token": "c"
   },
   {
    "station": "Chartres",
