@@ -2699,6 +2699,34 @@
 }
 },
 {
+"region": "ara",
+"recorded_at": "2026-12-25T05:56:11+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 2756,
+"confirmed": 2162,
+"possible": 2550,
+"feed_confirmed": null,
+"points_closed": 12,
+"points_doubt": 25,
+"stations_affected": 6,
+"sncf_lifts_out": 8,
+"sncf_lifts_unknown": 6,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87722587": "DOUBT",
+"OCE87723759": "CLOSED",
+"OCE87726331": "DOUBT",
+"OCE87734202": "DOUBT",
+"OCE87743005": "CLOSED",
+"OCE87762906": "DOUBT"
+}
+},
+{
 "region": "bfc",
 "recorded_at": "2026-11-17T01:29:06+00:00",
 "sncf_observed_at": "2026-11-16T23:30:14+00:00",
@@ -4932,6 +4960,30 @@
 }
 },
 {
+"region": "bfc",
+"recorded_at": "2026-12-25T05:56:11+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 420,
+"confirmed": 306,
+"possible": 420,
+"feed_confirmed": null,
+"points_closed": 0,
+"points_doubt": 11,
+"stations_affected": 2,
+"sncf_lifts_out": 2,
+"sncf_lifts_unknown": 6,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87696005": "DOUBT",
+"OCE87718239": "DOUBT"
+}
+},
+{
 "region": "bre",
 "recorded_at": "2026-11-17T01:29:07+00:00",
 "sncf_observed_at": "2026-11-16T23:30:14+00:00",
@@ -7047,6 +7099,29 @@
 "points_doubt": 0,
 "stations_affected": 1,
 "sncf_lifts_out": 7,
+"sncf_lifts_unknown": 3,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87471300": "CLOSED"
+}
+},
+{
+"region": "bre",
+"recorded_at": "2026-12-25T05:56:12+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 506,
+"confirmed": 462,
+"possible": 462,
+"feed_confirmed": null,
+"points_closed": 14,
+"points_doubt": 0,
+"stations_affected": 1,
+"sncf_lifts_out": 3,
 "sncf_lifts_unknown": 3,
 "ratp_lifts_out": null,
 "ratp_lifts_unknown": null,
@@ -9351,6 +9426,29 @@
 "OCE87394007": "DOUBT",
 "OCE87576009": "DOUBT",
 "OCE87576207": "DOUBT"
+}
+},
+{
+"region": "cvl",
+"recorded_at": "2026-12-25T05:56:12+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 42,
+"confirmed": 32,
+"possible": 42,
+"feed_confirmed": null,
+"points_closed": 0,
+"points_doubt": 12,
+"stations_affected": 1,
+"sncf_lifts_out": 1,
+"sncf_lifts_unknown": 4,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87394007": "DOUBT"
 }
 },
 {
@@ -12071,6 +12169,37 @@
 }
 },
 {
+"region": "ges",
+"recorded_at": "2026-12-25T05:56:12+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 2352,
+"confirmed": 1334,
+"possible": 2070,
+"feed_confirmed": null,
+"points_closed": 19,
+"points_doubt": 80,
+"stations_affected": 9,
+"sncf_lifts_out": 16,
+"sncf_lifts_unknown": 6,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87141044": "DOUBT",
+"OCE87141077": "DOUBT",
+"OCE87141812": "CLOSED",
+"OCE87144006": "CLOSED",
+"OCE87175042": "CLOSED",
+"OCE87182063": "DOUBT",
+"OCE87212027": "DOUBT",
+"OCE87212340": "DOUBT",
+"OCE87214056": "DOUBT"
+}
+},
+{
 "region": "hdf",
 "recorded_at": "2026-11-17T01:29:08+00:00",
 "sncf_observed_at": "2026-11-16T23:30:14+00:00",
@@ -14620,6 +14749,31 @@
 "OCE87286302": "DOUBT",
 "OCE87317065": "DOUBT",
 "OCE87342006": "DOUBT"
+}
+},
+{
+"region": "hdf",
+"recorded_at": "2026-12-25T05:56:12+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 656,
+"confirmed": 582,
+"possible": 656,
+"feed_confirmed": null,
+"points_closed": 0,
+"points_doubt": 15,
+"stations_affected": 3,
+"sncf_lifts_out": 4,
+"sncf_lifts_unknown": 1,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87271593": "DOUBT",
+"OCE87276782": "DOUBT",
+"OCE87317065": "DOUBT"
 }
 },
 {
@@ -20928,6 +21082,62 @@
 }
 },
 {
+"region": "idf",
+"recorded_at": "2026-12-25T05:56:11+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": "2026-12-25T05:54:58+00:00",
+"night": false,
+"published": 252556,
+"confirmed": 229961,
+"possible": 244580,
+"feed_confirmed": 88729,
+"points_closed": 13,
+"points_doubt": 33,
+"stations_affected": 34,
+"sncf_lifts_out": 18,
+"sncf_lifts_unknown": 9,
+"ratp_lifts_out": 31,
+"ratp_lifts_unknown": 9,
+"night_closure_suspected": 0,
+"journeys_hidden_by_stale_messages": 125234,
+"station_states": {
+"478926": "DOUBT",
+"490779": "DOUBT",
+"60450": "DOUBT",
+"62825": "DOUBT",
+"62851": "DOUBT",
+"63029": "DOUBT",
+"63067": "CLOSED",
+"63175": "CLOSED",
+"63244": "CLOSED",
+"63320": "DOUBT",
+"64589": "DOUBT",
+"64883": "DOUBT",
+"65931": "DOUBT",
+"66436": "DOUBT",
+"67292": "DOUBT",
+"68407": "CLOSED",
+"69622": "CLOSED",
+"69647": "CLOSED",
+"69759": "DOUBT",
+"69950": "DOUBT",
+"70133": "DOUBT",
+"71161": "DOUBT",
+"71359": "CLOSED",
+"71545": "DOUBT",
+"71572": "CLOSED",
+"71590": "DOUBT",
+"71947": "DOUBT",
+"72124": "CLOSED",
+"72598": "DOUBT",
+"72646": "DOUBT",
+"72787": "DOUBT",
+"73042": "DOUBT",
+"73626": "DOUBT",
+"73844": "DOUBT"
+}
+},
+{
 "region": "naq",
 "recorded_at": "2026-11-17T01:29:08+00:00",
 "sncf_observed_at": "2026-11-16T23:30:14+00:00",
@@ -23450,6 +23660,33 @@
 "station_states": {
 "OCE87575001": "DOUBT",
 "OCE87575142": "DOUBT",
+"OCE87581751": "DOUBT",
+"OCE87583005": "DOUBT",
+"OCE87586651": "DOUBT",
+"OCE87594002": "CLOSED",
+"OCE87595009": "DOUBT"
+}
+},
+{
+"region": "naq",
+"recorded_at": "2026-12-25T05:56:12+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 600,
+"confirmed": 380,
+"possible": 552,
+"feed_confirmed": null,
+"points_closed": 21,
+"points_doubt": 40,
+"stations_affected": 5,
+"sncf_lifts_out": 10,
+"sncf_lifts_unknown": 14,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
 "OCE87581751": "DOUBT",
 "OCE87583005": "DOUBT",
 "OCE87586651": "DOUBT",
@@ -26050,6 +26287,34 @@
 }
 },
 {
+"region": "nor",
+"recorded_at": "2026-12-25T05:56:12+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 464,
+"confirmed": 242,
+"possible": 382,
+"feed_confirmed": null,
+"points_closed": 10,
+"points_doubt": 10,
+"stations_affected": 6,
+"sncf_lifts_out": 6,
+"sncf_lifts_unknown": 1,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87411173": "DOUBT",
+"OCE87411470": "DOUBT",
+"OCE87413385": "CLOSED",
+"OCE87415877": "DOUBT",
+"OCE87444711": "CLOSED",
+"OCE87447219": "DOUBT"
+}
+},
+{
 "region": "occ",
 "recorded_at": "2026-11-17T01:29:09+00:00",
 "sncf_observed_at": "2026-11-16T23:30:14+00:00",
@@ -28513,6 +28778,31 @@
 "OCE87773002": "DOUBT",
 "OCE87773200": "DOUBT",
 "OCE87781005": "CLOSED"
+}
+},
+{
+"region": "occ",
+"recorded_at": "2026-12-25T05:56:12+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 356,
+"confirmed": 152,
+"possible": 166,
+"feed_confirmed": null,
+"points_closed": 13,
+"points_doubt": 11,
+"stations_affected": 3,
+"sncf_lifts_out": 4,
+"sncf_lifts_unknown": 18,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87611244": "CLOSED",
+"OCE87611467": "DOUBT",
+"OCE87613000": "DOUBT"
 }
 },
 {
@@ -31187,6 +31477,32 @@
 }
 },
 {
+"region": "pac",
+"recorded_at": "2026-12-25T05:56:13+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 1122,
+"confirmed": 348,
+"possible": 1122,
+"feed_confirmed": null,
+"points_closed": 0,
+"points_doubt": 46,
+"stations_affected": 4,
+"sncf_lifts_out": 4,
+"sncf_lifts_unknown": 4,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87751008": "DOUBT",
+"OCE87751404": "DOUBT",
+"OCE87756056": "DOUBT",
+"OCE87757674": "DOUBT"
+}
+},
+{
 "region": "pdl",
 "recorded_at": "2026-11-17T01:29:09+00:00",
 "sncf_observed_at": "2026-11-16T23:30:14+00:00",
@@ -33498,6 +33814,31 @@
 "OCE87396408": "CLOSED",
 "OCE87478404": "CLOSED",
 "OCE87481705": "DOUBT",
+"OCE87481754": "DOUBT"
+}
+},
+{
+"region": "pdl",
+"recorded_at": "2026-12-25T05:56:13+00:00",
+"sncf_observed_at": "2026-12-25T05:30:14+00:00",
+"idfm_observed_at": null,
+"night": false,
+"published": 156,
+"confirmed": 90,
+"possible": 110,
+"feed_confirmed": null,
+"points_closed": 21,
+"points_doubt": 6,
+"stations_affected": 3,
+"sncf_lifts_out": 4,
+"sncf_lifts_unknown": 3,
+"ratp_lifts_out": null,
+"ratp_lifts_unknown": null,
+"night_closure_suspected": null,
+"journeys_hidden_by_stale_messages": 0,
+"station_states": {
+"OCE87396408": "CLOSED",
+"OCE87478404": "CLOSED",
 "OCE87481754": "DOUBT"
 }
 }
