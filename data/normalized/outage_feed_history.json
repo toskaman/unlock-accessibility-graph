@@ -982,5 +982,13 @@
   "feed_last_lift_update": "2026-10-09T09:53:34",
   "feed_non_lift_last_update": "2026-12-30T17:02:21",
   "lift_content_sha": "dd7358f31c298795470e4f9d5ad696977cd4cd1b51c48b1595cd5004349478e3"
+ },
+ {
+  "observed_at": "2026-12-30T22:03:43+00:00",
+  "lifts": 353,
+  "messages": 1029,
+  "feed_last_lift_update": "2026-10-09T09:53:34",
+  "feed_non_lift_last_update": "2026-12-30T23:02:28",
+  "lift_content_sha": "dd7358f31c298795470e4f9d5ad696977cd4cd1b51c48b1595cd5004349478e3"
  }
 ]
